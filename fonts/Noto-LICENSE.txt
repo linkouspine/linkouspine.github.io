@@ -1,0 +1,2 @@
+Noto Sans TC is licensed under the SIL Open Font License, Version 1.1.
+The files in this folder are subset for the characters used on this website.
