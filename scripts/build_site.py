@@ -10,6 +10,7 @@ import json
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import featured_render
 import primer_render
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -495,7 +496,7 @@ def other_href(prefix: str, lang: str, slug: str) -> str:
     return f"{prefix}{slug}" if slug else prefix or "./"
 
 
-def layout(lang: str, slug: str, title: str, description: str, body: str, current: str) -> str:
+def layout(lang: str, slug: str, title: str, description: str, body: str, current: str, noindex: bool = False) -> str:
     path = ("en/" if lang == "en" else "") + slug
     if slug and not slug.endswith("/"):
         path += "/"
@@ -556,14 +557,15 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
         gallery_href = prefix + ("en/" if lang == "en" else "") + "gallery/"
         gallery_label = "活動剪影" if lang == "zh" else "Gallery"
         footer_gallery += f'        <p><a href="{gallery_href}">{gallery_label}</a></p>\n'
-    css_version = "?v=20270102-language-switch"
+    css_version = "?v=20270102-featured-preview" if slug.startswith("featured/") else "?v=20270102-language-switch"
+    robots_meta = '\n  <meta name="robots" content="noindex">' if noindex else ""
     return f"""<!DOCTYPE html>
 <html lang="{html_lang}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{e(title)}</title>
-  <meta name="description" content="{e(description)}">
+  <meta name="description" content="{e(description)}">{robots_meta}
   <link rel="icon" href="{prefix}favicon.ico" sizes="any">
   <link rel="icon" href="{prefix}favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="{prefix}favicon-16.png" type="image/png" sizes="16x16">
@@ -605,11 +607,11 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
 """
 
 
-def write_page(lang: str, slug: str, title: str, description: str, body: str, current: str) -> None:
+def write_page(lang: str, slug: str, title: str, description: str, body: str, current: str, noindex: bool = False) -> None:
     rel = (("en/" if lang == "en" else "") + slug + "index.html") if slug else (("en/index.html") if lang == "en" else "index.html")
     dest = ROOT / rel
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(layout(lang, slug, title, description, body, current), encoding="utf-8")
+    dest.write_text(layout(lang, slug, title, description, body, current, noindex=noindex), encoding="utf-8")
     print("wrote", rel)
 
 
@@ -1987,6 +1989,10 @@ def build() -> None:
     for slug, current, builder, zh_title, en_title, zh_desc, en_desc in pages:
         write_page("zh", slug, zh_title, zh_desc, builder("zh"), current if slug else "")
         write_page("en", slug, en_title, en_desc, builder("en"), current if slug else "")
+
+    for slug, current, builder, zh_title, en_title, zh_desc, en_desc in featured_render.pages(DOCTORS):
+        write_page("zh", slug, zh_title, zh_desc, builder("zh"), current, noindex=True)
+        write_page("en", slug, en_title, en_desc, builder("en"), current, noindex=True)
 
     (ROOT / "404.html").write_text("""<!DOCTYPE html>
 <html lang="en">
