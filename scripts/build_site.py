@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import html
 import sys
+import re
 import json
 from pathlib import Path
 
@@ -20,8 +21,9 @@ NAV = [
     ("procedures/", "特色手術", "Signature Surgeries"),
     ("research/", "研究與論文", "Research"),
     ("fellowship/", "研修與訪問", "Fellowship"),
+    ("gallery/", "活動剪影", "Gallery"),
     ("patients/", "病人專區", "For Patients"),
-    ("primer/", "脊椎入門", "Spine Primer"),
+    ("primer/", "脊椎專書", "Spine Primer"),
     ("contact/", "聯絡與掛號", "Contact"),
 ]
 
@@ -55,7 +57,7 @@ DOCTORS = [
     {
         "id": "lai",
         "zh": "賴伯亮",
-        "en": "Po-Liang Lai, MD",
+        "en": "Po-Liang Lai, MD, PhD",
         "title_zh": "林口長庚執行副院長、教授",
         "title_en": "Executive Vice Superintendent; Professor",
         "spec_zh": [
@@ -65,13 +67,13 @@ DOCTORS = [
             "骨水泥灌注治療骨質疏鬆骨折",
         ],
         "spec_en": [
-            "Neck, back and sciatic pain",
+            "Neck and shoulder pain, low back pain and sciatica",
             "Spondylolisthesis and scoliosis correction",
-            "Endoscopic laser discectomy and spinal tumour surgery",
+            "Endoscopic laser discectomy and spinal tumor surgery",
             "Cement augmentation for osteoporotic vertebral fractures",
         ],
         "bio_zh": "現任林口長庚執行副院長、長庚醫院教授及長庚大學醫學系兼任教授，並為骨科部脊椎科主治醫師。曾任骨科部副部主任及脊椎科科主任、骨骼關節研究中心主任。台灣大學醫學系畢業，清華大學化工研究所博士。曾於美國紐約州立大學擔任脊椎研究員，並赴韓國上溪白病院進修。",
-        "bio_en": "Executive Vice Superintendent of Linkou Chang Gung Memorial Hospital, Professor at Chang Gung Hospital and adjunct Professor at Chang Gung University, and an attending physician in the Spine Division. He is a former Deputy Chief of the Department and former Chief of the Spine Division. He graduated from National Taiwan University College of Medicine and holds a PhD from National Tsing Hua University. He was a spine research fellow at the State University of New York and completed further training at Sanggye Paik Hospital in Korea.",
+        "bio_en": "Executive Vice Superintendent of Linkou Chang Gung Memorial Hospital, Professor at Chang Gung Hospital and adjunct Professor at Chang Gung University, and an attending physician in the Spine Division. He is a former Deputy Chief of the Department, former Chief of the Spine Division and former director of the Bone and Joint Research Center. He graduated from National Taiwan University College of Medicine and holds a PhD from National Tsing Hua University. He was a spine research fellow at the State University of New York and completed further training at Sanggye Paik Hospital in Korea.",
         "photo": "po-liang-lai.jpg",
     },
     {
@@ -92,7 +94,7 @@ DOCTORS = [
             "Surgery for degenerative spine disease and disc arthroplasty",
             "Research on disc, notochordal and stem cells",
             "Vertebroplasty for osteoporosis",
-            "Surgery for spinal tumours and infection",
+            "Surgery for spinal tumors and infection",
         ],
         "bio_zh": "現任林口長庚骨科部脊椎科科主任、長庚醫院教授、長庚大學醫學系專任教授，並為台灣脊椎外科醫學會理事。曾任林口長庚骨骼關節研究中心主任。中國醫藥學院醫學系畢業，長庚大學臨床醫學研究所博士。",
         "bio_en": "Chief of the Spine Division, Professor at Chang Gung Memorial Hospital and full Professor at Chang Gung University, and a director of the Taiwan Spine Society. He is a former director of the Bone and Joint Research Center. He graduated from China Medical College and holds a PhD from the Graduate Institute of Clinical Medical Sciences, Chang Gung University.",
@@ -113,10 +115,10 @@ DOCTORS = [
         ],
         "spec_en": [
             "Disc herniation, spondylolisthesis, scoliosis and other degenerative disease",
-            "Spinal tumours and infection",
+            "Spinal tumors and infection",
             "Fractures and osteoporosis",
             "Vertebroplasty",
-            "Metastatic spinal disease",
+            "Metastatic spinal tumors",
         ],
         "bio_zh": "現任長庚醫院教授、長庚大學兼任教授及骨科部脊椎科主治醫師。曾任骨科部部主任及脊椎科科主任，並於 2010–2012 年擔任台灣脊椎外科醫學會理事長。中國醫藥學院醫學系畢業，曾於加拿大多倫多大學 Sunnybrook Medical Center 擔任研究員。",
         "bio_en": "Professor at Chang Gung Hospital, adjunct Professor at Chang Gung University, and attending physician in the Spine Division. He is a former Chief of the Department and former Chief of the Spine Division, and served as President of the Taiwan Spine Society in 2010–2012. He graduated from China Medical College and was a research fellow at Sunnybrook Medical Center, University of Toronto.",
@@ -139,7 +141,7 @@ DOCTORS = [
             "Cervical spine surgery",
             "Surgery for degenerative, infectious and neoplastic spinal disease",
             "Minimally invasive spine surgery",
-            "Disc arthroplasty and motion-preserving stabilisation",
+            "Disc arthroplasty and motion-preserving stabilization",
             "Disc chondrocyte regeneration research",
         ],
         "bio_zh": "現任長庚醫院教授、長庚大學兼任教授及骨科部脊椎科主治醫師。曾任骨科部副部主任及脊椎科科主任，並曾任台灣脊椎外科醫學會理事長、監事、理事及秘書長。台灣大學醫學系畢業。曾於美國雪城紐約州立大學醫學中心脊椎中心及美國鳳凰城貝諾神經中心擔任研究員。",
@@ -149,7 +151,7 @@ DOCTORS = [
     {
         "id": "hsieh",
         "zh": "謝明凱",
-        "en": "Ming-Kai Hsieh, MD",
+        "en": "Ming-Kai Hsieh, MD, PhD",
         "title_zh": "教授級主治醫師；台灣脊椎外科醫學會秘書長",
         "title_en": "Professor-level Attending Physician; Secretary-General, Taiwan Spine Society",
         "spec_zh": [
@@ -163,7 +165,7 @@ DOCTORS = [
         ],
         "spec_en": [
             "Spinal fractures and cement augmentation",
-            "Spinal tumour resection",
+            "Spinal tumor resection",
             "Spinal bone spurs and disc herniation",
             "Correction of scoliosis, kyphosis and spondylolisthesis",
             "Minimally invasive spine surgery",
@@ -173,120 +175,6 @@ DOCTORS = [
         "bio_zh": "現任林口長庚骨科部脊椎科教授級主治醫師、台灣脊椎外科醫學會秘書長。中國醫藥大學醫學系畢業，台灣大學生物科技研究所博士。",
         "bio_en": "Professor-level attending physician in the Spine Division at Linkou Chang Gung and Secretary-General of the Taiwan Spine Society. He graduated from China Medical University and holds a PhD from the Institute of Biotechnology, National Taiwan University.",
         "photo": "ming-kai-hsieh.jpg",
-    },
-    {
-        "id": "kao",
-        "zh": "高福成",
-        "en": "Fu-Cheng Kao, MD",
-        "title_zh": "副教授、骨科部脊椎科主治醫師；桃園長庚外科病房主任",
-        "title_en": "Associate Professor; Attending Physician, Spine Division; Chief of Surgical Wards, Taoyuan Chang Gung",
-        "spec_zh": [
-            "脊椎微創手術",
-            "外傷脊椎骨折",
-            "脊椎腫瘤切除重建手術",
-            "脊椎骨刺、椎間盤突出、下背痛及坐骨神經痛",
-            "頸椎病變及退化",
-            "脊椎側彎、駝背及滑脫之矯正治療",
-        ],
-        "spec_en": [
-            "Minimally invasive spine surgery",
-            "Traumatic spinal fractures",
-            "Resection and reconstruction of spinal tumours",
-            "Spinal bone spurs, disc herniation, low back pain and sciatica",
-            "Cervical spine disorders and degeneration",
-            "Correction of scoliosis, kyphosis and spondylolisthesis",
-        ],
-        "bio_zh": "現任財團法人長庚紀念醫院副教授、骨科部脊椎科主治醫師，以及桃園長庚紀念醫院外科病房主任。長庚大學醫學系畢業，清華大學原科院醫工博士。",
-        "bio_en": "Associate Professor at Chang Gung Memorial Hospital, attending physician in the Spine Division, and Chief of Surgical Wards at Taoyuan Chang Gung. He graduated from Chang Gung University School of Medicine and holds a PhD in biomedical engineering from National Tsing Hua University.",
-        "photo": "fu-cheng-kao.jpg",
-    },
-    {
-        "id": "chiu",
-        "zh": "邱炳燁",
-        "en": "Ping-Yeh Chiu, MD, PhD",
-        "title_zh": "副教授級主治醫師",
-        "title_en": "Associate Professor and Attending Physician",
-        "spec_zh": [
-            "頸椎脊髓病變與頸椎手術（含椎板成形術、頸椎人工椎間盤）",
-            "微創脊椎手術",
-            "脊椎感染",
-            "成人脊椎畸形",
-            "骨質疏鬆性脊椎壓迫性骨折",
-        ],
-        "spec_en": [
-            "Cervical myelopathy and cervical spine surgery, including laminoplasty and cervical disc arthroplasty",
-            "Minimally invasive spine surgery",
-            "Spinal infection",
-            "Adult spinal deformity",
-            "Osteoporotic vertebral compression fractures",
-        ],
-        "bio_zh": "現任骨科部脊椎科副教授級主治醫師，並擔任台灣脊椎微創醫學會副秘書長及台灣骨鬆肌少關節防治學會副秘書長。長庚大學醫學系畢業，國立臺灣大學應用力學研究所博士，曾任美國加州大學舊金山分校（UCSF）脊椎中心國際臨床研究員（International Clinical Fellow）。",
-        "bio_en": "Associate Professor and Attending Physician in the Spine Division. He is Deputy Secretary-General of the Taiwan Society of Minimally Invasive Spine Surgery and Deputy Secretary-General of the Taiwan Bone Muscle Joint Total Care Association. He graduated from Chang Gung University School of Medicine and holds a PhD from the Institute of Applied Mechanics, National Taiwan University, and completed an International Clinical Fellowship at the UCSF Spine Center.",
-        "photo": "ping-yeh-chiu.jpg",
-        "pubs": True,
-    },
-    {
-        "id": "hu",
-        "zh": "胡永學",
-        "en": "Yung-Hsueh Hu, MD",
-        "title_zh": "主治醫師、助理教授",
-        "title_en": "Attending Physician; Assistant Professor",
-        "spec_zh": [
-            "脊椎微創內視鏡手術",
-            "微創脊椎融合手術",
-            "脊椎腫瘤治療",
-            "脊椎外傷手術",
-            "脊椎翻修手術",
-        ],
-        "spec_en": [
-            "Minimally invasive endoscopic spine surgery",
-            "Minimally invasive fusion",
-            "Spinal tumour surgery",
-            "Spinal trauma",
-            "Revision spine surgery",
-        ],
-        "bio_zh": "現任長庚醫院助理教授、林口長庚主治醫師。台灣大學醫學系畢業。經歷包括林口長庚骨科 Fellow 及骨科住院醫師。",
-        "bio_en": "Assistant Professor at Chang Gung Hospital and attending physician at Linkou Chang Gung. He graduated from National Taiwan University College of Medicine and trained as an orthopaedic fellow and resident at Linkou Chang Gung.",
-        "photo": None,
-    },
-    {
-        "id": "yeh",
-        "zh": "葉祐成",
-        "en": "Yu-Cheng Yeh, MD",
-        "title_zh": "主治醫師、助理教授",
-        "title_en": "Attending Physician; Assistant Professor",
-        "spec_zh": [
-            "微創俯臥側方融合（prone lateral OLIF）、單通道與雙通道脊椎內視鏡手術",
-            "兒童脊椎側彎與成人脊椎畸形矯正",
-            "脊椎腫瘤手術（全椎體整塊切除、跨專科團隊治療）",
-            "頸椎與腰椎人工椎間盤置換、頸椎與上頸椎（C0–C2）手術",
-            "後縱韌帶骨化、黃韌帶鈣化等複雜脊椎手術",
-            "骨質疏鬆脊椎骨折、退化性脊椎疾病、脊椎翻修、感染與外傷手術",
-        ],
-        "spec_en": [
-            "Minimally invasive prone lateral OLIF; uniportal and biportal endoscopic spine surgery",
-            "Pediatric scoliosis and adult spinal deformity correction",
-            "Spinal tumor surgery (total en bloc spondylectomy, multidisciplinary treatment)",
-            "Cervical and lumbar artificial disc replacement; cervical and upper cervical (C0–C2) spine surgery",
-            "Complex spine surgery, including OPLL and calcification of the ligamentum flavum",
-            "Osteoporotic vertebral fractures, degenerative spinal disorders, revision surgery, spinal infections and spinal trauma",
-        ],
-        "bio_zh": "現任長庚醫院助理教授、骨科部脊椎科主治醫師。台灣大學醫學系畢業。曾於台大醫院脊椎腫瘤中心擔任研究員，並赴日本及中國多家醫院進修。",
-        "bio_en": "Assistant Professor at Chang Gung Hospital and attending physician in the Spine Division. He graduated from National Taiwan University College of Medicine and was a research fellow at the Spinal Tumour Center of National Taiwan University Hospital.",
-        "photo": "yu-cheng-yeh.jpg",
-    },
-    {
-        "id": "luo",
-        "zh": "羅安志",
-        "en": "An-Jhih Luo, MD",
-        "title_zh": "主治醫師、講師",
-        "title_en": "Attending Physician; Lecturer",
-        "spec_zh": ["脊椎外科"],
-        "spec_en": ["Spine surgery"],
-        "spec_tbd": True,
-        "bio_zh": "現任長庚醫院講師、林口長庚主治醫師。高雄醫學大學醫學系畢業。經歷包括骨科部脊椎科 Fellow 及林口長庚骨科住院醫師。",
-        "bio_en": "Lecturer at Chang Gung Hospital and attending physician at Linkou Chang Gung. He graduated from Kaohsiung Medical University and trained as a Spine Division fellow and as an orthopaedic resident at Linkou Chang Gung.",
-        "photo": None,
     },
     {
         "id": "yu",
@@ -313,6 +201,120 @@ DOCTORS = [
         "photo": None,
     },
     {
+        "id": "kao",
+        "zh": "高福成",
+        "en": "Fu-Cheng Kao, MD, PhD",
+        "title_zh": "副教授、骨科部脊椎科主治醫師；桃園長庚外科病房主任",
+        "title_en": "Associate Professor; Attending Physician, Spine Division; Chief of Surgical Wards, Taoyuan Chang Gung",
+        "spec_zh": [
+            "脊椎微創手術",
+            "外傷脊椎骨折",
+            "脊椎腫瘤切除重建手術",
+            "脊椎骨刺、椎間盤突出、下背痛及坐骨神經痛",
+            "頸椎病變及退化",
+            "脊椎側彎、駝背及滑脫之矯正治療",
+        ],
+        "spec_en": [
+            "Minimally invasive spine surgery",
+            "Traumatic spinal fractures",
+            "Resection and reconstruction of spinal tumors",
+            "Spinal bone spurs, disc herniation, low back pain and sciatica",
+            "Cervical spine disorders and degeneration",
+            "Correction of scoliosis, kyphosis and spondylolisthesis",
+        ],
+        "bio_zh": "現任財團法人長庚紀念醫院副教授、骨科部脊椎科主治醫師，以及桃園長庚紀念醫院外科病房主任。長庚大學醫學系畢業，清華大學原科院醫工博士。",
+        "bio_en": "Associate Professor at Chang Gung Memorial Hospital, attending physician in the Spine Division, and Chief of Surgical Wards at Taoyuan Chang Gung. He graduated from Chang Gung University School of Medicine and holds a PhD in biomedical engineering from National Tsing Hua University.",
+        "photo": "fu-cheng-kao.jpg",
+    },
+    {
+        "id": "chiu",
+        "zh": "邱炳燁",
+        "en": "Ping-Yeh Chiu, MD, PhD",
+        "title_zh": "副教授級主治醫師",
+        "title_en": "Associate Professor-level Attending Physician",
+        "spec_zh": [
+            "頸椎脊髓病變與頸椎手術（含椎板成形術、頸椎人工椎間盤）",
+            "微創脊椎手術",
+            "脊椎感染",
+            "成人脊椎畸形",
+            "骨質疏鬆性脊椎壓迫性骨折",
+        ],
+        "spec_en": [
+            "Cervical myelopathy and cervical spine surgery, including laminoplasty and cervical disc arthroplasty",
+            "Minimally invasive spine surgery",
+            "Spinal infection",
+            "Adult spinal deformity",
+            "Osteoporotic vertebral compression fractures",
+        ],
+        "bio_zh": "現任骨科部脊椎科副教授級主治醫師，並擔任台灣脊椎微創醫學會副秘書長及台灣骨鬆肌少關節防治學會副秘書長。長庚大學醫學系畢業，國立臺灣大學應用力學研究所博士，曾任美國加州大學舊金山分校（UCSF）脊椎中心國際臨床研究員（International Clinical Fellow）。",
+        "bio_en": "Associate Professor-level Attending Physician in the Spine Division. He is Deputy Secretary-General of the Taiwan Society of Minimally Invasive Spine Surgery and Deputy Secretary-General of the Taiwan Bone Muscle Joint Total Care Association. He graduated from Chang Gung University School of Medicine and holds a PhD from the Institute of Applied Mechanics, National Taiwan University, and completed an International Clinical Fellowship at the UCSF Spine Center.",
+        "photo": "ping-yeh-chiu.jpg",
+        "pubs": True,
+    },
+    {
+        "id": "yeh",
+        "zh": "葉祐成",
+        "en": "Yu-Cheng Yeh, MD",
+        "title_zh": "主治醫師、助理教授",
+        "title_en": "Attending Physician; Assistant Professor",
+        "spec_zh": [
+            "微創俯臥側方融合（prone lateral OLIF）、單通道與雙通道脊椎內視鏡手術",
+            "兒童脊椎側彎與成人脊椎畸形矯正",
+            "脊椎腫瘤手術（全椎體整塊切除、跨專科團隊治療）",
+            "頸椎與腰椎人工椎間盤置換、頸椎與上頸椎（C0–C2）手術",
+            "後縱韌帶骨化、黃韌帶鈣化等複雜脊椎手術",
+            "骨質疏鬆脊椎骨折、退化性脊椎疾病、脊椎翻修、感染與外傷手術",
+        ],
+        "spec_en": [
+            "Minimally invasive prone lateral OLIF; uniportal and biportal endoscopic spine surgery",
+            "Pediatric scoliosis and adult spinal deformity correction",
+            "Spinal tumor surgery (total en bloc spondylectomy, multidisciplinary treatment)",
+            "Cervical and lumbar artificial disc replacement; cervical and upper cervical (C0–C2) spine surgery",
+            "Complex spine surgery, including OPLL and calcification of the ligamentum flavum",
+            "Osteoporotic vertebral fractures, degenerative spinal disorders, revision surgery, spinal infections and spinal trauma",
+        ],
+        "bio_zh": "現任長庚醫院助理教授、骨科部脊椎科主治醫師。台灣大學醫學系畢業。曾於台大醫院脊椎腫瘤中心擔任研究員，並赴日本及中國多家醫院進修。",
+        "bio_en": "Assistant Professor at Chang Gung Hospital and attending physician in the Spine Division. He graduated from National Taiwan University College of Medicine and was a research fellow at the Spinal Tumor Center of National Taiwan University Hospital. He has also received further training at several hospitals in Japan and China.",
+        "photo": "yu-cheng-yeh.jpg",
+    },
+    {
+        "id": "hu",
+        "zh": "胡永學",
+        "en": "Yung-Hsueh Hu, MD",
+        "title_zh": "主治醫師、助理教授",
+        "title_en": "Attending Physician; Assistant Professor",
+        "spec_zh": [
+            "脊椎微創內視鏡手術",
+            "微創脊椎融合手術",
+            "脊椎腫瘤治療",
+            "脊椎外傷手術",
+            "脊椎翻修手術",
+        ],
+        "spec_en": [
+            "Minimally invasive endoscopic spine surgery",
+            "Minimally invasive fusion",
+            "Spinal tumor surgery",
+            "Spinal trauma",
+            "Revision spine surgery",
+        ],
+        "bio_zh": "現任長庚醫院助理教授、林口長庚主治醫師。台灣大學醫學系畢業。曾任林口長庚骨科研修醫師及骨科住院醫師。",
+        "bio_en": "Assistant Professor at Chang Gung Hospital and attending physician at Linkou Chang Gung. He graduated from National Taiwan University College of Medicine and trained as an orthopaedic fellow and resident at Linkou Chang Gung.",
+        "photo": None,
+    },
+    {
+        "id": "luo",
+        "zh": "羅安志",
+        "en": "An-Jhih Luo, MD",
+        "title_zh": "主治醫師、講師",
+        "title_en": "Attending Physician; Lecturer",
+        "spec_zh": ["脊椎外科"],
+        "spec_en": ["Spine surgery"],
+        "spec_tbd": True,
+        "bio_zh": "現任長庚醫院講師、林口長庚主治醫師。高雄醫學大學醫學系畢業。曾任骨科部脊椎科研修醫師及林口長庚骨科住院醫師。",
+        "bio_en": "Lecturer at Chang Gung Hospital and attending physician at Linkou Chang Gung. He graduated from Kaohsiung Medical University and trained as a Spine Division fellow and as an orthopaedic resident at Linkou Chang Gung.",
+        "photo": None,
+    },
+    {
         "id": "chen-wc",
         "zh": "陳韋誠",
         "en": "Wei-Cheng Chen, MD",
@@ -322,7 +324,7 @@ DOCTORS = [
         "spec_en": ["Spine surgery"],
         "spec_tbd": True,
         "bio_zh": "陽明交通大學醫學系畢業，現任林口長庚紀念醫院骨科部脊椎科主治醫師。",
-        "bio_en": "Graduated from National Yang Ming Chiao Tung University School of Medicine. Attending physician in the Spine Division, Department of Orthopaedic Surgery, Linkou Chang Gung Memorial Hospital.",
+        "bio_en": "Attending physician in the Spine Division, Department of Orthopaedic Surgery, Linkou Chang Gung Memorial Hospital. He graduated from National Yang Ming Chiao Tung University School of Medicine.",
         "photo": None,
     },
 ]
@@ -507,7 +509,6 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
         else f"Email: {email_link()}"
     )
     extra_scripts = f'  <script src="{prefix}js/publications.js"></script>\n' if slug == "research/" else ""
-    proto = "網站雛形，內容待確認。" if lang == "zh" else "Prototype for review. Content is pending confirmation."
     addr = (
         "桃園市龜山區復興街5號"
         if lang == "zh"
@@ -559,7 +560,6 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
         <p>{e(addr)}</p>
         <p>{footer_email}</p>
         <p><a href="{prefix}{"en/" if lang == "en" else ""}gallery/">{'活動剪影' if lang == 'zh' else 'Gallery'}</a></p>
-        <p>{e(proto)}</p>
       </div>
     </div>
   </footer>
@@ -609,7 +609,7 @@ def home(lang: str) -> str:
       <div class="stats">
         <div class="stat"><strong>13</strong><span>位脊椎科醫師</span></div>
         <div class="stat"><strong>26,313</strong><span>2016–2025 年手術與處置登錄筆數</span></div>
-        <div class="stat"><strong>2,631</strong><span>同期平均每年登錄筆數</span></div>
+        <div class="stat"><strong>2,631</strong><span>2016–2025 年平均每年登錄筆數</span></div>
       </div>
       <section class="section" style="margin-top:48px">
         <h2>關於本科</h2>
@@ -650,7 +650,7 @@ def home(lang: str) -> str:
       <div class="stats">
         <div class="stat"><strong>13</strong><span>Spine Division physicians</span></div>
         <div class="stat"><strong>26,313</strong><span>Surgical and procedural entries, 2016–2025</span></div>
-        <div class="stat"><strong>2,631</strong><span>Average entries per year in the same period</span></div>
+        <div class="stat"><strong>2,631</strong><span>Average annual entries, 2016–2025</span></div>
       </div>
       <section class="section" style="margin-top:48px">
         <h2>About the division</h2>
@@ -684,9 +684,9 @@ def about(lang: str) -> str:
       <div>
         <h2>我們的團隊</h2>
         <ul class="feature-points">
-          <li>照護頸椎、胸椎與腰椎。</li>
-          <li>重點：脊椎畸形矯正與微創手術。</li>
-          <li>臨床特色：微創融合、脊椎內視鏡手術、ROSA 機械手臂、矯正，以及腫瘤與感染手術。</li>
+          <li>本科診治頸椎、胸椎及腰椎疾病。</li>
+          <li>本科以脊椎畸形矯正與微創脊椎手術為主要特色。</li>
+          <li>手術項目包括微創融合、脊椎內視鏡手術、ROSA 機械手臂手術、脊椎畸形矯正，以及脊椎腫瘤與感染手術。</li>
         </ul>
         <p><a href="../gallery/">查看活動剪影</a></p>
       </div>
@@ -738,9 +738,9 @@ def about(lang: str) -> str:
       <div>
         <h2>Our team</h2>
         <ul class="feature-points">
-          <li>Care for the cervical, thoracic and lumbar spine.</li>
-          <li>Focus: spinal deformity correction and minimally invasive surgery.</li>
-          <li>Clinical strengths: minimally invasive fusion, endoscopic spine surgery, ROSA robotic assistance, deformity correction, and surgery for tumours and infections.</li>
+          <li>The division treats disorders of the cervical, thoracic and lumbar spine.</li>
+          <li>Our main areas of focus are spinal deformity correction and minimally invasive spine surgery.</li>
+          <li>Procedures include minimally invasive fusion, endoscopic spine surgery, ROSA robotic surgery, spinal deformity correction, and surgery for spinal tumors and infections.</li>
         </ul>
         <p><a href="../../en/gallery/">See the photo gallery</a></p>
       </div>
@@ -760,7 +760,7 @@ def about(lang: str) -> str:
           <tr><td>Osteoporotic vertebral compression fracture</td><td>6,375</td></tr>
           <tr><td>Lumbar disc herniation</td><td>5,894</td></tr>
           <tr><td>Spinal infections (pyogenic or tuberculous)</td><td>1,034</td></tr>
-          <tr><td>Spinal tumours (primary or metastatic)</td><td>550</td></tr>
+          <tr><td>Spinal tumors (primary or metastatic)</td><td>550</td></tr>
         </tbody>
       </table></div>
       <p class="muted">Other frequently recorded conditions include degenerative disc disease, degenerative lumbar scoliosis and segmental instability.</p>
@@ -769,10 +769,10 @@ def about(lang: str) -> str:
       <h2>The hospital and department</h2>
       <p>The Linkou campus is in Guishan, Taoyuan, beside Chang Gung Memorial Hospital Station (A8) on the Airport MRT. The hospital’s 2024 profile reported nearly 3,500 beds and 38 specialist treatment centers. The main orthopaedic wards are in the Rehabilitation Building: 7H and 7G on the seventh floor, and 6H and 6G on the sixth floor.</p>
       <div class="cards-2">
-        <article class="panel"><h3>Spine Division</h3><p>Operative and non-operative care for spinal disorders, from degenerative disease to deformity, fractures and tumours.</p></article>
+        <article class="panel"><h3>Spine Division</h3><p>Non-operative and operative care for cervical and lumbar degenerative disease and spinal stenosis, as well as complex deformity, trauma and tumors.</p></article>
         <article class="panel"><h3>Joint Reconstruction</h3><p>Primary and revision hip and knee replacement, including treatment of periprosthetic joint infection.</p></article>
         <article class="panel"><h3>Sports Medicine</h3><p>Arthroscopic and joint-preserving treatment for sports injuries.</p></article>
-        <article class="panel"><h3>Trauma and paediatric orthopaedics</h3><p>Fixation and reconstruction for complex fractures, and care for children’s fractures, congenital disorders and scoliosis.</p></article>
+        <article class="panel"><h3>Trauma and Pediatric Orthopaedics</h3><p>Fixation and reconstruction for complex fractures, and care for children’s fractures, congenital disorders and scoliosis.</p></article>
       </div>
     </section>
     <section class="section">
@@ -789,7 +789,7 @@ def team(lang: str) -> str:
     for doc in DOCTORS:
         photo = doc["photo"]
         src = f"{p}images/portraits/{photo}" if photo else f"{p}images/portraits/placeholder.svg"
-        alt = (f"{doc['zh']}醫師" if lang == "zh" else doc["en"]) if photo else ("人像待補" if lang == "zh" else "Portrait to be added")
+        alt = (f"{doc['zh']}醫師" if lang == "zh" else doc["en"]) if photo else ""
         name = doc["zh"] if lang == "zh" else doc["en"]
         sub = doc["en"] if lang == "zh" else ""
         title = doc["title_zh"] if lang == "zh" else doc["title_en"]
@@ -798,33 +798,26 @@ def team(lang: str) -> str:
         spec_html = "".join(f"<li>{e(item)}</li>" for item in specs)
         extra = ""
         if doc.get("spec_tbd"):
-            extra = f'<p><span class="tbd">{"詳細專長待補" if lang == "zh" else "Detailed specialties to be added"}</span></p>'
-        if doc.get("pubs") or representative_papers(doc["id"]):
-            pubs = "代表論文：見研究與論文頁" if lang == "zh" else "Representative publications: see the Research page"
-        else:
-            pubs = ""
+            extra = ""
+        pubs = ""
         photo_note = ""
         if not photo:
-            photo_note = f'<p class="muted">{"人像待補" if lang == "zh" else "Portrait to be added"}</p>'
+            photo_note = ""
         cards.append(f"""
         <article class="doctor" id="{doc['id']}">
           <div class="doctor-photo"><img src="{src}" alt="{e(alt)}"></div>
           <div class="doctor-body">
             <h2>{e(name)}</h2>
-            {f'<p class="en-name">{e(sub)}</p>' if sub else ''}
-            <p class="title">{e(title)}</p>
-            {photo_note}
+{('            <p class="en-name">' + e(sub) + '</p>\n') if sub else ''}            <p class="title">{e(title)}</p>
             <ul>{spec_html}</ul>
-            {extra}
             <p class="bio">{e(bio)}</p>
-            {f'<p class="pubs">{e(pubs)}</p>' if pubs else ''}
           </div>
         </article>""")
     if lang == "zh":
-        intro = "十三位醫師以相同卡片呈現。已上傳資料者依最新上傳內容；其餘醫師先依既有公開資料整理，職稱與專長待本人確認。缺少人像者以一致的佔位圖表示。"
+        intro = "認識本科十三位醫師，了解各醫師的職稱、專長與經歷。"
         h1, eye = "醫師團隊", "醫師團隊"
     else:
-        intro = "The thirteen physicians are presented in the same card format. Where a physician has uploaded materials, those details are used. Other profiles currently follow existing public information and await confirmation. Missing portraits use the same placeholder."
+        intro = "Meet the division’s thirteen physicians and learn about their titles, specialties and experience."
         h1, eye = "Physician team", "Team"
     return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">{eye}</p><h1>{h1}</h1><p>{e(intro)}</p></div></section>
@@ -838,13 +831,13 @@ def procedures(lang: str) -> str:
     p = "../" if lang == "zh" else "../../"
     if lang == "zh":
         return f"""
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">特色手術</p><h1>依病情選擇治療方式</h1><p>說明治療目的、風險與其他選擇，與病人及家人共同決定。</p></div></section>
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">特色手術</p><h1>依病情選擇治療方式</h1><p>本科會向病人及家人說明治療目的、風險與其他選擇，並共同決定治療方式。</p></div></section>
   <main id="content"><div class="wrap">
     <section class="section"><h2>脊椎微創融合手術</h2>
       {feature_grid("zh", MIS_FEATURES, p)}
       <ul class="feature-points">
-        <li>椎間盤突出、椎管狹窄或滑脫：先評估單純減壓是否足夠。</li>
-        <li>需要穩定時，合併融合。</li>
+        <li>對於椎間盤突出、椎管狹窄或脊椎滑脫，本科會先評估單純減壓是否足夠。</li>
+        <li>需要增加脊椎穩定度時，會一併進行融合手術。</li>
         <li>術式包括微創經椎間孔腰椎椎體間融合術（MIS TLIF）與後外側融合術（PLF）。</li>
         <li>適合者可考慮人工椎間盤置換。</li>
       </ul>
@@ -852,29 +845,29 @@ def procedures(lang: str) -> str:
     <section class="section"><h2>脊椎內視鏡手術</h2>
       {feature_grid("zh", ENDO_FEATURES, p)}
       <ul class="feature-points">
-        <li>經小切口，以內視鏡進行減壓。</li>
-        <li>用於適合的椎間盤突出或椎管狹窄。</li>
+        <li>手術經由小切口，以內視鏡進行神經減壓。</li>
+        <li>適用於經評估適合此術式的椎間盤突出或椎管狹窄病人。</li>
       </ul>
     </section>
     <section class="section"><h2>頸椎手術與椎板成形術</h2>
       <ul class="feature-points">
-        <li>頸椎脊髓病變：前路或後路減壓。</li>
+        <li>頸椎脊髓病變可採前路或後路減壓手術。</li>
         <li>多節段病變可考慮椎板成形術，以保留活動度。</li>
-        <li>適合保留活動者，可考慮頸椎人工椎間盤。</li>
+        <li>適合保留頸椎活動度的病人，可考慮頸椎人工椎間盤置換。</li>
       </ul>
     </section>
     <section class="section"><h2>脊椎側彎與駝背矯正</h2>
       <ul class="feature-points">
         <li>規劃從站立全脊椎 X 光開始。</li>
         <li>評估正面與側面排列，決定矯正目標與固定範圍。</li>
-        <li>涵蓋青少年側彎、成人退化性側彎、駝背與矢狀面失衡。</li>
+        <li>治療範圍包括青少年側彎、成人退化性側彎、駝背與矢狀面失衡。</li>
       </ul>
     </section>
     <section class="section"><h2>腫瘤、感染與骨折重建</h2>
       {feature_grid("zh", TUMOUR_FEATURES, p)}
       <ul class="feature-points">
-        <li>依神經受壓、骨質與穩定度，規劃減壓、清創、固定或重建。</li>
-        <li>感染：清除感染組織，必要時固定或融合。</li>
+        <li>本科依神經受壓情形、骨質與脊椎穩定度，規劃減壓、清創、固定或重建手術。</li>
+        <li>脊椎感染手術以清除感染組織為主，必要時進行固定或融合。</li>
         <li>部分骨質疏鬆性壓迫骨折可考慮椎體成形術。</li>
       </ul>
     </section>
@@ -889,19 +882,19 @@ def procedures(lang: str) -> str:
       <ul class="feature-points">
         <li>用於脊椎相關疼痛的診斷與治療。</li>
         <li>影像導引下，將藥物注射到目標神經周圍。</li>
-        <li>常見方式：選擇性神經根阻斷、硬脊膜外注射、小面關節阻斷。</li>
+        <li>常見方式包括選擇性神經根阻斷、硬脊膜外注射及小面關節阻斷。</li>
       </ul>
     </section>
   </div></main>
 """
     return f"""
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">Signature surgeries</p><h1>Treatment chosen for the condition</h1><p>We explain the purpose, risks and alternatives, and decide together with patients and families.</p></div></section>
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">Signature surgeries</p><h1>Treatment chosen for the condition</h1><p>We explain the purpose and risks of treatment, as well as the alternatives, and decide on a course of treatment with patients and their families.</p></div></section>
   <main id="content"><div class="wrap">
     <section class="section"><h2>Minimally invasive spinal fusion</h2>
       {feature_grid("en", MIS_FEATURES, p)}
       <ul class="feature-points">
-        <li>For disc herniation, spinal stenosis or spondylolisthesis, first assess whether decompression alone is enough.</li>
-        <li>Fusion is added when stability is needed.</li>
+        <li>For disc herniation, spinal stenosis or spondylolisthesis, the division first assesses whether decompression alone is sufficient.</li>
+        <li>Fusion is added when the spine needs additional stability.</li>
         <li>Procedures include minimally invasive transforaminal lumbar interbody fusion (MIS TLIF) and posterolateral fusion (PLF).</li>
         <li>Artificial disc replacement is an option for suitable patients.</li>
       </ul>
@@ -909,29 +902,29 @@ def procedures(lang: str) -> str:
     <section class="section"><h2>Endoscopic spine surgery</h2>
       {feature_grid("en", ENDO_FEATURES, p)}
       <ul class="feature-points">
-        <li>Decompression through a small incision, using an endoscope.</li>
-        <li>Used for suitable disc herniation or spinal stenosis.</li>
+        <li>The procedure uses an endoscope to decompress nerves through a small incision.</li>
+        <li>It is used for suitable patients with disc herniation or spinal stenosis.</li>
       </ul>
     </section>
     <section class="section"><h2>Cervical surgery and laminoplasty</h2>
       <ul class="feature-points">
-        <li>Cervical myelopathy: anterior or posterior decompression.</li>
+        <li>Cervical myelopathy can be treated with anterior or posterior decompression.</li>
         <li>Multilevel disease may be treated with laminoplasty, which aims to preserve motion.</li>
         <li>Cervical disc arthroplasty is an option when motion preservation is appropriate.</li>
       </ul>
     </section>
-    <section class="section"><h2>Scoliosis and deformity correction</h2>
+    <section class="section"><h2>Scoliosis and kyphosis correction</h2>
       <ul class="feature-points">
         <li>Planning begins with standing whole-spine radiographs.</li>
-        <li>Front and side alignment guide the correction goals and fusion levels.</li>
-        <li>Includes adolescent scoliosis, adult degenerative scoliosis, kyphosis and sagittal imbalance.</li>
+        <li>Frontal and lateral alignment guide the correction goals and fusion levels.</li>
+        <li>The division treats adolescent scoliosis, adult degenerative scoliosis, kyphosis and sagittal imbalance.</li>
       </ul>
     </section>
-    <section class="section"><h2>Reconstruction for tumours, infection and fractures</h2>
+    <section class="section"><h2>Reconstruction for tumors, infection and fractures</h2>
       {feature_grid("en", TUMOUR_FEATURES, p)}
       <ul class="feature-points">
         <li>Nerve compression, bone quality and stability guide decompression, debridement, fixation or reconstruction.</li>
-        <li>Infection: remove infected tissue, and fix or fuse the spine when needed.</li>
+        <li>Surgery for spinal infection removes infected tissue, with fixation or fusion when needed.</li>
         <li>Vertebroplasty is an option for selected osteoporotic compression fractures.</li>
       </ul>
     </section>
@@ -942,11 +935,11 @@ def procedures(lang: str) -> str:
       {feature_grid("en", ROSA_FEATURES, p)}
       <p>Robotic assistance helps position instruments along the planned trajectory.</p>
     </section>
-    <section class="section"><h2>Nerve block therapy</h2>
+    <section class="section"><h2>Nerve blocks</h2>
       <ul class="feature-points">
         <li>Used to diagnose and treat spine-related pain.</li>
         <li>Under image guidance, medicine is injected near the target nerve.</li>
-        <li>Common techniques: selective nerve root block, epidural injection and facet joint block.</li>
+        <li>Common techniques include selective nerve root blocks, epidural injections and facet joint blocks.</li>
       </ul>
     </section>
   </div></main>
@@ -1055,6 +1048,30 @@ def publication_categories_html(lang: str) -> str:
 
 
 def research(lang: str) -> str:
+    import hashlib
+
+    body = research_base(lang)
+    path = ROOT / "data" / "publication_annotations.json"
+    if not path.exists():
+        return body
+    annotations = json.loads(path.read_text(encoding="utf-8")).get(lang, {})
+
+    def annotate(match):
+        item = match.group(0)
+        key = hashlib.sha256(item.encode("utf-8")).hexdigest()[:20]
+        note = annotations.get(key)
+        if not note:
+            return item
+        if "html" in note:
+            return note["html"]
+        marker = "</p></li>"
+        before, sep, after = item.rpartition(marker)
+        return before + f' <span class="journal-if">IF {e(note["if"])}</span>' + sep + after
+
+    return re.sub(r"<li(?: [^>]*)?>.*?</li>", annotate, body, flags=re.S)
+
+
+def research_base(lang: str) -> str:
     p = "../" if lang == "zh" else "../../"
     total = publication_count()
     cards = []
@@ -1066,7 +1083,7 @@ def research(lang: str) -> str:
 
     if lang == "zh":
         return f"""
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">研究與論文</p><h1>從臨床問題到發表</h1><p>團隊研究涵蓋脊椎變形與影像分析、微創手術、脊椎固定、感染與腫瘤，以及手術前後照護。</p></div></section>
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">研究與論文</p><h1>從臨床問題到發表</h1><p>團隊研究涵蓋脊椎畸形與影像分析、微創手術、脊椎固定、感染與腫瘤，以及手術前後照護。</p></div></section>
   <main id="content"><div class="wrap">
     <section class="section">
       <h2>研究影像</h2>
@@ -1081,7 +1098,8 @@ def research(lang: str) -> str:
     </section>
     <section class="section">
       <h2>本科論文</h2>
-      <p>本科共 {total} 篇論文，依研究主題分類。點選分類展開完整列表，各分類內由新到舊排列。本科成員以標示顯示。</p>
+      <p>本科共 {total} 篇論文，依研究主題分類。點選分類可展開完整列表，各分類內由新到舊排列。深藍色標示者為本科成員。</p>
+      <p class="if-note">IF（影響係數）：2025 年 Journal Citation Reports</p>
       <div id="pub-app" data-lang="zh">
         <form class="pub-filters" action="#" onsubmit="return false">
           <label>搜尋<input id="pub-search" type="search" placeholder="標題、作者、期刊或 DOI" autocomplete="off"></label>
@@ -1096,13 +1114,12 @@ def research(lang: str) -> str:
     </section>
     <section class="section">
       <h2>各醫師代表論文</h2>
-      <p>每位醫師的代表論文。</p>
       <div class="cards-2">{''.join(cards)}</div>
     </section>
   </div></main>
 """
     return f"""
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">Research and publications</p><h1>From clinical questions to publication</h1><p>The division’s research includes spinal deformity and imaging, minimally invasive surgery, spinal fixation, infection and tumours, and care before and after surgery.</p></div></section>
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">Research and publications</p><h1>From clinical questions to publication</h1><p>The division’s research includes spinal deformity and imaging, minimally invasive surgery, spinal fixation, infection and tumors, and care before and after surgery.</p></div></section>
   <main id="content"><div class="wrap">
     <section class="section">
       <h2>Research images</h2>
@@ -1117,7 +1134,8 @@ def research(lang: str) -> str:
     </section>
     <section class="section">
       <h2>Division publications</h2>
-      <p>The division list contains {total} papers, grouped by research topic. Open a category to see the full list. Within each category, papers are arranged from newest to oldest. Division members are marked.</p>
+      <p>The Spine Division has {total} papers, grouped by research topic. Open a category to see the full list. Within each category, papers are arranged from newest to oldest. Division members are highlighted in dark blue.</p>
+      <p class="if-note">IF (impact factor): 2025 Journal Citation Reports</p>
       <div id="pub-app" data-lang="en">
         <form class="pub-filters" action="#" onsubmit="return false">
           <label>Search<input id="pub-search" type="search" placeholder="Title, author, journal or DOI" autocomplete="off"></label>
@@ -1132,7 +1150,6 @@ def research(lang: str) -> str:
     </section>
     <section class="section">
       <h2>Representative publications by physician</h2>
-      <p>Representative papers for each physician.</p>
       <div class="cards-2">{''.join(cards)}</div>
     </section>
   </div></main>
@@ -1162,7 +1179,7 @@ def fellowship(lang: str) -> str:
     <section class="section">
       <h2>申請步驟</h2>
       <ol class="steps">
-        <li>向脊椎科提出履歷、職位、起訖日期與學習目標。請寄至 {email_link()}。</li>
+        <li>向脊椎科提供履歷、職位、預計起訖日期與學習目標。請寄至 {email_link()}。</li>
         <li>本科確認接待後，透過骨科部秘書提出正式申請。文件須以英文準備，共 12 項。</li>
         <li>醫院正式核准後，可向本科申請邀請函。簽證與交通由申請人自行安排。</li>
       </ol>
@@ -1183,7 +1200,13 @@ def fellowship(lang: str) -> str:
         <li>英文健康報告，供長庚家庭醫學科審閱</li>
         <li>旅遊與醫療保險證明</li>
       </ol>
-      <p><span class="tbd">申請表單下載待補</span>　正式表格將由本科提供。</p>
+      <p>請下載以下英文版正式申請文件。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="{p}files/1-1-orthopaedic-training-application.doc" download>下載申請表（英文）</a>
+        <a class="btn btn-primary" href="{p}files/1-2-orthopaedic-application-checklist.doc" download>下載申請文件檢核表（英文）</a>
+        <a class="btn btn-primary" href="{p}files/2-non-disclosure-agreement-ed14.docx" download>下載保密同意書第 14 版（英文）</a>
+        <a class="btn btn-primary" href="{p}files/3-health-report-checklist-v4.docx" download>下載健康報告檢查項目表（英文）</a>
+      </div>
     </section>
     <section class="section split">
       <div>
@@ -1193,7 +1216,7 @@ def fellowship(lang: str) -> str:
         <p><a href="{past}">查看歷年訪問醫師</a>　<a href="../gallery/#international">查看國際交流照片</a></p>
       </div>
       <div>
-        <figure class="figure"><img src="{p}images/campus-map.jpg" alt="林口院區英文示意地圖"><figcaption>林口院區示意圖。圖面文字為英文，中英文頁使用同一張圖。</figcaption></figure>
+        <figure class="figure"><img src="{p}images/campus-map.jpg" alt="林口院區英文示意地圖"><figcaption>林口院區示意圖（英文標示）。</figcaption></figure>
         <figure class="figure" style="margin-top:16px"><img src="{p}images/dormitory.jpg" alt="醫院宿舍內部"><figcaption>醫院宿舍內部。</figcaption></figure>
       </div>
     </section>
@@ -1229,8 +1252,8 @@ def fellowship(lang: str) -> str:
         <li>Copy of passport</li>
         <li>Passport-size photograph</li>
         <li>Degree certificate or diploma in English</li>
-        <li>Medical registration or licence</li>
-        <li>Orthopaedic specialist licence</li>
+        <li>Medical registration or license</li>
+        <li>Orthopaedic specialist license</li>
         <li>Employment certificate issued within the last six months, documenting more than one year of work experience</li>
         <li>Recommendation from the employing hospital, on dated letterhead and signed by the referee</li>
         <li>Signed confidentiality and personal data agreement, edition 14, dated within the last six months</li>
@@ -1239,7 +1262,13 @@ def fellowship(lang: str) -> str:
         <li>Health report in English, for review by CGMH Family Medicine</li>
         <li>Proof of travel and medical insurance</li>
       </ol>
-      <p><span class="tbd">Application forms to be added</span> The official forms will be provided by the division.</p>
+      <p>Download the official application documents below.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="{p}files/1-1-orthopaedic-training-application.doc" download>Download application form</a>
+        <a class="btn btn-primary" href="{p}files/1-2-orthopaedic-application-checklist.doc" download>Download application checklist</a>
+        <a class="btn btn-primary" href="{p}files/2-non-disclosure-agreement-ed14.docx" download>Download non-disclosure agreement, edition 14</a>
+        <a class="btn btn-primary" href="{p}files/3-health-report-checklist-v4.docx" download>Download health report checklist</a>
+      </div>
     </section>
     <section class="section split">
       <div>
@@ -1249,7 +1278,7 @@ def fellowship(lang: str) -> str:
         <p><a href="{past}">See past fellows and visiting physicians</a> · <a href="../../en/gallery/#international">See international exchange photos</a></p>
       </div>
       <div>
-        <figure class="figure"><img src="{p}images/campus-map.jpg" alt="Schematic map of the Linkou campus"><figcaption>Linkou campus map. The same image is used on the Chinese and English pages.</figcaption></figure>
+        <figure class="figure"><img src="{p}images/campus-map.jpg" alt="Schematic map of the Linkou campus"><figcaption>Linkou campus map.</figcaption></figure>
         <figure class="figure" style="margin-top:16px"><img src="{p}images/dormitory.jpg" alt="Inside the hospital dormitory"><figcaption>Inside the hospital dormitory.</figcaption></figure>
       </div>
     </section>
@@ -1263,31 +1292,31 @@ VISITS = [
          "10 月 19–24 日 · 日本聖隷佐倉市民病院骨科",
          "19–24 October · Department of Orthopaedic Surgery, Seirei Sakura Citizen Hospital, Japan",
          "飯島醫師來訪，與脊椎科團隊討論罕見併發症。",
-         "Dr Iijima discussed a rare complication with the Linkou spine team.",
-         [("iijima-team.jpg", "飯島醫師與林口長庚脊椎科團隊合影。", "Dr Iijima with the Spine Division team at Linkou.")]),
+         "Dr. Iijima visited and discussed rare complications with the Linkou Spine Division team.",
+         [("iijima-team.jpg", "飯島醫師與林口長庚脊椎科團隊合影。", "Dr. Iijima with the Spine Division team at Linkou.")]),
         ("穂積崇史與武田拓時", "Takashi Hozumi and Takuto Takeda",
          "10 月 26–30 日 · 日本千葉大學",
          "26–30 October · Chiba University, Japan",
          "兩位千葉大學醫師在臺大醫院完成首週研修後，於第二週參訪林口長庚脊椎科。",
          "The two Chiba University physicians visited the Spine Division in the second week of the exchange, after a week at National Taiwan University Hospital.",
-         [("chiba-2026-team.jpg", "千葉大學訪問醫師與林口長庚脊椎科團隊合影。", "Dr Takashi Hozumi and Dr Takuto Takeda with the Linkou spine team.")]),
+         [("chiba-2026-team.jpg", "千葉大學訪問醫師與林口長庚脊椎科團隊合影。", "Dr. Takashi Hozumi and Dr. Takuto Takeda with the Linkou Spine Division team.")]),
         ("台灣脊椎外科醫學會訪問團", "Taiwan Spine Society visiting delegation",
          "3 月 13 日 · 短期交流",
          "13 March · Short-term exchange",
          "來自亞洲五國的醫師參與交流，包括日本的 Ryo Fujita 與 Shuichiro Masuda、韓國的 Gumin Jeong、馬來西亞的 Khoh Phaik Shan、新加坡的 Jiang Lei，以及泰國的 Bunyaporn Wuttiworawanit 與 Kantadon Prateepswangwong。",
          "Physicians from five Asian countries took part, including Ryo Fujita and Shuichiro Masuda from Japan, Gumin Jeong from South Korea, Khoh Phaik Shan from Malaysia, Jiang Lei from Singapore, and Bunyaporn Wuttiworawanit and Kantadon Prateepswangwong from Thailand.",
-         [("twss-2026.jpg", "訪問團成員於交流會講授原發性脊椎腫瘤。", "A visiting physician presents a lecture on primary spinal tumours.")]),
+         [("twss-2026.jpg", "訪問團成員於交流會講授原發性脊椎腫瘤。", "A visiting physician presents a lecture on primary spinal tumors.")]),
         ("Christopher P. Ames, MD", "Christopher P. Ames, MD",
          "3 月 12 日 · 美國加州大學舊金山分校",
          "12 March · University of California, San Francisco, USA",
          "Ames 醫師來訪林口長庚脊椎科。他是 UCSF 神經外科及骨科臨床教授，專長為成人脊椎畸形與脊椎腫瘤手術。",
-         "Dr Ames visited the Spine Division. He is a clinical professor of neurological surgery and orthopaedic surgery at UCSF, with a focus on adult spinal deformity and spinal tumours.",
-         [("ames-2026.jpg", "Christopher P. Ames 醫師與林口長庚脊椎科團隊合影。", "Dr Christopher P. Ames with the Linkou Spine Division team.")]),
+         "Dr. Ames visited the Spine Division. He is a clinical professor of neurological surgery and orthopaedic surgery at UCSF, with a focus on adult spinal deformity and spinal tumors.",
+         [("ames-2026.jpg", "Christopher P. Ames 醫師與林口長庚脊椎科團隊合影。", "Dr. Christopher P. Ames with the Linkou Spine Division team.")]),
         ("CSRS-AP 頸椎講習會與大體手術工作坊", "CSRS-AP cervical spine course and cadaver workshop",
          "2026 年 1 月 17–18 日 · 林口長庚紀念醫院",
          "17–18 January 2026 · Linkou Chang Gung Memorial Hospital",
          "課程由 CSRS-AP、林口長庚骨科部脊椎科、台灣脊椎外科醫學會及台灣脊椎微創醫學會共同舉辦。國際講師包括日本湯川泰紹與三原久範、韓國 Jong-Beom Park、Kyung-Chung Kang、Kang Taek Lim 與 Jae Jun Yang，以及新加坡 Gabriel Liu。",
-         "The course was organised jointly by CSRS-AP, the Spine Division, the Taiwan Spine Society and the Taiwan Society of Minimally Invasive Spine Surgery. International faculty included Yasutsugu Yukawa and Hisanori Mihara from Japan, Jong-Beom Park, Kyung-Chung Kang, Kang Taek Lim and Jae Jun Yang from South Korea, and Gabriel Liu from Singapore.",
+         "The course was organized jointly by CSRS-AP, the Spine Division, the Taiwan Spine Society and the Taiwan Society of Minimally Invasive Spine Surgery. International faculty included Yasutsugu Yukawa and Hisanori Mihara from Japan, Jong-Beom Park, Kyung-Chung Kang, Kang Taek Lim and Jae Jun Yang from South Korea, and Gabriel Liu from Singapore.",
          [("csrs-foyer.jpg", "會議廳外，與會醫師在展區交流。", "Conference delegates in the exhibition area."),
           ("csrs-workshop.jpg", "頸椎大體手術工作坊講師與學員合影。", "Faculty and participants at the cervical spine cadaver workshop."),
           ("csrs-faculty.jpg", "工作坊休息時，國際講師合影。", "Workshop faculty during a break.")]),
@@ -1297,19 +1326,19 @@ VISITS = [
          "2025 年 11 月 10 至 14 日 · 日本千葉大學骨科",
          "10–14 November 2025 · Department of Orthopaedic Surgery, Chiba University, Japan",
          "水谷醫師在林口長庚觀摩脊椎手術，並在病例討論會上分享千葉大學的研究。",
-         "Dr Mizutani observed spine surgery and presented research from Chiba University at the division case conference.",
+         "Dr. Mizutani observed spine surgery and presented research from Chiba University at the division case conference.",
          [("mizutani-2025.jpg", "千葉大學參訪期間，於林口長庚會議室交流。", "Certificate presentation in the conference room during the Chiba University exchange.")]),
         ("Femi Olu Taiwo", "Femi Olu Taiwo",
          "院方核准進修期間：2025 年 8 月 1 日至 11 月 1 日 · 奈及利亞 Jos University Teaching Hospital",
          "Approved fellowship: 1 August–1 November 2025 · Jos University Teaching Hospital, Nigeria",
          "Taiwo 醫師繼 2015 年在林口長庚脊椎科進修後，於 2025 年再度來訪，重點為微創脊椎手術與脊椎側彎。",
-         "After an initial fellowship in 2015, Dr Taiwo returned in 2025 for further training in minimally invasive spine surgery and scoliosis.",
-         [("taiwo-2025.jpg", "Taiwo 醫師與林口長庚脊椎科團隊合影。", "Dr Taiwo with the Linkou Spine Division team.")]),
+         "After an initial fellowship in 2015, Dr. Taiwo returned in 2025 for further training in minimally invasive spine surgery and scoliosis.",
+         [("taiwo-2025.jpg", "Taiwo 醫師與林口長庚脊椎科團隊合影。", "Dr. Taiwo with the Linkou Spine Division team.")]),
         ("Tomonori Morita 與 Toru Doi", "Tomonori Morita and Toru Doi",
          "3 月 11 日 · 日本 JSSR 交流計畫",
          "11 March · JSSR travelling fellowship, Japan",
          "札幌醫科大學的 Morita 醫師與東京女子醫科大學的 Doi 醫師透過 JSSR 交流計畫來訪。",
-         "Dr Tomonori Morita of Sapporo Medical University and Dr Toru Doi of Tokyo Women’s Medical University visited through the JSSR exchange programme.",
+         "Dr. Tomonori Morita of Sapporo Medical University and Dr. Toru Doi of Tokyo Women’s Medical University visited through the JSSR exchange program.",
          []),
     ]),
     ("2024", [
@@ -1323,27 +1352,27 @@ VISITS = [
          "2024 年 11 月 16 日 · 林口長庚紀念醫院",
          "16 November 2024 · Linkou Chang Gung Memorial Hospital",
          "林口長庚與台灣脊椎外科醫學會合辦。講者包括新加坡的 Jacob Oh、澳洲的 John Choi 與 Steven Yang，以及泰國的 Padungcharn Nivatpumin。",
-         "The hospital and the Taiwan Spine Society jointly organised the forum. Speakers included Jacob Oh from Singapore, John Choi and Steven Yang from Australia, and Padungcharn Nivatpumin from Thailand.",
+         "The hospital and the Taiwan Spine Society jointly organized the forum. Speakers included Jacob Oh from Singapore, John Choi and Steven Yang from Australia, and Padungcharn Nivatpumin from Thailand.",
          [("forum-2024.jpg", "論壇講者與主辦團隊合影。", "Forum speakers and hosts at Linkou Chang Gung Memorial Hospital."),
-          ("forum-poster.jpg", "論壇海報。圖面同時有中文與英文。", "Forum poster. The poster itself is bilingual.")]),
+          ("forum-poster.jpg", "論壇中英文海報。", "Bilingual forum poster.")]),
         ("Takeo Furuya", "Takeo Furuya",
          "2024 年 11 月 4 日至 10 日 · 日本千葉大學醫院骨科",
          "4–10 November 2024 · Chiba University Hospital, Japan",
          "Furuya 醫師在林口長庚脊椎科短期進修，專長為頸椎與脊髓疾病，此行關心術後復健、追蹤照護與手術團隊分工。",
-         "Dr Furuya undertook a short-term clinical fellowship. His specialty is cervical spine and spinal cord disorders. The visit focused on postoperative rehabilitation, follow-up care and team roles.",
-         [("furuya-2024.jpg", "Furuya 醫師與林口長庚脊椎科團隊合影。", "Dr Furuya with the Linkou Spine Division team.")]),
+         "Dr. Furuya undertook a short-term clinical fellowship. His specialty is cervical spine and spinal cord disorders. The visit focused on postoperative rehabilitation, follow-up care and team roles.",
+         [("furuya-2024.jpg", "Furuya 醫師與林口長庚脊椎科團隊合影。", "Dr. Furuya with the Linkou Spine Division team.")]),
         ("中野正人（Masato Nakano）", "Masato Nakano",
          "2024 年 10 月 21 日 · 日本 JSSR 訪問學者計畫",
          "21 October 2024 · JSSR Visiting Scholar Program, Japan",
          "高岡市民病院骨科中野醫師參訪本科，學術主題為骨質疏鬆患者的脊椎手術規劃與治療。",
-         "Dr Masato Nakano of Takaoka City Hospital visited the division. His programme focused on surgical planning and treatment for patients with osteoporosis.",
+         "Dr. Masato Nakano of Takaoka City Hospital visited the division. His program focused on surgical planning and treatment for patients with osteoporosis.",
          []),
         ("May Faye De Vera Quinto", "May Faye De Vera Quinto",
          "2024 年 9 月 1 日至 2025 年 5 月 1 日 · 菲律賓",
          "1 September 2024–1 May 2025 · Philippines",
          "Quinto 醫師在林口長庚脊椎科進行為期八個月的脊椎外科臨床進修。",
-         "Dr Quinto undertook an eight-month clinical fellowship in spine surgery at Linkou Chang Gung Memorial Hospital.",
-         [("may-meeting.jpg", "Quinto 醫師進修期間與脊椎科團隊於會議室合影。", "Dr Quinto with the spine team in the conference room during her fellowship.")]),
+         "Dr. Quinto undertook an eight-month clinical fellowship in spine surgery at Linkou Chang Gung Memorial Hospital.",
+         [("may-meeting.jpg", "Quinto 醫師進修期間與脊椎科團隊於會議室合影。", "Dr. Quinto with the spine team in the conference room during her fellowship.")]),
         ("相澤教授與東北大學訪問團", "Professor Aizawa and the Tohoku University delegation",
          "2024 年 7 月 · 日本東北大學",
          "July 2024 · Tohoku University, Japan",
@@ -1355,20 +1384,20 @@ VISITS = [
          "14 March 2024 · Tohoku Central Hospital, Japan",
          "田中靖久教授來訪，時任日本東北中央病院院長。",
          "Professor Yasuhisa Tanaka, then director of Tohoku Central Hospital, visited the division.",
-         [("tanaka-2024.jpg", "合照中央為田中靖久教授。", "Professor Yasuhisa Tanaka, centre, during the visit.")]),
+         [("tanaka-2024.jpg", "合照中央為田中靖久教授。", "Professor Yasuhisa Tanaka, center, during the visit.")]),
         ("Sung Cheol Park 與 Hyung Rae Lee", "Sung Cheol Park and Hyung Rae Lee",
          "2024 年 3 月 13、14 日 · 台灣脊椎外科醫學會訪問計畫",
          "13–14 March 2024 · Taiwan Spine Society visiting fellowship",
          "Park 醫師與 Lee 醫師於 3 月 13 日觀摩手術，14 日參加脊椎科晨會。",
-         "Dr Sung Cheol Park and Dr Hyung Rae Lee observed surgery on 13 March and attended the morning conference on 14 March.",
-         [("park-lee-2024.jpg", "兩位醫師在訪問行程中的列車合影。", "Dr Sung Cheol Park and Dr Hyung Rae Lee during the fellowship.")]),
+         "Dr. Sung Cheol Park and Dr. Hyung Rae Lee observed surgery on 13 March and attended the morning conference on 14 March.",
+         [("park-lee-2024.jpg", "兩位醫師在訪問行程中的列車合影。", "Dr. Sung Cheol Park and Dr. Hyung Rae Lee during the fellowship.")]),
     ]),
     ("2023", [
         ("北川恭太（Kyota Kitagawa）", "Kyota Kitagawa",
          "10 月 30 日至 11 月 3 日 · 日本千葉大學骨科",
          "30 October–3 November · Chiba University, Japan",
-         "北川醫師觀摩脊椎手術，並在研修報告中比較臺灣與日本在術前影像及植入物選擇上的差異。",
-         "Dr Kitagawa observed spine surgery and compared preoperative imaging and implant choice in Taiwan and Japan.",
+         "北川醫師觀摩脊椎手術，並在研修報告中比較台灣與日本在術前影像及植入物選擇上的差異。",
+         "Dr. Kitagawa observed spine surgery and compared preoperative imaging and implant choice in Taiwan and Japan.",
          []),
         ("南洋理工大學與長庚大學參訪研究中心", "Nanyang Technological University and Chang Gung University research visit",
          "2023 年 10 月 20 日",
@@ -1382,7 +1411,7 @@ VISITS = [
          "2019 年 10 月 28 日至 11 月 1 日 · 日本千葉大學",
          "28 October–1 November 2019 · Chiba University, Japan",
          "海村醫師觀摩手術，並於病例討論會報告病例，與團隊討論脊椎內視鏡手術。",
-         "Dr Umimura observed spine surgery, presented a case from his practice and discussed endoscopic spine surgery with the team.",
+         "Dr. Umimura observed spine surgery, presented a case from his practice and discussed endoscopic spine surgery with the team.",
          []),
         ("Efe Levent Aras 與 Sri Krishna Chaitanya Kondety", "Efe Levent Aras and Sri Krishna Chaitanya Kondety",
          "2019 年 3 月 26 日至 4 月 3 日 · 亞太脊椎學會巡迴研修",
@@ -1396,33 +1425,33 @@ VISITS = [
          "11 月 15 日 · 日本 JSSR 單日交流",
          "15 November · JSSR one-day exchange, Japan",
          "兩位醫師參加上午脊椎晨會，並與科內團隊交流。",
-         "Dr Kakutani and Dr Nagoshi attended the morning conference and met the division team.",
+         "Dr. Kakutani and Dr. Nagoshi attended the morning conference and met the division team.",
          []),
         ("井上雅寛（Masahiro Inoue）", "Masahiro Inoue",
          "2018 年 10 月 22 日至 26 日 · 日本千葉大學",
          "22–26 October 2018 · Chiba University, Japan",
          "井上醫師觀摩頸椎椎板成形術、頸椎人工椎間盤置換術及腰椎內視鏡手術。",
-         "Dr Inoue observed cervical laminoplasty, cervical disc replacement and lumbar endoscopic surgery.",
+         "Dr. Inoue observed cervical laminoplasty, cervical disc replacement and lumbar endoscopic surgery.",
          []),
         ("Arun Kumar Kaliya Perumal", "Arun Kumar Kaliya Perumal",
          "2018 年 7 月 27 日重訪 · 印度",
          "Return visit on 27 July 2018 · India",
          "Arun 醫師於 2014 年以國際訪問醫師身分到長庚脊椎科研修，2016 至 2017 年再接受臨床訓練，2018 年重訪林口長庚。",
-         "Dr Arun undertook an international spine fellowship at Chang Gung in 2014 and further clinical training in 2016–2017. He returned on 27 July 2018.",
-         [("arun-2018.jpg", "Arun Kumar Kaliya Perumal 醫師重訪林口長庚時留影。", "Dr Arun Kumar Kaliya Perumal during his return visit.")]),
+         "Dr. Arun undertook an international spine fellowship at Chang Gung in 2014 and further clinical training in 2016–2017. He returned on 27 July 2018.",
+         [("arun-2018.jpg", "Arun Kumar Kaliya Perumal 醫師重訪林口長庚時留影。", "Dr. Arun Kumar Kaliya Perumal during his return visit.")]),
     ]),
     ("2017", [
         ("Todd J. Albert 教授", "Professor Todd J. Albert",
          "2017 年 11 月 · 來台演講",
          "November 2017 · Lecture visit to Taiwan",
-         "Albert 教授訪臺演講。他專長頸椎疾病，曾任 Thomas Jefferson University Hospital 骨科主任、Rothman Institute 院長，以及紐約特別外科醫院外科總負責人。",
-         "Professor Albert gave a lecture visit to Taiwan. He specialises in cervical spine disorders and has served as chair of orthopaedic surgery at Thomas Jefferson University Hospital, president of the Rothman Institute, and surgeon-in-chief at Hospital for Special Surgery in New York.",
-         [("albert-2017.jpg", "Todd J. Albert 教授訪臺演講期間留影。", "Professor Todd J. Albert during the lecture visit to Taiwan.")]),
+         "Albert 教授訪台演講。他專長頸椎疾病，曾任 Thomas Jefferson University Hospital 骨科主任、Rothman Institute 院長，以及紐約特別外科醫院外科總負責人。",
+         "Professor Albert visited Taiwan to give a lecture. He specializes in cervical spine disorders and has served as chair of orthopaedic surgery at Thomas Jefferson University Hospital, president of the Rothman Institute, and surgeon-in-chief at Hospital for Special Surgery in New York.",
+         [("albert-2017.jpg", "Todd J. Albert 教授訪台演講期間留影。", "Professor Todd J. Albert during the lecture visit to Taiwan.")]),
         ("千葉大學與 JSSR 訪問醫師", "Chiba University and JSSR visiting physicians",
          "11 月 5 日、13 日 · 日本",
          "5 and 13 November · Japan",
          "11 月 5 日接待千葉大學訪問團。木下英幸醫師於 11 月 6 至 10 日觀摩腰椎融合、脊椎減壓及頸椎前路手術。11 月 13 日另接待日本 JSSR 訪問醫師。",
-         "The division welcomed the Chiba University delegation on 5 November. From 6 to 10 November, Dr Hideyuki Kinoshita observed lumbar fusion, spinal decompression and anterior cervical surgery. A JSSR delegation visited on 13 November.",
+         "The division welcomed the Chiba University delegation on 5 November. From 6 to 10 November, Dr. Hideyuki Kinoshita observed lumbar fusion, spinal decompression and anterior cervical surgery. A JSSR delegation visited on 13 November.",
          [("japan-2017.jpg", "日本訪問醫師與接待團隊合影。", "Japanese visiting physicians with the host team."),
           ("jssr-2017.jpg", "臨床觀摩期間，訪問醫師與接待團隊合影。", "Visiting physicians and hosts during the clinical visit.")]),
     ]),
@@ -1432,14 +1461,14 @@ VISITS = [
          "20 October · Japan",
          "日本訪問醫師來林口長庚脊椎科進行臨床交流。",
          "Visiting physicians from Japan joined the Spine Division for a clinical exchange.",
-         [("japan-2016.jpg", "參訪期間與接待團隊合影。左邊為 Arun Kumar Kaliya Perumal 醫師。", "Dinner with the visitors and hosts. Dr Arun Kumar Kaliya Perumal is seated on the left.")]),
+         [("japan-2016.jpg", "參訪期間與接待團隊合影。左邊為 Arun Kumar Kaliya Perumal 醫師。", "Dinner with the visitors and hosts. Dr. Arun Kumar Kaliya Perumal is seated on the left.")]),
     ]),
     ("2015", [
         ("JSSR 訪問醫師", "JSSR visiting fellowship",
          "11 月 12 日 · 日本 JSSR 交流計畫",
-         "12 November · JSSR programme, Japan",
+         "12 November · JSSR program, Japan",
          "林口長庚脊椎科接待日本 JSSR 訪問醫師進行臨床交流。",
-         "The Spine Division hosted a clinical exchange with visiting physicians from Japan through the JSSR programme.",
+         "The Spine Division hosted a clinical exchange with visiting physicians from Japan through the JSSR program.",
          [("jssr-2015.jpg", "參訪期間的室內合影。", "Indoor group photograph during the JSSR exchange.")]),
     ]),
 ]
@@ -1466,14 +1495,14 @@ def past(lang: str) -> str:
             blocks.append(f'<article class="visit"><h3>{e(name)}</h3><p class="when">{e(when)}</p><p>{e(text)}</p>{gallery}</article>')
     if lang == "zh":
         return f"""
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">歷年訪問醫師</p><h1>實際來訪的醫師與交流</h1><p>本頁只列出實際來訪林口長庚的醫師、訪問團與課程。僅提出申請或詢問、但未成行的紀錄不列入。</p></div></section>
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">歷年訪問醫師</p><h1>歷年來訪與學術交流</h1><p>以下記錄來訪林口長庚的醫師與訪問團，以及歷年舉辦的學術課程。</p></div></section>
   <main id="content"><div class="wrap">
     <p><a href="{back}">返回研修與訪問</a>　<a href="../../gallery/#international">查看國際交流照片</a></p>
     {''.join(blocks)}
   </div></main>
 """
     return f"""
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">Past fellows and visiting physicians</p><h1>Physicians who visited the division</h1><p>This page lists physicians, delegations and courses that actually visited Linkou. Applications or enquiries that did not become a visit are not included.</p></div></section>
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">Past fellows and visiting physicians</p><h1>Physicians who visited the division</h1><p>The following records physicians and delegations who have visited Linkou, as well as academic courses held here over the years.</p></div></section>
   <main id="content"><div class="wrap">
     <p><a href="{back}">Back to fellowship and visits</a> · <a href="../../../en/gallery/#international">See international exchange photos</a></p>
     {''.join(blocks)}
@@ -1560,14 +1589,14 @@ def contact(lang: str) -> str:
     <section class="section split">
       <div>
         <h2>掛號</h2>
-        <p>門診請使用長庚網路掛號，選擇林口長庚紀念醫院。本網站不公布病人聯絡電話。</p>
+        <p>門診請使用長庚網路掛號，選擇林口長庚紀念醫院。</p>
         <p><a class="btn btn-solid" href="https://register.cgmh.org.tw/">長庚網路掛號</a></p>
         <h2>訪問醫師</h2>
         <p>研修與訪問請寄信至 {email_link()}。</p>
       </div>
       <figure class="figure">
         <img src="{p}images/campus-map.jpg" alt="林口院區英文示意地圖">
-        <figcaption>林口院區示意圖。圖面文字為英文，中英文頁使用同一張圖。</figcaption>
+        <figcaption>林口院區示意圖（英文標示）。</figcaption>
       </figure>
     </section>
     <section class="section">
@@ -1590,14 +1619,14 @@ def contact(lang: str) -> str:
     <section class="section split">
       <div>
         <h2>Appointments</h2>
-        <p>For outpatient visits, use Chang Gung online registration and select Linkou Chang Gung Memorial Hospital. This site does not publish patient telephone numbers.</p>
+        <p>For outpatient visits, use Chang Gung online registration and select Linkou Chang Gung Memorial Hospital.</p>
         <p><a class="btn btn-solid" href="https://register.cgmh.org.tw/">Chang Gung online registration</a></p>
         <h2>Visiting physicians</h2>
         <p>For fellowship and visiting inquiries, email {email_link()}.</p>
       </div>
       <figure class="figure">
         <img src="{p}images/campus-map.jpg" alt="Schematic map of the Linkou campus">
-        <figcaption>Linkou campus map. The same image is used on the Chinese and English pages.</figcaption>
+        <figcaption>Linkou campus map.</figcaption>
       </figure>
     </section>
     <section class="section">
@@ -1620,7 +1649,7 @@ def contact(lang: str) -> str:
 INTL_PHOTOS = [
     ("intl-20241116-forum-group.jpg", "2024 年 11 月 16 日 · 單一體位側方脊椎手術論壇團體合照。", "16 November 2024 · Group photograph at the single-position lateral spine surgery forum."),
     ("intl-20240713-tohoku-meeting.jpg", "2024 年 7 月 13 日 · 東北大學脊椎交流會議。", "13 July 2024 · Tohoku University spine exchange meeting."),
-    ("intl-2024-takeo-furuya.jpg", "2024 年 · Takeo Furuya 醫師。", "2024 · Dr Takeo Furuya."),
+    ("intl-2024-takeo-furuya.jpg", "2024 年 · Takeo Furuya 醫師。", "2024 · Dr. Takeo Furuya."),
     ("intl-20250311-jssr.jpg", "2025 年 3 月 11 日 · JSSR 交流，林口長庚。", "11 March 2025 · JSSR exchange at Linkou Chang Gung."),
     ("intl-202511-visit-dinner-table.jpg", "2025 年 11 月 · 千葉大學來訪週聚餐。", "November 2025 · Dinner during the Chiba University visit week."),
     ("intl-202511-visit-dinner-group.jpg", "2025 年 11 月 · 來訪週聚餐合影。", "November 2025 · Group photograph at the visit-week dinner."),
@@ -1639,15 +1668,15 @@ EVENT_PHOTOS = [
     ("event-20181110-nassa-lecture.jpg", "2018 年 11 月 10 日 · NASSA 專題演講。", "10 November 2018 · Lecture at NASSA."),
     ("event-20181110-nassa-speaker.jpg", "2018 年 11 月 10 日 · NASSA 講者。", "10 November 2018 · A speaker at NASSA."),
     ("event-20181110-nassa-faculty-six.jpg", "2018 年 11 月 10 日 · NASSA 與會醫師合影。", "10 November 2018 · Faculty photograph at NASSA."),
-    ("event-20181110-nassa-certificates.jpg", "2018 年 11 月 10 日 · NASSA 證書頒贈合影。", "10 November 2018 · Certificate presentation at NASSA."),
-    ("event-20181110-nassa-certificate-pair.jpg", "2018 年 11 月 10 日 · NASSA 證書頒贈。", "10 November 2018 · Certificate presentation at NASSA."),
+    ("event-20181110-nassa-certificates.jpg", "2018 年 11 月 10 日 · NASSA 頒贈證書合影。", "10 November 2018 · Certificate presentation at NASSA."),
+    ("event-20181110-nassa-certificate-pair.jpg", "2018 年 11 月 10 日 · NASSA 頒贈證書。", "10 November 2018 · Certificate presentation at NASSA."),
     ("event-20181110-nassa-certificate-presentation.jpg", "2018 年 11 月 10 日 · NASSA 頒贈證書。", "10 November 2018 · Presenting a certificate at NASSA."),
-    ("event-20190111-twss-speaker.jpg", "2019 年 1 月 11 日 · 台灣脊椎外科醫學會脊椎醫學研習營開場。", "11 January 2019 · Opening of the Taiwan Spine Surgery Society spine symposium."),
-    ("event-20190111-twss-audience.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營會場。", "11 January 2019 · Audience at the spine symposium."),
-    ("event-20190111-twss-podium.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營講者。", "11 January 2019 · Speaker at the spine symposium."),
-    ("event-20190111-twss-certificates.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營證書頒贈。", "11 January 2019 · Certificate presentation at the spine symposium."),
-    ("event-20190111-twss-certificate-group.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營證書合影。", "11 January 2019 · Certificate group photograph at the spine symposium."),
-    ("event-20190111-twss-certificates-group.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營證書合影。", "11 January 2019 · Certificate group photograph at the spine symposium."),
+    ("event-20190111-twss-speaker.jpg", "2019 年 1 月 11 日 · 台灣脊椎外科醫學會脊椎醫學研習營開場。", "11 January 2019 · Opening of the Taiwan Spine Society spine workshop."),
+    ("event-20190111-twss-audience.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營會場。", "11 January 2019 · Audience at the spine workshop."),
+    ("event-20190111-twss-podium.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營講者。", "11 January 2019 · Speaker at the spine workshop."),
+    ("event-20190111-twss-certificates.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營證書頒贈。", "11 January 2019 · Certificate presentation at the spine workshop."),
+    ("event-20190111-twss-certificate-group.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營證書合影。", "11 January 2019 · Group photograph with certificates at the spine workshop."),
+    ("event-20190111-twss-certificates-group.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營證書合影。", "11 January 2019 · Group photograph with certificates at the spine workshop."),
 ]
 
 
@@ -1657,7 +1686,7 @@ ABOUT_FEATURES = [
     ("mis-fusion-lateral.jpg", "微創融合術後側位 X 光。", "Lateral radiograph after minimally invasive fusion."),
     ("endo-view.jpg", "脊椎內視鏡手術視野。", "Endoscopic view during spine surgery."),
     ("rosa-or.jpg", "ROSA 機械手臂脊椎手術。", "ROSA robotic spine surgery."),
-    ("tumour-reconstruction.jpg", "脊椎腫瘤切除與重建。", "Spinal tumour excision and reconstruction."),
+    ("tumour-reconstruction.jpg", "脊椎腫瘤切除與重建。", "Spinal tumor excision and reconstruction."),
     ("mis-scar.jpg", "微創手術後的背部傷口。", "Back incisions after minimally invasive surgery."),
     ("endo-approach.jpg", "脊椎內視鏡手術入路示意。", "Approaches for endoscopic spine surgery."),
 ]
@@ -1665,8 +1694,8 @@ ABOUT_FEATURES = [
 MIS_FEATURES = [
     ("mis-lateral.jpg", "術前側位 X 光。", "Preoperative lateral radiograph."),
     ("mis-fusion-lateral.jpg", "微創融合術後側位 X 光。", "Lateral radiograph after minimally invasive fusion."),
-    ("mis-mri-sagittal.jpg", "矢狀面磁振造影。", "Sagittal MRI."),
-    ("mis-mri-axial.jpg", "橫斷面磁振造影。", "Axial MRI."),
+    ("mis-mri-sagittal.jpg", "矢狀面核磁共振影像。", "Sagittal MRI."),
+    ("mis-mri-axial.jpg", "橫斷面核磁共振影像。", "Axial MRI."),
     ("mis-implant-model.jpg", "椎間融合器與骨釘模型。", "Model of an interbody cage and pedicle screws."),
     ("mis-scar.jpg", "微創手術後的背部傷口。", "Back incisions after minimally invasive surgery."),
 ]
@@ -1677,7 +1706,7 @@ ENDO_FEATURES = [
     ("endo-view.jpg", "內視鏡手術視野。", "Endoscopic view."),
     ("endo-disc.jpg", "椎間盤與神經位置示意。", "Diagram of the disc and nerve."),
     ("endo-fluoro-1.jpg", "術中 X 光定位。", "Intraoperative fluoroscopic localization."),
-    ("endo-fluoro-2.jpg", "術中 X 光定位，器械位置。", "Intraoperative fluoroscopy, instrument position."),
+    ("endo-fluoro-2.jpg", "術中 X 光定位及器械位置。", "Intraoperative fluoroscopic localization showing instrument position."),
 ]
 
 ROSA_FEATURES = [
@@ -1686,7 +1715,7 @@ ROSA_FEATURES = [
 ]
 
 TUMOUR_FEATURES = [
-    ("tumour-reconstruction.jpg", "脊椎腫瘤切除、標本與重建影像。", "Spinal tumour excision, specimen and reconstruction."),
+    ("tumour-reconstruction.jpg", "脊椎腫瘤切除、標本與重建影像。", "Spinal tumor excision, specimen and reconstruction."),
 ]
 
 RESEARCH_FEATURES = [
@@ -1727,7 +1756,7 @@ def gallery(lang: str) -> str:
     p = "../" if lang == "zh" else "../../"
     if lang == "zh":
         return f"""
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">活動剪影</p><h1>國際交流與學術活動</h1><p>脊椎科的來訪交流、研討會與研習營照片。</p></div></section>
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">活動剪影</p><h1>國際交流與學術活動</h1><p>記錄本科接待來訪醫師，以及參與研討會與研習營的活動。</p></div></section>
   <main id="content"><div class="wrap">
     <section class="section" id="international">
       <h2>國際交流</h2>
@@ -1742,16 +1771,16 @@ def gallery(lang: str) -> str:
   </div></main>
 """
     return f"""
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">Gallery</p><h1>International exchange and academic events</h1><p>Photographs from visits, symposia and courses of the Spine Division.</p></div></section>
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">Gallery</p><h1>International exchange and academic events</h1><p>Photographs of visits to the Spine Division, symposia and courses.</p></div></section>
   <main id="content"><div class="wrap">
     <section class="section" id="international">
       <h2>International exchange</h2>
-      <p>Group photographs and exchanges from visits by physicians and delegations to the Linkou Spine Division.</p>
+      <p>Photographs from visits and exchanges with physicians and delegations from other countries.</p>
       {photo_grid(lang, INTL_PHOTOS, p)}
     </section>
     <section class="section" id="events">
       <h2>Academic events</h2>
-      <p>The North Asia Spine Symposium in 2018, and the Taiwan Spine Surgery Society spine symposium in 2019.</p>
+      <p>The North Asia Spine Symposium in 2018 and the Taiwan Spine Society spine workshop in 2019.</p>
       {photo_grid(lang, EVENT_PHOTOS, p)}
     </section>
   </div></main>
@@ -1798,13 +1827,13 @@ def build() -> None:
         ("fellowship/past/", "fellowship/past/", past,
          "歷年訪問醫師｜林口長庚脊椎科",
          "Past Fellows and Visiting Physicians | Linkou Spine Division",
-         "實際來訪林口長庚脊椎科的醫師與交流紀錄。",
-         "Physicians and exchanges that visited the Linkou Spine Division."),
+         "林口長庚脊椎科歷年來訪醫師、訪問團與學術交流紀錄。",
+         "Visiting physicians, delegations and academic exchanges at the Linkou Spine Division."),
         ("patients/", "patients/", patients,
          "病人專區｜林口長庚脊椎科",
          "For Patients | Linkou Spine Division",
-         "就醫準備、共同決定治療方式與網路掛號。",
-         "Preparing for care, shared decision-making and online registration."),
+         "就醫準備、醫病共同決策、就醫警訊與網路掛號。",
+         "Preparing for care, shared decision-making, warning signs and online registration."),
         ("contact/", "contact/", contact,
          "聯絡與掛號｜林口長庚脊椎科",
          "Contact and Appointments | Linkou Spine Division",

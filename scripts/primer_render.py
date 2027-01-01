@@ -33,7 +33,7 @@ UNITS = [
         "zh_no": "第五單元", "en_no": "Unit 5",
         "zh_title": "脊椎感染", "en_title": "Spinal Infection",
         "zh_ch": "第 13–15 章", "en_ch": "Chapters 13–15",
-        "zh_author": "高福成 醫師", "en_author": "Fu-Cheng Kao, MD",
+        "zh_author": "高福成 醫師", "en_author": "Fu-Cheng Kao, MD, PhD",
         "zh_desc": "何時懷疑脊椎感染、抽血與影像與病原檢查、治療與追蹤。",
         "en_desc": "When to suspect spinal infection, blood tests, imaging and pathogen identification, treatment and follow-up.",
     },
@@ -42,7 +42,7 @@ UNITS = [
         "zh_no": "第九單元", "en_no": "Unit 9",
         "zh_title": "脊椎微創手術與內視鏡", "en_title": "Minimally Invasive and Endoscopic Spine Surgery",
         "zh_ch": "第 25–28 章", "en_ch": "Chapters 25–28",
-        "zh_author": "高福成 醫師", "en_author": "Fu-Cheng Kao, MD",
+        "zh_author": "高福成 醫師", "en_author": "Fu-Cheng Kao, MD, PhD",
         "zh_desc": "微創手術的原理與選擇、脊椎內視鏡入門、內視鏡脊椎融合、安全與學習重點。",
         "en_desc": "Principles and selection of minimally invasive surgery, introduction to spinal endoscopy, endoscopic lumbar fusion, and safety and learning points.",
     },
@@ -331,7 +331,7 @@ def index_body(lang, prefix=""):
   <section class="page-hero"><div class="wrap"><p class="eyebrow">教學</p><h1>長庚脊椎入門圖解</h1><p>林口長庚骨科部脊椎科為醫學生與住院醫師編寫的入門教材。</p></div></section>
   <main id="content"><div class="wrap">
     <section class="section">
-      <p class="lede">《長庚脊椎入門圖解》依單元編排。以下為目前收錄的單元，各單元由主責醫師編寫。</p>
+      <p class="lede">《長庚脊椎入門圖解》依單元編排，各單元由主責醫師編寫。</p>
       <div class="feature-grid primer-index">{''.join(cards)}</div>
     </section>
   </div></main>
@@ -340,7 +340,7 @@ def index_body(lang, prefix=""):
   <section class="page-hero"><div class="wrap"><p class="eyebrow">Education</p><h1>Chang Gung Spine Primer</h1><p>Introductory teaching material written by the Spine Division, Department of Orthopaedic Surgery, Linkou Chang Gung Memorial Hospital, for medical students and residents.</p></div></section>
   <main id="content"><div class="wrap">
     <section class="section">
-      <p class="lede">The Chang Gung Spine Primer is arranged in units. The units below are the ones included here, each written by its lead author.</p>
+      <p class="lede">The Chang Gung Spine Primer is arranged in units, each written by its lead author.</p>
       <div class="feature-grid primer-index">{''.join(cards)}</div>
     </section>
   </div></main>
