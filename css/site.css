@@ -719,3 +719,15 @@ tr:last-child td { border-bottom: 0; }
 @media (max-width: 560px) {
   .warning-signs { padding: 22px 18px; }
 }
+
+.section.research-center {
+  background: var(--orange-soft);
+  border: 1px solid #F5C4A3;
+  border-radius: 14px;
+  padding: 24px 26px;
+}
+.section.research-center h2 { color: var(--navy); }
+.section.research-center p { margin-bottom: 0; color: var(--ink); }
+@media (max-width: 560px) {
+  .section.research-center { padding: 22px; }
+}

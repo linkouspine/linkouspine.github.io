@@ -519,7 +519,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
     alt_zh = f"{prefix}{slug}" if slug else zh_home
     alt_en = f"{prefix}en/{slug}" if slug else en_home
 
-    css_version = "" if slug.startswith("primer/") else "?v=20270102-mobile"
+    css_version = "" if slug.startswith("primer/") else "?v=20270102-research-center"
     return f"""<!DOCTYPE html>
 <html lang="{html_lang}">
 <head>
@@ -722,7 +722,7 @@ def about(lang: str) -> str:
         <article class="panel"><h3>外傷骨科與小兒骨科</h3><p>處理複雜骨折，以及兒童骨折、先天疾患與脊椎側彎等問題。</p></article>
       </div>
     </section>
-    <section class="section">
+    <section class="section panel research-center">
       <h2>骨骼關節研究中心</h2>
       <p>林口長庚骨骼關節研究中心成立於 2015 年，研究領域包括骨與關節感染、骨科生物材料與生物力學、高壓氧醫學，以及可降解藥物釋放植體。中心並推動人工智慧與再生醫學在骨科的應用。</p>
     </section>
@@ -776,7 +776,7 @@ def about(lang: str) -> str:
         <article class="panel"><h3>Trauma and Pediatric Orthopaedics</h3><p>Fixation and reconstruction for complex fractures, and care for children’s fractures, congenital disorders and scoliosis.</p></article>
       </div>
     </section>
-    <section class="section">
+    <section class="section panel research-center">
       <h2>Bone and Joint Research Center</h2>
       <p>Established in 2015, the Bone and Joint Research Center at Linkou Chang Gung Memorial Hospital conducts research on bone and joint infections, orthopaedic biomaterials and biomechanics, hyperbaric oxygen medicine, and biodegradable drug-delivery implants. The center also develops orthopaedic applications of artificial intelligence and regenerative medicine.</p>
     </section>
