@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render preview Featured Procedures overview and detail pages for linkouspine.com."""
+"""Render Featured Procedures overview and detail pages for linkouspine.com."""
 
 from html import escape as e
 import json
@@ -17,7 +17,6 @@ FEATURED_PROCEDURES = [
         "card_image": "images/featured/spinal-infection-mis-diagram.jpg",
         "card_alt_zh": "微創經椎間孔病灶清創與經皮骨釘固定示意圖",
         "card_alt_en": "Illustration of minimally invasive transforaminal debridement and percutaneous pedicle screw fixation",
-        "doctors": ["tsai"],
         "overview_zh": [
             "化膿性脊椎炎（脊椎感染）若僅依賴長期抗生素治療，部分病人可能因感染持續破壞椎體，導致嚴重背痛、神經壓迫或駝背變形，最終需要大規模多節段脊柱重建手術。",
             "林口長庚脊椎科強調早期診斷與及時手術評估：在病人全身狀況仍穩定時，透過後方經椎間孔路徑進行病灶清創、椎體間植骨與固定（可搭配微創通道與經皮骨釘技術），能有效降低菌量、取得確切病原培養並穩定脊柱，協助病人儘早下床活動。",
@@ -166,7 +165,7 @@ def _prefix(lang: str, slug: str) -> str:
     return "../" * full.count("/")
 
 
-def render_overview(lang: str, doctors_by_id: dict) -> str:
+def render_overview(lang: str) -> str:
     p = _prefix(lang, "featured/")
     if lang == "zh":
         eyebrow = "特色手術"
@@ -182,12 +181,6 @@ def render_overview(lang: str, doctors_by_id: dict) -> str:
         title = proc["title_zh"] if lang == "zh" else proc["title_en"]
         summary = proc["summary_zh"] if lang == "zh" else proc["summary_en"]
         alt = proc["card_alt_zh"] if lang == "zh" else proc["card_alt_en"]
-        doc_names = []
-        for did in proc["doctors"]:
-            d = doctors_by_id.get(did)
-            if d:
-                doc_names.append(d["zh"] if lang == "zh" else d["en"])
-        doc_label = ("執行醫師：" if lang == "zh" else "Attending: ") + ("、".join(doc_names) if lang == "zh" else ", ".join(doc_names))
         href = f'{proc["slug"]}/'
         cards.append(f"""      <a class="featured-card" href="{e(href)}">
         <div class="featured-card-media">
@@ -196,7 +189,6 @@ def render_overview(lang: str, doctors_by_id: dict) -> str:
         <div class="featured-card-body">
           <h2>{e(title)}</h2>
           <p class="featured-card-summary">{e(summary)}</p>
-          <p class="featured-card-docs">{e(doc_label)}</p>
         </div>
       </a>""")
 
@@ -216,7 +208,7 @@ def render_overview(lang: str, doctors_by_id: dict) -> str:
 """
 
 
-def render_detail(proc: dict, lang: str, doctors_by_id: dict) -> str:
+def render_detail(proc: dict, lang: str) -> str:
     slug = f'featured/{proc["slug"]}/'
     p = _prefix(lang, slug)
     pubs_by_pmid = _load_publications_by_pmid()
@@ -250,24 +242,6 @@ def render_detail(proc: dict, lang: str, doctors_by_id: dict) -> str:
           <figcaption>{e(cap)}</figcaption>
         </figure>""")
 
-    doc_cards = []
-    for did in proc["doctors"]:
-        d = doctors_by_id.get(did)
-        if not d:
-            continue
-        d_name = d["zh"] if zh else d["en"]
-        d_title = d["title_zh"] if zh else d["title_en"]
-        d_specs = "、".join(d["spec_zh"]) if zh else "; ".join(d["spec_en"])
-        photo = f'{p}images/portraits/{d["photo"]}'
-        doc_cards.append(f"""        <div class="featured-doc">
-          <img src="{e(photo)}" alt="{e(d_name)}">
-          <div>
-            <h3>{e(d_name)}</h3>
-            <p class="featured-doc-title">{e(d_title)}</p>
-            <p class="featured-doc-spec">{e(d_specs)}</p>
-          </div>
-        </div>""")
-
     pub_items = []
     for pmid in proc["pmids"]:
         paper = pubs_by_pmid.get(str(pmid))
@@ -293,7 +267,6 @@ def render_detail(proc: dict, lang: str, doctors_by_id: dict) -> str:
     h_recovery = "術後恢復與住院" if zh else "Recovery and Hospital Stay"
     h_risks = "可能的風險" if zh else "Potential Risks and Limitations"
     h_images = "圖片" if zh else "Clinical Images and Diagrams"
-    h_doctors = "執行醫師" if zh else "Attending Physician"
     h_pubs = "相關論文" if zh else "Related Publications"
     img_hint = "點選圖片可另開視窗檢視完整解析度。" if zh else "Select any image to open it at full resolution."
 
@@ -361,13 +334,6 @@ def render_detail(proc: dict, lang: str, doctors_by_id: dict) -> str:
     </section>
 
     <section class="section">
-      <h2>{e(h_doctors)}</h2>
-      <div class="featured-docs">
-{chr(10).join(doc_cards)}
-      </div>
-    </section>
-
-    <section class="section">
       <h2>{e(h_pubs)}</h2>
       <ol class="featured-pubs">
 {chr(10).join(pub_items)}
@@ -378,12 +344,11 @@ def render_detail(proc: dict, lang: str, doctors_by_id: dict) -> str:
 
 
 def pages(doctors: list) -> list:
-    doctors_by_id = {d["id"]: d for d in doctors}
     out = [
         (
             "featured/",
             "featured/",
-            lambda lang: render_overview(lang, doctors_by_id),
+            lambda lang: render_overview(lang),
             "特色手術｜林口長庚脊椎科",
             "Featured Procedures | Linkou Spine Division",
             "林口長庚脊椎科特色手術總覽。",
@@ -395,7 +360,7 @@ def pages(doctors: list) -> list:
             (
                 f'featured/{proc["slug"]}/',
                 "featured/",
-                lambda lang, _p=proc: render_detail(_p, lang, doctors_by_id),
+                lambda lang, _p=proc: render_detail(_p, lang),
                 f'{proc["title_zh"]}｜特色手術｜林口長庚脊椎科',
                 f'{proc["title_en"]} | Featured Procedures | Linkou Spine Division',
                 proc["summary_zh"],

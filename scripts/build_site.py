@@ -20,6 +20,7 @@ NAV = [
     ("about/", "關於脊椎科", "About"),
     ("team/", "醫師團隊", "Team"),
     ("procedures/", "特色手術", "Signature Surgeries"),
+    ("featured/", "特色手術", "Featured Procedures"),
     ("research/", "研究與論文", "Research"),
     ("fellowship/", "研修與訪問", "Fellowship"),
     ("fellowship/past/", "歷年來訪", "Past Visitors"),
@@ -557,7 +558,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
         gallery_href = prefix + ("en/" if lang == "en" else "") + "gallery/"
         gallery_label = "活動剪影" if lang == "zh" else "Gallery"
         footer_gallery += f'        <p><a href="{gallery_href}">{gallery_label}</a></p>\n'
-    css_version = "?v=20270102-featured-preview" if slug.startswith("featured/") else "?v=20270102-language-switch"
+    css_version = "?v=20270102-featured"
     robots_meta = '\n  <meta name="robots" content="noindex">' if noindex else ""
     return f"""<!DOCTYPE html>
 <html lang="{html_lang}">
@@ -1991,8 +1992,8 @@ def build() -> None:
         write_page("en", slug, en_title, en_desc, builder("en"), current if slug else "")
 
     for slug, current, builder, zh_title, en_title, zh_desc, en_desc in featured_render.pages(DOCTORS):
-        write_page("zh", slug, zh_title, zh_desc, builder("zh"), current, noindex=True)
-        write_page("en", slug, en_title, en_desc, builder("en"), current, noindex=True)
+        write_page("zh", slug, zh_title, zh_desc, builder("zh"), current)
+        write_page("en", slug, en_title, en_desc, builder("en"), current)
 
     (ROOT / "404.html").write_text("""<!DOCTYPE html>
 <html lang="en">
