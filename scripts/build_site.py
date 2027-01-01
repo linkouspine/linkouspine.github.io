@@ -28,21 +28,23 @@ DOCTORS = [
         "title_zh": "骨科部部主任、教授",
         "title_en": "Chief, Department of Orthopaedic Surgery; Professor",
         "spec_zh": [
-            "腰脊頸部疼痛及坐骨神經痛治療",
-            "微創脊椎外科手術",
-            "脊椎內視鏡手術",
-            "脊椎退化性病變、骨折、感染與腫瘤之外科治療",
-            "骨質疏鬆症",
+            "下背痛及坐骨神經痛",
+            "椎間盤突出症、椎管狹窄症",
+            "微創脊椎手術、脊椎微創內視鏡手術",
+            "骨質疏鬆症、骨水泥注射椎體成型手術",
+            "脊椎側彎駝背變形矯正、脊椎骨折、感染、腫瘤治療",
+            "脊椎椎間盤退化性病變及幹細胞骨再生基礎研究",
         ],
         "spec_en": [
-            "Neck, back and sciatic pain",
-            "Minimally invasive spine surgery",
-            "Endoscopic spine surgery",
-            "Surgery for degenerative, traumatic, infectious and neoplastic spinal disease",
-            "Osteoporosis",
+            "Low back pain and sciatica",
+            "Disc herniation and spinal stenosis",
+            "Minimally invasive spine surgery and endoscopic spine surgery",
+            "Osteoporosis and vertebroplasty with bone cement",
+            "Correction of scoliosis and kyphosis; treatment of spinal fractures, infection and tumors",
+            "Basic research on disc degeneration and stem-cell bone regeneration",
         ],
-        "bio_zh": "現任林口長庚紀念醫院骨科部部長、長庚大學醫學系教授，並擔任中華民國骨科醫學會秘書長、台灣骨鬆肌少關節防治學會理事長及台灣脊椎外科醫學會常務理事。畢業於台北醫學大學醫學系。曾於美國史丹福大學醫學中心擔任脊椎外科研究員。",
-        "bio_en": "Chief of the Department of Orthopaedic Surgery at Linkou Chang Gung Memorial Hospital and Professor at Chang Gung University. He is Secretary-General of the Taiwan Orthopaedic Association, President of the Taiwanese Osteoporosis, Sarcopenia and Frailty Society, and a standing director of the Taiwan Spine Society. He graduated from Taipei Medical University and trained as a spine research fellow at Stanford University.",
+        "bio_zh": "現任林口長庚紀念醫院骨科部部長、長庚大學醫學系教授、國立清華大學醫學系合聘教授，並擔任台灣脊椎外科醫學會理事長及中華民國骨科醫學會常務理事。畢業於台北醫學大學醫學系。曾於美國史丹福大學醫學中心擔任脊椎外科研究員，曾任基隆長庚紀念醫院骨科部主任及台灣脊椎微創醫學會理事長。",
+        "bio_en": "Chief of the Department of Orthopaedic Surgery at Linkou Chang Gung Memorial Hospital, Professor at Chang Gung University, and jointly appointed Professor at National Tsing Hua University. He is President of the Taiwan Spine Society and an executive director of the Taiwan Orthopaedic Association. He graduated from Taipei Medical University and trained as a spine research fellow at Stanford University Medical Center. He is a former Chief of the Department of Orthopaedic Surgery at Keelung Chang Gung Memorial Hospital and a former President of the Taiwan Society of Minimally Invasive Spine Surgery.",
         "photo": None,
     },
     {
@@ -63,8 +65,8 @@ DOCTORS = [
             "Endoscopic laser discectomy and spinal tumour surgery",
             "Cement augmentation for osteoporotic vertebral fractures",
         ],
-        "bio_zh": "現任林口長庚執行副院長、長庚醫院教授及長庚大學醫學系兼任教授，並為骨科部脊椎科主治醫師。曾任骨科部副部主任及脊椎科科主任、骨骼關節研究中心主任。台灣大學醫學系畢業，清華大學化工研究所博士。",
-        "bio_en": "Executive Vice Superintendent of Linkou Chang Gung Memorial Hospital, Professor at Chang Gung Hospital and adjunct Professor at Chang Gung University, and an attending physician in the Spine Division. He is a former Deputy Chief of the Department and former Chief of the Spine Division. He graduated from National Taiwan University College of Medicine and holds a PhD from National Tsing Hua University.",
+        "bio_zh": "現任林口長庚執行副院長、長庚醫院教授及長庚大學醫學系兼任教授，並為骨科部脊椎科主治醫師。曾任骨科部副部主任及脊椎科科主任、骨骼關節研究中心主任。台灣大學醫學系畢業，清華大學化工研究所博士。曾於美國紐約州立大學擔任脊椎研究員，並赴韓國上溪白病院進修。",
+        "bio_en": "Executive Vice Superintendent of Linkou Chang Gung Memorial Hospital, Professor at Chang Gung Hospital and adjunct Professor at Chang Gung University, and an attending physician in the Spine Division. He is a former Deputy Chief of the Department and former Chief of the Spine Division. He graduated from National Taiwan University College of Medicine and holds a PhD from National Tsing Hua University. He was a spine research fellow at the State University of New York and completed further training at Sanggye Paik Hospital in Korea.",
         "photo": None,
     },
     {
@@ -74,17 +76,17 @@ DOCTORS = [
         "title_zh": "脊椎科科主任、教授",
         "title_en": "Chief, Spine Division; Professor",
         "spec_zh": [
-            "脊椎外科手術、脊椎退化手術及人工椎間盤手術",
+            "微創與椎間盤手術",
+            "脊椎退化手術及人工椎間盤手術",
             "椎間盤細胞、脊索細胞及幹細胞研究",
             "骨質疏鬆及脊椎灌漿手術（骨水泥）",
-            "內視鏡椎間盤手術",
             "脊椎腫瘤及感染手術",
         ],
         "spec_en": [
-            "Spine surgery, including surgery for degeneration and disc arthroplasty",
+            "Minimally invasive spine & disc surgery",
+            "Surgery for degenerative spine disease and disc arthroplasty",
             "Research on disc, notochordal and stem cells",
             "Vertebroplasty for osteoporosis",
-            "Endoscopic discectomy",
             "Surgery for spinal tumours and infection",
         ],
         "bio_zh": "現任林口長庚骨科部脊椎科科主任、長庚醫院教授、長庚大學醫學系專任教授，並為台灣脊椎外科醫學會理事。曾任林口長庚骨骼關節研究中心主任。中國醫藥學院醫學系畢業，長庚大學臨床醫學研究所博士。",
@@ -136,7 +138,7 @@ DOCTORS = [
             "Disc chondrocyte regeneration research",
         ],
         "bio_zh": "現任長庚醫院教授、長庚大學兼任教授及骨科部脊椎科主治醫師。曾任骨科部副部主任及脊椎科科主任，並曾任台灣脊椎外科醫學會理事長、監事、理事及秘書長。台灣大學醫學系畢業。曾於美國雪城紐約州立大學醫學中心脊椎中心及美國鳳凰城貝諾神經中心擔任研究員。",
-        "bio_en": "Professor at Chang Gung Hospital, adjunct Professor at Chang Gung University, and attending physician in the Spine Division. He is a former Deputy Chief of the Department and former Chief of the Spine Division, and has served as President, supervisor, director and Secretary-General of the Taiwan Spine Society. He graduated from National Taiwan University College of Medicine.",
+        "bio_en": "Professor at Chang Gung Hospital, adjunct Professor at Chang Gung University, and attending physician in the Spine Division. He is a former Deputy Chief of the Department and former Chief of the Spine Division, and has served as President, supervisor, director and Secretary-General of the Taiwan Spine Society. He graduated from National Taiwan University College of Medicine and was a research fellow at the Spine Center of the State University of New York Upstate Medical University in Syracuse and at the Barrow Neurological Institute in Phoenix.",
         "photo": None,
     },
     {
@@ -148,15 +150,19 @@ DOCTORS = [
         "spec_zh": [
             "脊椎骨折與骨水泥手術",
             "脊椎腫瘤切除",
+            "脊椎骨刺、椎間盤突出",
             "脊椎側彎、駝背及滑脫之矯正治療",
             "脊椎微創手術",
+            "骨質疏鬆諮詢及治療",
             "頸椎椎間盤突出與人工椎間盤手術",
         ],
         "spec_en": [
             "Spinal fractures and cement augmentation",
             "Spinal tumour resection",
+            "Spinal bone spurs and disc herniation",
             "Correction of scoliosis, kyphosis and spondylolisthesis",
             "Minimally invasive spine surgery",
+            "Osteoporosis consultation and treatment",
             "Cervical disc herniation and disc arthroplasty",
         ],
         "bio_zh": "現任林口長庚骨科部脊椎科教授級主治醫師、台灣脊椎外科醫學會秘書長。中國醫藥大學醫學系畢業，台灣大學生物科技研究所博士。",
@@ -172,15 +178,17 @@ DOCTORS = [
         "spec_zh": [
             "脊椎微創手術",
             "外傷脊椎骨折",
-            "脊椎腫瘤切除重建",
-            "椎間盤突出、下背痛及坐骨神經痛",
+            "脊椎腫瘤切除重建手術",
+            "脊椎骨刺、椎間盤突出、下背痛及坐骨神經痛",
+            "頸椎病變及退化",
             "脊椎側彎、駝背及滑脫之矯正治療",
         ],
         "spec_en": [
             "Minimally invasive spine surgery",
             "Traumatic spinal fractures",
             "Resection and reconstruction of spinal tumours",
-            "Disc herniation, low back pain and sciatica",
+            "Spinal bone spurs, disc herniation, low back pain and sciatica",
+            "Cervical spine disorders and degeneration",
             "Correction of scoliosis, kyphosis and spondylolisthesis",
         ],
         "bio_zh": "現任財團法人長庚紀念醫院副教授、骨科部脊椎科主治醫師，以及桃園長庚紀念醫院外科病房主任。長庚大學醫學系畢業，清華大學原科院醫工博士。",
@@ -243,18 +251,20 @@ DOCTORS = [
         "title_zh": "主治醫師、助理教授",
         "title_en": "Attending Physician; Assistant Professor",
         "spec_zh": [
-            "成人及兒童脊椎側彎矯正",
-            "微創駝背畸形矯正",
-            "全椎體脊椎腫瘤切除與跨專科團隊治療",
-            "上頸椎手術與頸椎畸形矯正",
-            "脊椎翻修、感染與微創外傷手術",
+            "微創俯臥側方融合（prone lateral OLIF）、單通道與雙通道脊椎內視鏡手術",
+            "兒童脊椎側彎與成人脊椎畸形矯正",
+            "脊椎腫瘤手術（全椎體整塊切除、跨專科團隊治療）",
+            "頸椎與腰椎人工椎間盤置換、頸椎與上頸椎（C0–C2）手術",
+            "後縱韌帶骨化、黃韌帶鈣化等複雜脊椎手術",
+            "骨質疏鬆脊椎骨折、退化性脊椎疾病、脊椎翻修、感染與外傷手術",
         ],
         "spec_en": [
-            "Adult and paediatric scoliosis correction",
-            "Minimally invasive kyphosis correction",
-            "Total en bloc spondylectomy and multidisciplinary tumour care",
-            "Upper cervical spine surgery and cervical deformity",
-            "Revision, infection and minimally invasive trauma surgery",
+            "Minimally invasive prone lateral OLIF; uniportal and biportal endoscopic spine surgery",
+            "Pediatric scoliosis and adult spinal deformity correction",
+            "Spinal tumor surgery (total en bloc spondylectomy, multidisciplinary treatment)",
+            "Cervical and lumbar artificial disc replacement; cervical and upper cervical (C0–C2) spine surgery",
+            "Complex spine surgery, including OPLL and calcification of the ligamentum flavum",
+            "Osteoporotic vertebral fractures, degenerative spinal disorders, revision surgery, spinal infections and spinal trauma",
         ],
         "bio_zh": "現任長庚醫院助理教授、骨科部脊椎科主治醫師。台灣大學醫學系畢業。曾於台大醫院脊椎腫瘤中心擔任研究員，並赴日本及中國多家醫院進修。",
         "bio_en": "Assistant Professor at Chang Gung Hospital and attending physician in the Spine Division. He graduated from National Taiwan University College of Medicine and was a research fellow at the Spinal Tumour Center of National Taiwan University Hospital.",
@@ -547,6 +557,7 @@ def about(lang: str) -> str:
         <h2>我們的團隊</h2>
         <p>從頸椎、胸椎到腰椎，團隊照護常見的椎間盤突出、椎管狹窄與骨質疏鬆性骨折，也處理需要畸形矯正、重建或再次手術的病例。醫師依症狀、神經受壓位置、脊椎穩定度及整體排列，評估適合每位病人的治療方式。</p>
         <p>脊椎畸形矯正與微創手術是本科兩項重點。</p>
+        <p>本科也是國內困難脊椎病患的後送中心。除了臨床服務，基礎及臨床研究也持續發展。</p>
       </div>
       <figure class="figure">
         <img src="{p}images/campus.jpg" alt="林口長庚紀念醫院院區外觀">
@@ -586,13 +597,14 @@ def about(lang: str) -> str:
   </div></main>
 """
     return f"""
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">About the Division</p><h1>Team, hospital and scope of care</h1><p>The Spine Division at Linkou Chang Gung Memorial Hospital is a referral centre in Taiwan for complex spinal disorders. Our work combines clinical care, research and physician training.</p></div></section>
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">About the Division</p><h1>Team, hospital and scope of care</h1><p>The Spine Division at Linkou Chang Gung Memorial Hospital is a referral center in Taiwan for complex spinal disorders. Our work combines clinical care, research and physician training.</p></div></section>
   <main id="content"><div class="wrap">
     <section class="section split">
       <div>
         <h2>Our team</h2>
         <p>We treat disorders of the cervical, thoracic and lumbar spine, including disc herniation, spinal stenosis and osteoporotic fractures, as well as cases that need deformity correction, reconstruction or revision surgery. Treatment is planned from each patient’s symptoms, the site of nerve compression, spinal stability and overall alignment.</p>
         <p>Two areas of particular focus are deformity correction and minimally invasive spine surgery.</p>
+        <p>The division is a referral center in Taiwan for complex spinal disorders. Alongside clinical care, it continues to develop basic and clinical research.</p>
       </div>
       <figure class="figure">
         <img src="{p}images/campus.jpg" alt="Exterior of Linkou Chang Gung Memorial Hospital">
@@ -617,7 +629,7 @@ def about(lang: str) -> str:
     </section>
     <section class="section">
       <h2>The hospital and department</h2>
-      <p>The Linkou campus is in Guishan, Taoyuan, beside Chang Gung Memorial Hospital Station (A8) on the Airport MRT. The hospital’s 2024 profile reported nearly 3,500 beds and 38 specialist treatment centres. The main orthopaedic wards are in the Rehabilitation Building: 7H and 7G on the seventh floor, and 6H and 6G on the sixth floor.</p>
+      <p>The Linkou campus is in Guishan, Taoyuan, beside Chang Gung Memorial Hospital Station (A8) on the Airport MRT. The hospital’s 2024 profile reported nearly 3,500 beds and 38 specialist treatment centers. The main orthopaedic wards are in the Rehabilitation Building: 7H and 7G on the seventh floor, and 6H and 6G on the sixth floor.</p>
       <div class="cards-2">
         <article class="panel"><h3>Spine Division</h3><p>Operative and non-operative care for spinal disorders, from degenerative disease to deformity, fractures and tumours.</p></article>
         <article class="panel"><h3>Joint Reconstruction</h3><p>Primary and revision hip and knee replacement, including treatment of periprosthetic joint infection.</p></article>
@@ -627,7 +639,7 @@ def about(lang: str) -> str:
     </section>
     <section class="section">
       <h2>Bone and Joint Research Center</h2>
-      <p>Established in 2015, the Bone and Joint Research Center at Linkou Chang Gung Memorial Hospital conducts research on bone and joint infections, orthopaedic biomaterials and biomechanics, hyperbaric oxygen medicine, and biodegradable drug-delivery implants. The centre also develops orthopaedic applications of artificial intelligence and regenerative medicine.</p>
+      <p>Established in 2015, the Bone and Joint Research Center at Linkou Chang Gung Memorial Hospital conducts research on bone and joint infections, orthopaedic biomaterials and biomechanics, hyperbaric oxygen medicine, and biodegradable drug-delivery implants. The center also develops orthopaedic applications of artificial intelligence and regenerative medicine.</p>
     </section>
   </div></main>
 """
@@ -1250,7 +1262,7 @@ def contact(lang: str) -> str:
     </section>
     <section class="section">
       <h2>骨科病房</h2>
-      <p>骨科主要病房位於復健大樓：七樓 7H、7G，六樓 6H、6G。</p>
+      <p>骨科主要病房位於復健大樓：七樓 7H、7G，六樓 6H、6G。骨科部門診位於復健大樓一樓 27 區。</p>
     </section>
   </div></main>
 """
@@ -1280,7 +1292,7 @@ def contact(lang: str) -> str:
     </section>
     <section class="section">
       <h2>Orthopaedic wards</h2>
-      <p>The main orthopaedic wards are in the Rehabilitation Building: 7H and 7G on the seventh floor, and 6H and 6G on the sixth floor.</p>
+      <p>The main orthopaedic wards are in the Rehabilitation Building: 7H and 7G on the seventh floor, and 6H and 6G on the sixth floor. The orthopaedic outpatient clinics are in Area 27 on the first floor of the Rehabilitation Building.</p>
     </section>
   </div></main>
 """
