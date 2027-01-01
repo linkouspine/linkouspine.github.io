@@ -262,6 +262,31 @@ main { padding: 48px 0 72px; }
   line-height: 1.15;
 }
 .stat span { color: var(--muted); font-size: 14px; }
+.stat-highlight {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+}
+.stat-highlight strong {
+  font-size: 24px;
+  line-height: 1.3;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+.stat-highlight span { line-height: 1.5; }
+
+@media (min-width: 370px) and (max-width: 560px) {
+  .stat-highlight strong { font-size: 26px; }
+}
+@media (max-width: 340px) {
+  .stat-highlight strong { font-size: 22px; }
+}
+
+@media (min-width: 561px) and (max-width: 980px) {
+  .stat-highlight { grid-column: 1 / -1; }
+}
 
 .cards-3, .cards-2, .team-grid, .feature-grid {
   display: grid;

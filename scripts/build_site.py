@@ -519,7 +519,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
     alt_zh = f"{prefix}{slug}" if slug else zh_home
     alt_en = f"{prefix}en/{slug}" if slug else en_home
 
-    css_version = "" if slug.startswith("primer/") else "?v=20270102-hero-credit"
+    css_version = "" if slug.startswith("primer/") else "?v=20270102-home-stat-team"
     if slug == "primer/":
         css_version = "?v=20270102-primer-units"
     return f"""<!DOCTYPE html>
@@ -606,7 +606,7 @@ def home(lang: str) -> str:
   <main id="content">
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><strong>13</strong><span>位脊椎科醫師</span></div>
+        <div class="stat stat-highlight"><strong>全台灣最大脊椎專科團隊</strong><span>提供全方面的脊椎治療</span></div>
         <div class="stat"><strong>26,313</strong><span>2016–2025 年手術與處置登錄筆數</span></div>
         <div class="stat"><strong>2,631</strong><span>2016–2025 年平均每年登錄筆數</span></div>
       </div>
@@ -643,7 +643,7 @@ def home(lang: str) -> str:
   <main id="content">
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><strong>13</strong><span>Spine Division physicians</span></div>
+        <div class="stat stat-highlight"><strong>Taiwan's largest dedicated spine team</strong><span>Providing comprehensive spine care</span></div>
         <div class="stat"><strong>26,313</strong><span>Surgical and procedural entries, 2016–2025</span></div>
         <div class="stat"><strong>2,631</strong><span>Average annual entries, 2016–2025</span></div>
       </div>
