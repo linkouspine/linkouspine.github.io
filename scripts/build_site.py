@@ -519,6 +519,11 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
     alt_zh = f"{prefix}{slug}" if slug else zh_home
     alt_en = f"{prefix}en/{slug}" if slug else en_home
 
+    footer_gallery = "\n"
+    if slug.startswith("primer/") and slug != "primer/":
+        gallery_href = prefix + ("en/" if lang == "en" else "") + "gallery/"
+        gallery_label = "活動剪影" if lang == "zh" else "Gallery"
+        footer_gallery += f'        <p><a href="{gallery_href}">{gallery_label}</a></p>\n'
     css_version = "" if slug.startswith("primer/") else "?v=20270102-home-stat-team"
     if slug == "primer/":
         css_version = "?v=20270102-primer-units"
@@ -561,9 +566,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
       <div>
         <p>{e(footer_org)}</p>
         <p>{e(addr)}</p>
-        <p>{footer_email}</p>
-        <p><a href="{prefix}{"en/" if lang == "en" else ""}gallery/">{'活動剪影' if lang == 'zh' else 'Gallery'}</a></p>
-      </div>
+        <p>{footer_email}</p>{footer_gallery}      </div>
     </div>
   </footer>
   <script src="{prefix}js/site.js"></script>
@@ -614,12 +617,12 @@ def home(lang: str) -> str:
         <h2>關於本科</h2>
         <p class="lede">本科以脊椎畸形矯正及微創脊椎手術為主要特色。團隊依症狀、神經受壓位置、脊椎穩定度及整體排列，評估保守治療與手術的適用時機。</p>
         <div class="feature-grid">
-          <article class="feature"><h3>醫師團隊</h3><p>認識本科十三位醫師的職稱、專長與經歷。</p><a href="{p}team/">查看團隊</a></article>
-          <article class="feature"><h3>特色手術</h3><p>微創與椎間盤手術、脊椎畸形矯正、重建、感染及翻修手術。</p><a href="{p}procedures/">查看手術</a></article>
-          <article class="feature"><h3>研究與論文</h3><p>依主題整理本科發表的論文，涵蓋影像分析、微創手術、脊椎固定、感染與腫瘤，以及手術前後照護。</p><a href="{p}research/">查看研究</a></article>
-          <article class="feature"><h3>研修與訪問</h3><p>歡迎國外醫師申請短期觀察或臨床研修，並可查看歷年訪問醫師紀錄。</p><a href="{p}fellowship/">了解申請</a></article>
-          <article class="feature"><h3>病人專區</h3><p>就醫準備、醫病共同決策、需要儘快就醫的警訊，以及長庚網路掛號。</p><a href="{p}patients/">病人資訊</a></article>
-          <article class="feature"><h3>聯絡與交通</h3><p>院區地址、機場捷運交通方式，以及骨科病房位置。</p><a href="{p}contact/">聯絡資訊</a></article>
+          <article class="feature"><h3>醫師團隊</h3><p>認識本科十三位醫師的職稱、專長與經歷。</p></article>
+          <article class="feature"><h3>特色手術</h3><p>微創與椎間盤手術、脊椎畸形矯正、重建、感染及翻修手術。</p></article>
+          <article class="feature"><h3>研究與論文</h3><p>依主題整理本科發表的論文，涵蓋影像分析、微創手術、脊椎固定、感染與腫瘤，以及手術前後照護。</p></article>
+          <article class="feature"><h3>研修與訪問</h3><p>歡迎國外醫師申請短期觀察或臨床研修，並可查看歷年訪問醫師紀錄。</p></article>
+          <article class="feature"><h3>病人專區</h3><p>就醫準備、醫病共同決策、需要儘快就醫的警訊，以及長庚網路掛號。</p></article>
+          <article class="feature"><h3>聯絡與交通</h3><p>院區地址、機場捷運交通方式，以及骨科病房位置。</p></article>
         </div>
       </section>
     </div>
@@ -651,12 +654,12 @@ def home(lang: str) -> str:
         <h2>About the division</h2>
         <p class="lede">The division’s main areas of focus are spinal deformity correction and minimally invasive spine surgery. We consider symptoms, the site of nerve compression, spinal stability and overall alignment when deciding between non-operative care and surgery.</p>
         <div class="feature-grid">
-          <article class="feature"><h3>Team</h3><p>Meet the division’s thirteen physicians, with their titles, specialties and experience.</p><a href="{p}en/team/">View the team</a></article>
-          <article class="feature"><h3>Signature surgeries</h3><p>Minimally invasive and disc surgery, spinal deformity correction, reconstruction, infection and revision surgery.</p><a href="{p}en/procedures/">View surgeries</a></article>
-          <article class="feature"><h3>Research</h3><p>The division’s publications by topic, including imaging analysis, minimally invasive surgery, spinal fixation, infection and tumors, and perioperative care.</p><a href="{p}en/research/">View research</a></article>
-          <article class="feature"><h3>Fellowship</h3><p>Physicians from other countries are welcome to apply for an observership or clinical fellowship, and to view past visiting physicians.</p><a href="{p}en/fellowship/">How to apply</a></article>
-          <article class="feature"><h3>For patients</h3><p>Preparing for your visit, shared decision-making, warning signs that need prompt care, and Chang Gung online registration.</p><a href="{p}en/patients/">Patient information</a></article>
-          <article class="feature"><h3>Contact</h3><p>Campus address, getting here by Airport MRT, and orthopaedic ward locations.</p><a href="{p}en/contact/">Contact details</a></article>
+          <article class="feature"><h3>Team</h3><p>Meet the division’s thirteen physicians, with their titles, specialties and experience.</p></article>
+          <article class="feature"><h3>Signature surgeries</h3><p>Minimally invasive and disc surgery, spinal deformity correction, reconstruction, infection and revision surgery.</p></article>
+          <article class="feature"><h3>Research</h3><p>The division’s publications by topic, including imaging analysis, minimally invasive surgery, spinal fixation, infection and tumors, and perioperative care.</p></article>
+          <article class="feature"><h3>Fellowship</h3><p>Physicians from other countries are welcome to apply for an observership or clinical fellowship, and to view past visiting physicians.</p></article>
+          <article class="feature"><h3>For patients</h3><p>Preparing for your visit, shared decision-making, warning signs that need prompt care, and Chang Gung online registration.</p></article>
+          <article class="feature"><h3>Contact</h3><p>Campus address, getting here by Airport MRT, and orthopaedic ward locations.</p></article>
         </div>
       </section>
     </div>
@@ -679,7 +682,6 @@ def about(lang: str) -> str:
           <li>本科以脊椎畸形矯正與微創脊椎手術為主要特色。</li>
           <li>手術項目包括微創融合、脊椎內視鏡手術、脊椎畸形矯正，以及脊椎腫瘤與感染手術。</li>
         </ul>
-        <p><a href="../gallery/">查看活動剪影</a></p>
       </div>
       <figure class="figure">
         <img src="{p}images/campus.jpg" alt="林口長庚紀念醫院院區外觀">
@@ -729,7 +731,6 @@ def about(lang: str) -> str:
           <li>Our main areas of focus are spinal deformity correction and minimally invasive spine surgery.</li>
           <li>Procedures include minimally invasive fusion, endoscopic spine surgery, spinal deformity correction, and surgery for spinal tumors and infections.</li>
         </ul>
-        <p><a href="../../en/gallery/">See the photo gallery</a></p>
       </div>
       <figure class="figure">
         <img src="{p}images/campus.jpg" alt="Exterior of Linkou Chang Gung Memorial Hospital">
@@ -1198,7 +1199,6 @@ def fellowship(lang: str) -> str:
         <h2>交通與住宿</h2>
         <p>林口長庚紀念醫院，桃園市龜山區復興街 5 號。從桃園機場搭乘機場捷運至 A8 長庚醫院站，約 16–21 分鐘。</p>
         <p>訪問醫師可申請免費四人宿舍床位，是否提供由醫院確認。報到地點為綜合大樓 B 棟一樓接待處，桃園市龜山區文化二路 11-5 號。接待時間為每日 08:00–21:00，鑰匙請於 09:00–17:00 領取。短期停留也可自費入住與 A8 站相連的福容大飯店。</p>
-        <p><a href="{past}">查看歷年訪問醫師</a>　<a href="../gallery/">照片請見活動剪影</a></p>
       </div>
       <div>
         <figure class="figure"><img src="{p}images/campus-map.jpg" alt="林口院區英文示意地圖"><figcaption>林口院區示意圖（英文標示）。</figcaption></figure>
@@ -1260,7 +1260,6 @@ def fellowship(lang: str) -> str:
         <h2>Getting here and where to stay</h2>
         <p>Linkou Chang Gung Memorial Hospital, No. 5, Fuxing Street, Guishan District, Taoyuan City, Taiwan. From Taoyuan Airport, take the Airport MRT to Chang Gung Memorial Hospital Station (A8). The journey takes about 16–21 minutes.</p>
         <p>Visiting physicians may request a bed in a shared four-person room free of charge, subject to hospital confirmation. Check in at the first-floor reception desk in General Building B, No. 11-5, Wenhua 2nd Road, Guishan District, Taoyuan City. Reception is open daily from 8:00 am to 9:00 pm. Collect the key between 9:00 am and 5:00 pm. For a shorter stay, Fullon Hotel at Airport MRT A8 is connected to the station and can be booked at your own expense.</p>
-        <p><a href="{past}">See past fellows and visiting physicians</a> · <a href="../../en/gallery/">Photos are in the Gallery</a></p>
       </div>
       <div>
         <figure class="figure"><img src="{p}images/campus-map.jpg" alt="Schematic map of the Linkou campus"><figcaption>Linkou campus map.</figcaption></figure>
@@ -1628,14 +1627,12 @@ def past(lang: str) -> str:
         return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">歷年訪問醫師</p><h1>歷年來訪與學術交流</h1><p>以下記錄來訪林口長庚的醫師與訪問團，以及歷年舉辦的學術課程。</p></div></section>
   <main id="content"><div class="wrap">
-    <p><a href="{back}">返回研修與訪問</a>　<a href="../../gallery/">照片請見活動剪影</a></p>
     {''.join(blocks)}
   </div></main>
 """
     return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">Past fellows and visiting physicians</p><h1>Physicians who visited the division</h1><p>The following records physicians and delegations who have visited Linkou, as well as academic courses held here over the years.</p></div></section>
   <main id="content"><div class="wrap">
-    <p><a href="{back}">Back to fellowship and visits</a> · <a href="../../../en/gallery/">Photos are in the Gallery</a></p>
     {''.join(blocks)}
   </div></main>
 """
@@ -1673,7 +1670,6 @@ def patients(lang: str) -> str:
     </section>
     <section class="section"><h2>治療或恢復期間</h2>
       <p>如果您有任何疑問，歡迎回門診與我們討論。若出現新的手腳無力、明顯加重的麻木，或其他需要立即處理的警訊，請儘快就醫。必要的時候可以先到門診或急診。</p>
-      <p><a href="{contact}">聯絡與交通</a></p>
     </section>
   </div></main>
 """
@@ -1705,7 +1701,6 @@ def patients(lang: str) -> str:
     </section>
     <section class="section"><h2>During treatment or recovery</h2>
       <p>If you have questions, please return to the outpatient clinic to discuss them with us. If you develop new weakness in the arms or legs, significantly worsening numbness, or other warning signs that need immediate attention, seek care promptly. If needed, you can go to the clinic or the emergency department first.</p>
-      <p><a href="{contact}">Contact and directions</a></p>
     </section>
   </div></main>
 """
