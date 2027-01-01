@@ -961,14 +961,17 @@ def publication_count() -> int:
 
 PUB_CATEGORIES = [
     ("infection", "脊椎感染、骨關節感染與感染診斷", "Spine & Joint Infection · Infection Diagnostics"),
-    ("disc", "椎間盤退化與再生醫學", "Disc Degeneration & Regenerative Medicine"),
-    ("osteo", "骨質疏鬆、骨折與骨品質", "Osteoporosis, Fractures & Bone Quality"),
+    ("disc", "椎間盤、軟骨與再生醫學", "Intervertebral Disc, Cartilage & Regenerative Medicine"),
+    ("osteo", "骨質疏鬆與骨品質", "Osteoporosis & Bone Quality"),
+    ("fracture", "骨折診斷、治療與預後", "Fracture Diagnosis, Treatment & Outcomes"),
     ("biomech", "生物力學、植入物與固定技術", "Biomechanics, Implants & Fixation"),
-    ("surgery", "脊椎手術技術與臨床結果", "Spine Surgery & Clinical Outcomes"),
+    ("cervical", "頸椎疾病與脊椎畸形", "Cervical Disorders & Spinal Deformity"),
+    ("surgery", "胸腰椎手術與融合技術", "Thoracolumbar Surgery & Fusion Techniques"),
     ("tumor", "脊椎腫瘤", "Spinal Tumors"),
     ("ai", "人工智慧與影像分析", "Artificial Intelligence & Imaging"),
     ("comp", "手術併發症、疼痛與圍手術期照護", "Complications, Pain & Perioperative Care"),
-    ("bio", "生醫材料、生物感測與檢測平臺", "Biomaterials, Biosensing & Diagnostic Platforms"),
+    ("bio", "生醫材料與組織工程", "Biomaterials & Tissue Engineering"),
+    ("biosensing", "生物感測與檢測平臺", "Biosensing & Diagnostic Platforms"),
     ("other", "其他骨科研究", "Other Orthopaedic Research"),
 ]
 
