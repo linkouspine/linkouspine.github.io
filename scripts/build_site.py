@@ -519,7 +519,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
     alt_zh = f"{prefix}{slug}" if slug else zh_home
     alt_en = f"{prefix}en/{slug}" if slug else en_home
 
-    css_version = "" if slug.startswith("primer/") else "?v=20270102-spine-prominent"
+    css_version = "" if slug.startswith("primer/") else "?v=20270102-hero-credit"
     if slug == "primer/":
         css_version = "?v=20270102-primer-units"
     return f"""<!DOCTYPE html>
@@ -596,10 +596,6 @@ def home(lang: str) -> str:
         <p class="eyebrow">林口長庚紀念醫院　骨科部</p>
         <h1>脊椎科</h1>
         <p>我們的團隊照護頸椎、胸椎與腰椎疾病，從常見的退化性疾病，到需要畸形矯正、重建或再次手術的複雜脊椎問題。</p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="{p}fellowship/">研修與訪問醫師</a>
-          <a class="btn btn-ghost" href="{p}team/">認識團隊</a>
-        </div>
       </div>
       <div class="hero-photo">
         <img src="{p}images/campus-lake.jpg" alt="林口長庚紀念醫院院區外觀">
@@ -637,10 +633,6 @@ def home(lang: str) -> str:
         <p class="eyebrow">Department of Orthopaedic Surgery</p>
         <h1>Spine Division</h1>
         <p>Our team cares for disorders of the cervical, thoracic and lumbar spine, from common degenerative conditions to complex problems that require deformity correction, reconstruction or revision surgery.</p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="{p}en/fellowship/">Fellowship and visits</a>
-          <a class="btn btn-ghost" href="{p}en/team/">Meet the team</a>
-        </div>
       </div>
       <div class="hero-photo">
         <img src="{p}images/campus-lake.jpg" alt="Exterior of Linkou Chang Gung Memorial Hospital">
@@ -691,7 +683,7 @@ def about(lang: str) -> str:
       </div>
       <figure class="figure">
         <img src="{p}images/campus.jpg" alt="林口長庚紀念醫院院區外觀">
-        <figcaption>{credit_campus("zh")}</figcaption>
+        <figcaption class="photo-credit">{credit_campus("zh")}</figcaption>
       </figure>
     </section>
     <section class="section">
@@ -741,7 +733,7 @@ def about(lang: str) -> str:
       </div>
       <figure class="figure">
         <img src="{p}images/campus.jpg" alt="Exterior of Linkou Chang Gung Memorial Hospital">
-        <figcaption>{credit_campus("en")}</figcaption>
+        <figcaption class="photo-credit">{credit_campus("en")}</figcaption>
       </figure>
     </section>
     <section class="section">

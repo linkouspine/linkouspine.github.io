@@ -211,12 +211,19 @@ a:hover { color: var(--orange-ink); }
 .hero p { margin: 0; max-width: 38em; color: #E8EEF6; font-size: 18px; }
 .hero-photo { position: relative; min-height: 320px; display: flex; flex-direction: column; }
 .hero-photo img { width: 100%; flex: 1; min-height: 0; height: 100%; object-fit: cover; }
-.hero-credit {
+.hero .hero-credit {
   margin: 0;
   padding: 6px 2px 0;
-  color: #C9D4E5;
-  font-size: 11px;
+  max-width: none;
+  color: #AAB9D0;
+  font-size: 0.75rem;
+  line-height: 1.4;
   text-align: right;
+}
+.figure figcaption.photo-credit {
+  color: #5F6B7A;
+  font-size: 0.75rem;
+  line-height: 1.4;
 }
 
 .page-hero {
@@ -751,4 +758,8 @@ tr:last-child td { border-bottom: 0; }
   font-size: 14px;
   font-weight: 600;
   line-height: 1.6;
+}
+
+@media (max-width: 340px) {
+  .hero .hero-credit { font-size: 0.6875rem; }
 }
