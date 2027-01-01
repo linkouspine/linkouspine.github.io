@@ -640,7 +640,7 @@ def home(lang: str) -> str:
     <div class="wrap">
       <div class="stats">
         <div class="stat stat-highlight"><strong>全台灣最大脊椎專科團隊</strong><span>提供全方面的脊椎治療</span></div>
-        <div class="stat stat-volume"><strong>26,313</strong><span class="stat-subtitle">全台灣最大脊椎手術量能</span><span>2016–2025 年手術與處置登錄筆數</span></div>
+        <div class="stat stat-highlight"><strong>全台灣最大脊椎手術量能</strong><span>2016–2025 年手術與處置登錄筆數 26,313</span></div>
       </div>
       <section class="section" style="margin-top:48px">
         <h2>關於本科</h2>
@@ -676,7 +676,7 @@ def home(lang: str) -> str:
     <div class="wrap">
       <div class="stats">
         <div class="stat stat-highlight"><strong>Taiwan's largest dedicated spine team</strong><span>Providing comprehensive spine care</span></div>
-        <div class="stat stat-volume"><strong>26,313</strong><span class="stat-subtitle">Taiwan's largest spine surgical volume</span><span>Surgeries and procedures recorded, 2016–2025</span></div>
+        <div class="stat stat-highlight"><strong>Taiwan's largest spine surgical volume</strong><span>26,313 surgeries and procedures recorded, 2016–2025</span></div>
       </div>
       <section class="section" style="margin-top:48px">
         <h2>About the division</h2>
