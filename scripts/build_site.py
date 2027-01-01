@@ -519,7 +519,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
     alt_zh = f"{prefix}{slug}" if slug else zh_home
     alt_en = f"{prefix}en/{slug}" if slug else en_home
 
-    css_version = "" if slug.startswith("primer/") else "?v=20270102-spine-card"
+    css_version = "" if slug.startswith("primer/") else "?v=20270102-spine-prominent"
     if slug == "primer/":
         css_version = "?v=20270102-primer-units"
     return f"""<!DOCTYPE html>
