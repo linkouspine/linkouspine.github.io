@@ -627,3 +627,31 @@ tr:last-child td { border-bottom: 0; }
 }
 .publication-count { font-weight: 700; margin-left: 4px; color: var(--orange-ink); }
 .publication-category .pub-list { margin-top: 8px; }
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 18px;
+}
+.photo-grid figure { margin: 0; }
+.photo-grid a { display: block; }
+.photo-grid img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--navy-soft);
+}
+.photo-grid figcaption { margin-top: 6px; color: var(--muted); font-size: 13px; }
+.site-footer a { color: #fff; }
+@media (max-width: 860px) {
+  .photo-grid { grid-template-columns: repeat(2, 1fr); }
+  .photo-grid img { height: auto; }
+}
+@media (max-width: 560px) {
+  .photo-grid { grid-template-columns: 1fr; }
+  .photo-grid img { height: auto; }
+}

@@ -463,6 +463,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
         <p>{e(footer_org)}</p>
         <p>{e(addr)}</p>
         <p>{footer_email}</p>
+        <p><a href="{prefix}{"en/" if lang == "en" else ""}gallery/">{'活動剪影' if lang == 'zh' else 'Gallery'}</a></p>
         <p>{e(proto)}</p>
       </div>
     </div>
@@ -586,6 +587,8 @@ def about(lang: str) -> str:
         <p>從頸椎、胸椎到腰椎，團隊照護常見的椎間盤突出、椎管狹窄與骨質疏鬆性骨折，也處理需要畸形矯正、重建或再次手術的病例。醫師依症狀、神經受壓位置、脊椎穩定度及整體排列，評估適合每位病人的治療方式。</p>
         <p>脊椎畸形矯正與微創手術是本科兩項重點。</p>
         <p>本科也是國內困難脊椎病患的後送中心。除了臨床服務，基礎及臨床研究也持續發展。</p>
+        <p>臨床特色包括脊椎微創融合手術、脊椎矯正手術，以及腫瘤與感染手術，並使用 ROSA 機械手臂輔助脊椎手術。</p>
+        <p><a href="../gallery/">查看活動剪影</a></p>
       </div>
       <figure class="figure">
         <img src="{p}images/campus.jpg" alt="林口長庚紀念醫院院區外觀">
@@ -633,6 +636,8 @@ def about(lang: str) -> str:
         <p>We treat disorders of the cervical, thoracic and lumbar spine, including disc herniation, spinal stenosis and osteoporotic fractures, as well as cases that need deformity correction, reconstruction or revision surgery. Treatment is planned from each patient’s symptoms, the site of nerve compression, spinal stability and overall alignment.</p>
         <p>Two areas of particular focus are deformity correction and minimally invasive spine surgery.</p>
         <p>The division is a referral center in Taiwan for complex spinal disorders. Alongside clinical care, it continues to develop basic and clinical research.</p>
+        <p>Clinical strengths include minimally invasive spinal fusion, deformity correction, and surgery for spinal tumours and infections, together with ROSA robotic assistance for spine surgery.</p>
+        <p><a href="../../en/gallery/">See the photo gallery</a></p>
       </div>
       <figure class="figure">
         <img src="{p}images/campus.jpg" alt="Exterior of Linkou Chang Gung Memorial Hospital">
@@ -745,6 +750,13 @@ def procedures(lang: str) -> str:
     <section class="section"><h2>翻修手術</h2>
       <p>若先前手術後仍有症狀，或出現新的脊椎問題，團隊會檢視症狀、既往手術與影像，再討論是否需要再次手術，以及適合的重建方式。</p>
     </section>
+    <section class="section"><h2>ROSA 機械手臂脊椎手術</h2>
+      <p>本科使用 ROSA 機械手臂輔助脊椎手術，協助器械依規劃位置定位。</p>
+    </section>
+    <section class="section"><h2>神經阻斷術</h2>
+      <p>神經阻斷術用於脊椎相關疼痛的診斷與治療，包括椎間盤突出、椎管狹窄引起的神經根疼痛、慢性下背痛，以及部分術後持續疼痛。對於暫不適合或不需要立即手術的病人，可作為保守治療或手術前評估的一部分。</p>
+      <p>治療在影像導引下，將局部麻醉劑或抗發炎藥物注射到目標神經或其周圍。除了緩解症狀，也可協助確認疼痛來源。常見方式包括選擇性神經根阻斷、硬脊膜外注射與小面關節阻斷。</p>
+    </section>
   </div></main>
 """
     return """
@@ -765,6 +777,13 @@ def procedures(lang: str) -> str:
     </section>
     <section class="section"><h2>Revision surgery</h2>
       <p>If symptoms persist after previous surgery or a new spinal problem develops, the team reviews the symptoms, earlier operations and imaging, then discusses whether further surgery is needed and which reconstruction is suitable.</p>
+    </section>
+    <section class="section"><h2>ROSA robotic spine surgery</h2>
+      <p>The division uses ROSA robotic assistance in spine surgery to help position instruments according to the planned trajectory.</p>
+    </section>
+    <section class="section"><h2>Nerve block therapy</h2>
+      <p>Nerve blocks are used to diagnose and treat spine-related pain, including radicular pain from disc herniation or spinal stenosis, chronic low back pain, and some cases of persistent pain after surgery. For patients who are not ready for surgery or do not need it immediately, a nerve block can be part of non-operative care or preoperative assessment.</p>
+      <p>Under image guidance, a local anaesthetic or anti-inflammatory medicine is injected near the target nerve. Besides relieving symptoms, the procedure can help identify the source of pain. Common techniques include selective nerve root block, epidural injection and facet joint block.</p>
     </section>
   </div></main>
 """
@@ -898,6 +917,7 @@ def research(lang: str) -> str:
         <li><strong>2024</strong><span>使用可旋轉 Jackson 手術台進行俯臥側方微創脊椎手術</span></li>
         <li><strong>2025</strong><span>豎脊肌平面阻斷與腰椎融合術的血壓變異、失血及術後疼痛</span></li>
       </ol>
+      <p>本科研究也涵蓋生物力學與相關發明專利、生物列印、硫酸鈣等人工骨醫材、紙張分析平台與骨科生物標記偵測，以及以人工智慧自動偵測脊椎角度。</p>
     </section>
     <section class="section">
       <h2>獎項</h2>
@@ -942,6 +962,7 @@ def research(lang: str) -> str:
         <li><strong>2024</strong><span>Prone lateral minimally invasive spinal surgery using a rotatable Jackson table</span></li>
         <li><strong>2025</strong><span>Erector spinae plane block in lumbar fusion: blood pressure variability, blood loss and postoperative pain</span></li>
       </ol>
+      <p>Division research also includes biomechanics and related patents, bioprinting, calcium sulfate and other bone-substitute materials, a paper-based platform for orthopaedic biomarker detection, and artificial intelligence for automated measurement of spinal angles.</p>
     </section>
     <section class="section">
       <h2>Awards</h2>
@@ -1026,7 +1047,7 @@ def fellowship(lang: str) -> str:
         <h2>交通與住宿</h2>
         <p>林口長庚紀念醫院，桃園市龜山區復興街 5 號。從桃園機場搭乘機場捷運至 A8 長庚醫院站，約 16–21 分鐘。</p>
         <p>訪問醫師可申請免費四人宿舍床位，是否提供由醫院確認。報到地點為綜合大樓 B 棟一樓接待處，桃園市龜山區文化二路 11-5 號。接待時間為每日 08:00–21:00，鑰匙請於 09:00–17:00 領取。短期停留也可自費入住與 A8 站相連的福容大飯店。</p>
-        <p><a href="{past}">查看歷年訪問醫師</a></p>
+        <p><a href="{past}">查看歷年訪問醫師</a>　<a href="../gallery/#international">查看國際交流照片</a></p>
       </div>
       <div>
         <figure class="figure"><img src="{p}images/campus-map.jpg" alt="林口院區英文示意地圖"><figcaption>林口院區示意圖。圖面文字為英文，中英文頁使用同一張圖。</figcaption></figure>
@@ -1082,7 +1103,7 @@ def fellowship(lang: str) -> str:
         <h2>Getting here and where to stay</h2>
         <p>Linkou Chang Gung Memorial Hospital, No. 5, Fuxing Street, Guishan District, Taoyuan City, Taiwan. From Taoyuan Airport, take the Airport MRT to Chang Gung Memorial Hospital Station (A8). The journey takes about 16–21 minutes.</p>
         <p>Visiting physicians may request a bed in a shared four-person room free of charge, subject to hospital confirmation. Check in at the first-floor reception desk in General Building B, No. 11-5, Wenhua 2nd Road, Guishan District, Taoyuan City. Reception is open daily from 8:00 am to 9:00 pm. Collect the key between 9:00 am and 5:00 pm. For a shorter stay, Fullon Hotel at Airport MRT A8 is connected to the station and can be booked at your own expense.</p>
-        <p><a href="{past}">See past fellows and visiting physicians</a></p>
+        <p><a href="{past}">See past fellows and visiting physicians</a> · <a href="../../en/gallery/#international">See international exchange photos</a></p>
       </div>
       <div>
         <figure class="figure"><img src="{p}images/campus-map.jpg" alt="Schematic map of the Linkou campus"><figcaption>Linkou campus map. The same image is used on the Chinese and English pages.</figcaption></figure>
@@ -1304,14 +1325,14 @@ def past(lang: str) -> str:
         return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">歷年訪問醫師</p><h1>實際來訪的醫師與交流</h1><p>本頁只列出實際來訪林口長庚的醫師、訪問團與課程。僅提出申請或詢問、但未成行的紀錄不列入。</p></div></section>
   <main id="content"><div class="wrap">
-    <p><a href="{back}">返回研修與訪問</a></p>
+    <p><a href="{back}">返回研修與訪問</a>　<a href="../../gallery/#international">查看國際交流照片</a></p>
     {''.join(blocks)}
   </div></main>
 """
     return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">Past fellows and visiting physicians</p><h1>Physicians who visited the division</h1><p>This page lists physicians, delegations and courses that actually visited Linkou. Applications or enquiries that did not become a visit are not included.</p></div></section>
   <main id="content"><div class="wrap">
-    <p><a href="{back}">Back to fellowship and visits</a></p>
+    <p><a href="{back}">Back to fellowship and visits</a> · <a href="../../../en/gallery/#international">See international exchange photos</a></p>
     {''.join(blocks)}
   </div></main>
 """
@@ -1428,6 +1449,88 @@ def contact(lang: str) -> str:
 """
 
 
+
+INTL_PHOTOS = [
+    ("intl-20241116-forum-group.jpg", "2024 年 11 月 16 日 · 單一體位側方脊椎手術論壇團體合照。", "16 November 2024 · Group photograph at the single-position lateral spine surgery forum."),
+    ("intl-20240713-tohoku-meeting.jpg", "2024 年 7 月 13 日 · 東北大學脊椎交流會議。", "13 July 2024 · Tohoku University spine exchange meeting."),
+    ("intl-2024-takeo-furuya.jpg", "2024 年 · Takeo Furuya 醫師。", "2024 · Dr Takeo Furuya."),
+    ("intl-20250311-jssr.jpg", "2025 年 3 月 11 日 · JSSR 交流，林口長庚。", "11 March 2025 · JSSR exchange at Linkou Chang Gung."),
+    ("intl-202511-visit-dinner-table.jpg", "2025 年 11 月 · 千葉大學來訪週聚餐。", "November 2025 · Dinner during the Chiba University visit week."),
+    ("intl-202511-visit-dinner-group.jpg", "2025 年 11 月 · 來訪週聚餐合影。", "November 2025 · Group photograph at the visit-week dinner."),
+    ("intl-20261030-meeting-room.jpg", "2026 年 10 月 30 日 · 千葉大學醫師參訪，會議室團體合照。", "30 October 2026 · Chiba University visit, group photograph in the meeting room."),
+    ("intl-20261030-gift.jpg", "2026 年 10 月 30 日 · 參訪交流致贈紀念品。", "30 October 2026 · Exchange of gifts during the visit."),
+    ("intl-20261030-certificates.jpg", "2026 年 10 月 30 日 · 參訪交流致贈證書。", "30 October 2026 · Certificates presented during the visit."),
+    ("intl-20261030-handshake.jpg", "2026 年 10 月 30 日 · 參訪交流握手致意。", "30 October 2026 · Handshake during the visit."),
+    ("intl-visitors-group.jpg", "脊椎科與來訪醫師合影。", "The Spine Division with visiting physicians."),
+    ("intl-visitors-dinner.jpg", "來訪交流聚餐合影。", "Group photograph at a dinner with visiting physicians."),
+]
+
+EVENT_PHOTOS = [
+    ("event-20181110-nassa-faculty.jpg", "2018 年 11 月 10 日 · 北亞脊椎研討會（NASSA）與會醫師合影。", "10 November 2018 · Faculty group photograph at the North Asia Spine Symposium (NASSA)."),
+    ("event-20181110-nassa-welcome.jpg", "2018 年 11 月 10 日 · NASSA 歡迎看板前合影。", "10 November 2018 · Photograph in front of the NASSA welcome banner."),
+    ("event-20181110-nassa-hall.jpg", "2018 年 11 月 10 日 · NASSA 會議廳。", "10 November 2018 · The NASSA conference hall."),
+    ("event-20181110-nassa-lecture.jpg", "2018 年 11 月 10 日 · NASSA 專題演講。", "10 November 2018 · Lecture at NASSA."),
+    ("event-20181110-nassa-speaker.jpg", "2018 年 11 月 10 日 · NASSA 講者。", "10 November 2018 · A speaker at NASSA."),
+    ("event-20181110-nassa-faculty-six.jpg", "2018 年 11 月 10 日 · NASSA 與會醫師合影。", "10 November 2018 · Faculty photograph at NASSA."),
+    ("event-20181110-nassa-certificates.jpg", "2018 年 11 月 10 日 · NASSA 證書頒贈合影。", "10 November 2018 · Certificate presentation at NASSA."),
+    ("event-20181110-nassa-certificate-pair.jpg", "2018 年 11 月 10 日 · NASSA 證書頒贈。", "10 November 2018 · Certificate presentation at NASSA."),
+    ("event-20181110-nassa-certificate-presentation.jpg", "2018 年 11 月 10 日 · NASSA 頒贈證書。", "10 November 2018 · Presenting a certificate at NASSA."),
+    ("event-20190111-twss-speaker.jpg", "2019 年 1 月 11 日 · 台灣脊椎外科醫學會脊椎醫學研習營開場。", "11 January 2019 · Opening of the Taiwan Spine Surgery Society spine symposium."),
+    ("event-20190111-twss-audience.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營會場。", "11 January 2019 · Audience at the spine symposium."),
+    ("event-20190111-twss-podium.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營講者。", "11 January 2019 · Speaker at the spine symposium."),
+    ("event-20190111-twss-certificates.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營證書頒贈。", "11 January 2019 · Certificate presentation at the spine symposium."),
+    ("event-20190111-twss-certificate-group.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營證書合影。", "11 January 2019 · Certificate group photograph at the spine symposium."),
+    ("event-20190111-twss-certificates-group.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營證書合影。", "11 January 2019 · Certificate group photograph at the spine symposium."),
+]
+
+
+def photo_grid(lang: str, photos: list, prefix: str) -> str:
+    figs = []
+    for src, zh, en in photos:
+        cap = zh if lang == "zh" else en
+        href = f"{prefix}images/gallery/{src}"
+        figs.append(
+            f'<figure><a href="{href}"><img src="{href}" alt="{e(cap)}" loading="lazy"></a>'
+            f"<figcaption>{e(cap)}</figcaption></figure>"
+        )
+    return f'<div class="photo-grid">{"".join(figs)}</div>'
+
+
+def gallery(lang: str) -> str:
+    p = "../" if lang == "zh" else "../../"
+    if lang == "zh":
+        return f"""
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">活動剪影</p><h1>國際交流與學術活動</h1><p>脊椎科的來訪交流、研討會與研習營照片。</p></div></section>
+  <main id="content"><div class="wrap">
+    <section class="section" id="international">
+      <h2>國際交流</h2>
+      <p>國外醫師與訪問團來訪林口長庚脊椎科的合影與交流紀錄。</p>
+      {photo_grid(lang, INTL_PHOTOS, p)}
+    </section>
+    <section class="section" id="events">
+      <h2>學術活動</h2>
+      <p>2018 年北亞脊椎研討會，以及 2019 年台灣脊椎外科醫學會脊椎醫學研習營。</p>
+      {photo_grid(lang, EVENT_PHOTOS, p)}
+    </section>
+  </div></main>
+"""
+    return f"""
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">Gallery</p><h1>International exchange and academic events</h1><p>Photographs from visits, symposia and courses of the Spine Division.</p></div></section>
+  <main id="content"><div class="wrap">
+    <section class="section" id="international">
+      <h2>International exchange</h2>
+      <p>Group photographs and exchanges from visits by physicians and delegations to the Linkou Spine Division.</p>
+      {photo_grid(lang, INTL_PHOTOS, p)}
+    </section>
+    <section class="section" id="events">
+      <h2>Academic events</h2>
+      <p>The North Asia Spine Symposium in 2018, and the Taiwan Spine Surgery Society spine symposium in 2019.</p>
+      {photo_grid(lang, EVENT_PHOTOS, p)}
+    </section>
+  </div></main>
+"""
+
+
 def build() -> None:
     pages = [
         ("", "home", home,
@@ -1460,6 +1563,11 @@ def build() -> None:
          "Fellowship and Visiting Physicians | Linkou Spine Division",
          "國外醫師觀察學習與臨床研修申請說明。",
          "Observership and clinical fellowship information for visiting physicians."),
+        ("gallery/", "gallery/", gallery,
+         "活動剪影｜林口長庚脊椎科",
+         "Gallery | Linkou Spine Division",
+         "林口長庚脊椎科的國際交流與學術活動照片。",
+         "Photographs of international exchange and academic events of the Linkou Spine Division."),
         ("fellowship/past/", "fellowship/past/", past,
          "歷年訪問醫師｜林口長庚脊椎科",
          "Past Fellows and Visiting Physicians | Linkou Spine Division",
