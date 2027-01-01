@@ -24,7 +24,7 @@ UNITS = [
         "zh_no": "第二單元", "en_no": "Unit 2",
         "zh_title": "常見頸椎疾病", "en_title": "Common Cervical Spine Disorders",
         "zh_ch": "第 4–6 章", "en_ch": "Chapters 4–6",
-        "zh_author": "邱炳燁 醫師", "en_author": "Ping-Yeh Chiu, MD",
+        "zh_author": "邱炳燁 醫師", "en_author": "Ping-Yeh Chiu, MD, PhD",
         "zh_desc": "頸部疼痛與退化、頸椎神經根病變、頸椎脊髓病變。",
         "en_desc": "Neck pain and degeneration, cervical radiculopathy, and cervical myelopathy.",
     },
