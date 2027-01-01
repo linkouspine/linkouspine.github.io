@@ -26,6 +26,11 @@
     "first": true,
     "cofirst": false,
     "corresponding": false
+   },
+   "172": {
+    "first": true,
+    "cofirst": true,
+    "corresponding": true
    }
   },
   "lai": {
@@ -53,6 +58,31 @@
     "first": false,
     "cofirst": false,
     "corresponding": false
+   },
+   "67": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "160": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "71": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "28": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "122": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
    }
   },
   "tsai": {
@@ -80,6 +110,31 @@
     "first": false,
     "cofirst": true,
     "corresponding": false
+   },
+   "284": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "26": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "282": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "174": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "200": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
    }
   },
   "chen-lh": {
@@ -104,6 +159,11 @@
     "corresponding": false
    },
    "288": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "354": {
     "first": true,
     "cofirst": false,
     "corresponding": true
@@ -134,6 +194,21 @@
     "first": true,
     "cofirst": false,
     "corresponding": true
+   },
+   "81": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "40": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "114": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
    }
   },
   "hsieh": {
@@ -158,6 +233,16 @@
     "corresponding": true
    },
    "75": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "88": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "68": {
     "first": true,
     "cofirst": false,
     "corresponding": false
@@ -188,6 +273,26 @@
     "first": false,
     "cofirst": false,
     "corresponding": false
+   },
+   "112": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "190": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "137": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "124": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
    }
   },
   "hu": {
@@ -215,6 +320,16 @@
     "first": false,
     "cofirst": false,
     "corresponding": false
+   },
+   "12": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "36": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
    }
   },
   "yeh": {
@@ -242,6 +357,11 @@
     "first": false,
     "cofirst": false,
     "corresponding": true
+   },
+   "59": {
+    "first": true,
+    "cofirst": true,
+    "corresponding": false
    }
   },
   "luo": {
