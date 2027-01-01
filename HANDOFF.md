@@ -13,7 +13,7 @@ This repository is the bilingual static site for the Spine Division, Department 
 | `js/site.js` | Mobile menu |
 | `js/publications.js` | Research-page search, filters, and year-by-year loading |
 | `data/publications.json` | Division publication list used by the Research pages |
-| `images/portraits/` | Team portraits. `placeholder.svg` is used when a portrait is missing |
+| `images/portraits/` | Team portraits. `doctor-icon.svg` is used when a portrait is missing |
 | `images/fellows/` | Past fellow and visit photos |
 | `fonts/` | Inter and a subset of Noto Sans TC |
 | `scripts/build_site.py` | Regenerates every HTML page from the content in that script |

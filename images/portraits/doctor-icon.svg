@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="800" viewBox="0 0 640 800" aria-hidden="true">
+  <rect width="640" height="800" fill="#EAF0F8"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M276 380h88v100l-44 50-44-50z" fill="#0F2A5B"/>
+    <ellipse cx="213" cy="287" rx="20" ry="34" fill="#0F2A5B"/>
+    <ellipse cx="427" cy="287" rx="20" ry="34" fill="#0F2A5B"/>
+    <path d="M216 260c0-91 43-139 104-139s104 48 104 139v42c0 83-47 143-104 143s-104-60-104-143z" fill="#0F2A5B"/>
+
+    <path d="M263 438c-29 20-82 34-116 49-43 19-57 54-66 105L54 794h532l-27-202c-9-51-23-86-66-105-34-15-87-29-116-49l-57 91z" fill="#FFFFFF" stroke="#0F2A5B" stroke-width="12"/>
+    <path d="M270 435l50 45 50-45 7 3-57 91-57-91z" fill="#0F2A5B" stroke="#0F2A5B" stroke-width="8"/>
+
+    <path d="M263 438l-43 31 7 54-35 17 128 154M377 438l43 31-7 54 35 17-128 154M320 529v265" fill="#FFFFFF" stroke="#0F2A5B" stroke-width="10"/>
+
+    <!-- Stethoscope draped around the neck -->
+    <path d="M263 443c-42 30-50 104-47 159 3 76 38 111 72 111 39 0 64-39 65-103v-39" fill="none" stroke="#F86000" stroke-width="13"/>
+    <path d="M337 571h32" fill="none" stroke="#F86000" stroke-width="13"/>
+    <path d="M378 443c43 30 53 91 53 145v65" fill="none" stroke="#F86000" stroke-width="13"/>
+    <circle cx="431" cy="681" r="29" fill="#FFFFFF" stroke="#F86000" stroke-width="13"/>
+    <circle cx="431" cy="681" r="9" fill="#0F2A5B"/>
+
+    <path d="M122 681h99v42c0 15-20 25-49 25s-50-10-50-25z" fill="none" stroke="#0F2A5B" stroke-width="10"/>
+  </g>
+</svg>

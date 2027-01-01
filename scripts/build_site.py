@@ -783,7 +783,7 @@ def team(lang: str) -> str:
     cards = []
     for doc in DOCTORS:
         photo = doc["photo"]
-        src = f"{p}images/portraits/{photo}" if photo else f"{p}images/portraits/placeholder.svg"
+        src = f"{p}images/portraits/{photo}" if photo else f"{p}images/portraits/doctor-icon.svg"
         alt = (f"{doc['zh']}醫師" if lang == "zh" else doc["en"]) if photo else ""
         name = doc["zh"] if lang == "zh" else doc["en"]
         sub = doc["en"] if lang == "zh" else ""
