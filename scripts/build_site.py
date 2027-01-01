@@ -843,6 +843,9 @@ def procedures(lang: str) -> str:
         <li>適合者可考慮人工椎間盤置換。</li>
       </ul>
     </section>
+    <section class="section"><h2>胸椎椎體間清創減壓手術</h2>
+      {feature_grid("zh", THORACIC_FEATURES, p)}
+    </section>
     <section class="section"><h2>脊椎內視鏡手術</h2>
       {feature_grid("zh", ENDO_FEATURES, p)}
       <ul class="feature-points">
@@ -895,6 +898,9 @@ def procedures(lang: str) -> str:
         <li>Procedures include minimally invasive transforaminal lumbar interbody fusion (MIS TLIF) and posterolateral fusion (PLF).</li>
         <li>Artificial disc replacement is an option for suitable patients.</li>
       </ul>
+    </section>
+    <section class="section"><h2>Thoracic interbody debridement and decompression</h2>
+      {feature_grid("en", THORACIC_FEATURES, p)}
     </section>
     <section class="section"><h2>Endoscopic spine surgery</h2>
       {feature_grid("en", ENDO_FEATURES, p)}
@@ -1691,8 +1697,11 @@ MIS_FEATURES = [
     ("mis-scar.jpg", "微創手術後的背部傷口。", "Back incisions after minimally invasive surgery."),
 ]
 
-ENDO_FEATURES = [
+THORACIC_FEATURES = [
     ("endo-approach.jpg", "胸椎椎體間清創減壓路徑示意。", "Approach for thoracic interbody debridement and decompression."),
+]
+
+ENDO_FEATURES = [
     ("endo-portal.jpg", "內視鏡工作通道。", "Endoscopic working portal."),
     ("endo-view.jpg", "內視鏡手術視野。", "Endoscopic view."),
     ("endo-disc.jpg", "椎間盤與神經位置示意。", "Diagram of the disc and nerve."),
