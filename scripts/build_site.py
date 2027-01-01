@@ -345,18 +345,18 @@ CHIU_PUBS = [
 # Representative papers chosen from the division publication list.
 # 邱炳燁 keeps the papers he supplied (CHIU_PUBS).
 REPRESENTATIVE_IDS = {
-    "fu": [72, 69, 175],
-    "lai": [202, 9, 78],
-    "tsai": [177, 35, 221],
-    "chen-lh": [349, 18, 306],
-    "niu": [363, 178, 194],
-    "hsieh": [197, 39, 51],
-    "kao": [4, 143, 15],
-    "hu": [40, 106, 18],
-    "yeh": [41, 127, 217],
-    "luo": [99, 12, 91],
-    "yu": [271, 41, 186],
-    "chen-wc": [27, 123, 95],
+    "fu": [72, 69, 175, 253, 100],
+    "lai": [202, 9, 78, 87, 150],
+    "tsai": [177, 35, 221, 58, 107],
+    "chen-lh": [349, 18, 306, 297, 288],
+    "niu": [363, 178, 194, 15, 366],
+    "hsieh": [197, 39, 51, 15, 75],
+    "kao": [4, 143, 15, 20, 64],
+    "hu": [40, 106, 18, 169, 41],
+    "yeh": [41, 127, 217, 56, 18],
+    "luo": [99, 12, 91, 54, 183],
+    "yu": [271, 41, 186, 212, 227],
+    "chen-wc": [27, 123, 95, 115, 92],
 }
 
 
@@ -1758,8 +1758,8 @@ def build() -> None:
         ("research/", "research/", research,
          "研究與論文｜林口長庚脊椎科",
          "Research and Publications | Linkou Spine Division",
-         "林口長庚脊椎科的研究方向與本科論文。",
-         "Research areas and publications of the Linkou Spine Division."),
+         "林口長庚脊椎科的研究影像、獎項與本科論文。",
+         "Research images, awards and publications of the Linkou Spine Division."),
         ("fellowship/", "fellowship/", fellowship,
          "研修與訪問醫師｜林口長庚脊椎科",
          "Fellowship and Visiting Physicians | Linkou Spine Division",
