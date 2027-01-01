@@ -656,3 +656,6 @@ tr:last-child td { border-bottom: 0; }
 .feature-points { margin: 14px 0 0; padding-left: 1.2em; }
 .feature-points li { margin: 6px 0; }
 .photo-grid + .feature-points { margin-top: 16px; }
+
+.journal-if { white-space: nowrap; font-weight: 600; color: var(--navy); }
+.if-note { margin-top: -4px; color: var(--muted); font-size: 14px; }
