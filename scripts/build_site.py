@@ -784,6 +784,99 @@ def publication_count() -> int:
     return int(data["count"])
 
 
+
+PUB_CATEGORIES = [
+    ("infection", "脊椎感染、骨關節感染與感染診斷", "Spine & Joint Infection · Infection Diagnostics"),
+    ("disc", "椎間盤退化與再生醫學", "Disc Degeneration & Regenerative Medicine"),
+    ("osteo", "骨質疏鬆、骨折與骨品質", "Osteoporosis, Fractures & Bone Quality"),
+    ("biomech", "生物力學、植入物與固定技術", "Biomechanics, Implants & Fixation"),
+    ("surgery", "脊椎手術技術與臨床結果", "Spine Surgery & Clinical Outcomes"),
+    ("tumor", "脊椎腫瘤", "Spinal Tumors"),
+    ("ai", "人工智慧與影像分析", "Artificial Intelligence & Imaging"),
+    ("comp", "手術併發症、疼痛與圍手術期照護", "Complications, Pain & Perioperative Care"),
+    ("bio", "生醫材料、生物感測與檢測平臺", "Biomaterials, Biosensing & Diagnostic Platforms"),
+    ("other", "其他骨科研究", "Other Orthopaedic Research"),
+]
+
+
+def publication_citation(paper: dict) -> str:
+    loc = str(paper["year"])
+    if paper.get("volume"):
+        loc += ";" + str(paper["volume"])
+        if paper.get("issue"):
+            loc += "(" + str(paper["issue"]) + ")"
+    elif paper.get("issue"):
+        loc += ";(" + str(paper["issue"]) + ")"
+    if paper.get("pages"):
+        loc += ":" + str(paper["pages"])
+    return f'{paper["journal"]}. {loc}.'
+
+
+def publication_authors_html(marked: str) -> str:
+    parts = []
+    for part in marked.split(";"):
+        raw = part.strip()
+        member = raw.endswith("*")
+        name = raw[:-1] if member else raw
+        safe = e(name)
+        parts.append(f'<span class="division-author">{safe}</span>' if member else safe)
+    return ", ".join(parts)
+
+
+def publication_link_html(paper: dict) -> str:
+    if paper.get("doi"):
+        return f'<a href="https://doi.org/{e(paper["doi"])}">DOI</a>'
+    return f'<a href="{e(paper["pubmed_url"])}">PubMed</a>'
+
+
+def publication_categories_html(lang: str) -> str:
+    data = json.loads((ROOT / "data" / "publications.json").read_text(encoding="utf-8"))
+    assign = json.loads((ROOT / "data" / "publication_categories.json").read_text(encoding="utf-8"))
+    papers = data["papers"]
+    if len(assign) != len(papers) or len(papers) != int(data["count"]):
+        raise SystemExit("publication category map does not cover every paper")
+    grouped = {key: [] for key, _, _ in PUB_CATEGORIES}
+    for paper in papers:
+        key = assign[str(paper["id"])]
+        grouped[key].append(paper)
+    blocks = []
+    for key, zh, en_name in PUB_CATEGORIES:
+        items = grouped[key]
+        items = sorted(items, key=lambda paper: (-int(paper["year"]), int(paper["id"])))
+        lis = []
+        for paper in items:
+            hay = " ".join([
+                paper["title"], paper["authors"], paper["journal"], str(paper["year"]),
+                paper.get("doi") or "", paper.get("pmid") or "",
+            ]).lower()
+            lis.append(
+                f'<li data-year="{paper["year"]}" data-search="{e(hay)}">'
+                f'<p class="pub-authors">{publication_authors_html(paper["authors_marked"])}</p>'
+                f'<p class="pub-title">{e(paper["title"])}</p>'
+                f'<p class="pub-meta">{e(publication_citation(paper))} {publication_link_html(paper)}</p>'
+                "</li>"
+            )
+        count = len(items)
+        if lang == "zh":
+            summary = (
+                f'<span class="pub-cat-zh">{e(zh)}</span>'
+                f'<span class="publication-count">（{count}）</span>'
+                f'<span class="pub-cat-en" lang="en">{e(en_name)}</span>'
+            )
+        else:
+            summary = (
+                f'<span class="pub-cat-zh">{e(en_name)}</span>'
+                f'<span class="publication-count">({count})</span>'
+            )
+        blocks.append(
+            f'<details class="publication-category" id="topic-{key}">'
+            f"<summary>{summary}</summary>"
+            f'<ul class="pub-list">{''.join(lis)}</ul>'
+            "</details>"
+        )
+    return "\n".join(blocks)
+
+
 def research(lang: str) -> str:
     p = "../" if lang == "zh" else "../../"
     total = publication_count()
@@ -817,18 +910,17 @@ def research(lang: str) -> str:
     </section>
     <section class="section">
       <h2>本科論文</h2>
-      <p>本科共 {total} 篇論文，依年份由新到舊排列。本科成員以標示顯示。</p>
-      <div id="pub-app" data-src="{p}data/publications.json" data-lang="zh">
+      <p>本科共 {total} 篇論文，依研究主題分類。點選分類展開完整列表，各分類內由新到舊排列。本科成員以標示顯示。</p>
+      <div id="pub-app" data-lang="zh">
         <form class="pub-filters" action="#" onsubmit="return false">
           <label>搜尋<input id="pub-search" type="search" placeholder="標題、作者、期刊或 DOI" autocomplete="off"></label>
           <label>年份<select id="pub-year"></select></label>
-          <label>醫師<select id="pub-member"></select></label>
           <button id="pub-clear" type="button">清除</button>
         </form>
-        <div id="pub-list"></div>
+        <div id="pub-list">
+{publication_categories_html("zh")}
+        </div>
         <p class="pub-empty" id="pub-empty" hidden>沒有符合的論文。</p>
-        <button class="pub-more" id="pub-more" type="button" hidden>載入較早年份</button>
-        <noscript><p>請開啟 JavaScript 以瀏覽論文清單。</p></noscript>
       </div>
     </section>
     <section class="section">
@@ -854,18 +946,17 @@ def research(lang: str) -> str:
     </section>
     <section class="section">
       <h2>Division publications</h2>
-      <p>The division list contains {total} papers, arranged from newest to oldest. Division members are marked.</p>
-      <div id="pub-app" data-src="{p}data/publications.json" data-lang="en">
+      <p>The division list contains {total} papers, grouped by research topic. Open a category to see the full list. Within each category, papers are arranged from newest to oldest. Division members are marked.</p>
+      <div id="pub-app" data-lang="en">
         <form class="pub-filters" action="#" onsubmit="return false">
           <label>Search<input id="pub-search" type="search" placeholder="Title, author, journal or DOI" autocomplete="off"></label>
           <label>Year<select id="pub-year"></select></label>
-          <label>Physician<select id="pub-member"></select></label>
           <button id="pub-clear" type="button">Clear</button>
         </form>
-        <div id="pub-list"></div>
+        <div id="pub-list">
+{publication_categories_html("en")}
+        </div>
         <p class="pub-empty" id="pub-empty" hidden>No matching papers.</p>
-        <button class="pub-more" id="pub-more" type="button" hidden>Show earlier years</button>
-        <noscript><p>Turn on JavaScript to browse the publication list.</p></noscript>
       </div>
     </section>
     <section class="section">
@@ -1389,6 +1480,10 @@ def build() -> None:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
