@@ -687,7 +687,7 @@ def about(lang: str) -> str:
         <ul class="feature-points">
           <li>本科診治頸椎、胸椎及腰椎疾病。</li>
           <li>本科以脊椎畸形矯正與微創脊椎手術為主要特色。</li>
-          <li>手術項目包括微創融合、脊椎內視鏡手術、ROSA 機械手臂手術、脊椎畸形矯正，以及脊椎腫瘤與感染手術。</li>
+          <li>手術項目包括微創融合、脊椎內視鏡手術、脊椎畸形矯正，以及脊椎腫瘤與感染手術。</li>
         </ul>
         <p><a href="../gallery/">查看活動剪影</a></p>
       </div>
@@ -741,7 +741,7 @@ def about(lang: str) -> str:
         <ul class="feature-points">
           <li>The division treats disorders of the cervical, thoracic and lumbar spine.</li>
           <li>Our main areas of focus are spinal deformity correction and minimally invasive spine surgery.</li>
-          <li>Procedures include minimally invasive fusion, endoscopic spine surgery, ROSA robotic surgery, spinal deformity correction, and surgery for spinal tumors and infections.</li>
+          <li>Procedures include minimally invasive fusion, endoscopic spine surgery, spinal deformity correction, and surgery for spinal tumors and infections.</li>
         </ul>
         <p><a href="../../en/gallery/">See the photo gallery</a></p>
       </div>
@@ -875,10 +875,6 @@ def procedures(lang: str) -> str:
     <section class="section"><h2>翻修手術</h2>
       <p>檢視症狀、既往手術與影像，再決定是否再次手術及重建方式。</p>
     </section>
-    <section class="section"><h2>ROSA 機械手臂脊椎手術</h2>
-      {feature_grid("zh", ROSA_FEATURES, p)}
-      <p>以機械手臂協助器械依規劃位置定位。</p>
-    </section>
     <section class="section"><h2>神經阻斷術</h2>
       <ul class="feature-points">
         <li>用於脊椎相關疼痛的診斷與治療。</li>
@@ -931,10 +927,6 @@ def procedures(lang: str) -> str:
     </section>
     <section class="section"><h2>Revision surgery</h2>
       <p>Symptoms, earlier operations and imaging are reviewed before deciding on further surgery and reconstruction.</p>
-    </section>
-    <section class="section"><h2>ROSA robotic spine surgery</h2>
-      {feature_grid("en", ROSA_FEATURES, p)}
-      <p>Robotic assistance helps position instruments along the planned trajectory.</p>
     </section>
     <section class="section"><h2>Nerve blocks</h2>
       <ul class="feature-points">
@@ -1686,7 +1678,6 @@ EVENT_PHOTOS = [
 ABOUT_FEATURES = [
     ("mis-fusion-lateral.jpg", "腰椎融合術後側位 X 光。", "Lateral X-ray after lumbar fusion."),
     ("endo-view.jpg", "脊椎內視鏡手術視野。", "Endoscopic view during spine surgery."),
-    ("rosa-or.jpg", "ROSA 機械手臂脊椎手術。", "ROSA robotic spine surgery."),
     ("tumour-reconstruction.jpg", "脊椎腫瘤切除與重建。", "Spinal tumor excision and reconstruction."),
     ("mis-scar.jpg", "微創手術後的背部傷口。", "Back incisions after minimally invasive surgery."),
     ("endo-approach.jpg", "胸椎椎體間清創減壓路徑示意。", "Approach for thoracic interbody debridement and decompression."),
@@ -1708,11 +1699,6 @@ ENDO_FEATURES = [
     ("endo-disc.jpg", "椎間盤與神經位置示意。", "Diagram of the disc and nerve."),
     ("endo-fluoro-1.jpg", "術中 X 光定位。", "Intraoperative fluoroscopic localization."),
     ("endo-fluoro-2.jpg", "術中 X 光定位及器械位置。", "Intraoperative fluoroscopic localization showing instrument position."),
-]
-
-ROSA_FEATURES = [
-    ("rosa-or.jpg", "ROSA 機械手臂手術室。", "ROSA robotic system in the operating room."),
-    ("rosa-illustration.jpg", "機械手臂輔助定位示意。", "Illustration of robotic positioning."),
 ]
 
 TUMOUR_FEATURES = [
