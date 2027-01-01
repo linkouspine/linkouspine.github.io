@@ -191,7 +191,7 @@ def render_overview(lang: str, doctors_by_id: dict) -> str:
         href = f'{proc["slug"]}/'
         cards.append(f"""      <a class="featured-card" href="{e(href)}">
         <div class="featured-card-media">
-          <img src="{p}{e(proc['card_image'])}" alt="{e(alt)}" loading="lazy">
+          <img src="{p}{e(proc['card_image'])}" alt="{e(alt)}">
         </div>
         <div class="featured-card-body">
           <h2>{e(title)}</h2>
@@ -245,7 +245,7 @@ def render_detail(proc: dict, lang: str, doctors_by_id: dict) -> str:
         src = f'{p}{img["src"]}'
         figs.append(f"""        <figure class="featured-figure">
           <a href="{e(src)}" target="_blank" rel="noopener">
-            <img src="{e(src)}" alt="{e(cap)}" loading="lazy">
+            <img src="{e(src)}" alt="{e(cap)}">
           </a>
           <figcaption>{e(cap)}</figcaption>
         </figure>""")
@@ -260,7 +260,7 @@ def render_detail(proc: dict, lang: str, doctors_by_id: dict) -> str:
         d_specs = "、".join(d["spec_zh"]) if zh else "; ".join(d["spec_en"])
         photo = f'{p}images/portraits/{d["photo"]}'
         doc_cards.append(f"""        <div class="featured-doc">
-          <img src="{e(photo)}" alt="{e(d_name)}" loading="lazy">
+          <img src="{e(photo)}" alt="{e(d_name)}">
           <div>
             <h3>{e(d_name)}</h3>
             <p class="featured-doc-title">{e(d_title)}</p>
@@ -382,7 +382,7 @@ def pages(doctors: list) -> list:
     out = [
         (
             "featured/",
-            "",
+            "featured/",
             lambda lang: render_overview(lang, doctors_by_id),
             "特色手術｜林口長庚脊椎科",
             "Featured Procedures | Linkou Spine Division",
@@ -394,7 +394,7 @@ def pages(doctors: list) -> list:
         out.append(
             (
                 f'featured/{proc["slug"]}/',
-                "",
+                "featured/",
                 lambda lang, _p=proc: render_detail(_p, lang, doctors_by_id),
                 f'{proc["title_zh"]}｜特色手術｜林口長庚脊椎科',
                 f'{proc["title_en"]} | Featured Procedures | Linkou Spine Division',
