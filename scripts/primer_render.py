@@ -58,6 +58,8 @@ PENDING_UNITS = [
         "en_title": "Spinal Anatomy and Basic Assessment",
         "zh_ch": "第 1–3 章",
         "en_ch": "Chapters 1–3",
+        "zh_author": "陳韋誠 醫師",
+        "en_author": "Wei-Cheng Chen, MD",
     },
     {
         "id": "u3",
@@ -67,6 +69,8 @@ PENDING_UNITS = [
         "en_title": "Common Thoracic and Lumbar Spine Disorders",
         "zh_ch": "第 7–9 章",
         "en_ch": "Chapters 7–9",
+        "zh_author": "陳韋誠 醫師",
+        "en_author": "Wei-Cheng Chen, MD",
     },
     {
         "id": "u4",
