@@ -519,7 +519,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
     alt_zh = f"{prefix}{slug}" if slug else zh_home
     alt_en = f"{prefix}en/{slug}" if slug else en_home
 
-    css_version = "" if slug.startswith("primer/") else "?v=20270102-research-center"
+    css_version = "" if slug.startswith("primer/") else "?v=20270102-spine-card"
     if slug == "primer/":
         css_version = "?v=20270102-primer-units"
     return f"""<!DOCTYPE html>
@@ -714,7 +714,7 @@ def about(lang: str) -> str:
       <h2>林口院區與骨科部</h2>
       <p>林口長庚位於桃園市龜山區，鄰近機場捷運 A8 長庚醫院站。依院方 2024 年簡介，院區有近 3,500 張病床、38 個專科治療中心。骨科主要病房位於復健大樓：七樓為 7H、7G，六樓為 6H、6G。</p>
       <div class="cards-2">
-        <article class="panel"><h3>脊椎科</h3><p>從頸腰椎退化、椎管狹窄到複雜畸形、外傷與腫瘤，提供保守及手術治療。</p></article>
+        <article class="panel panel-highlight"><h3>脊椎科</h3><p>從頸腰椎退化、椎管狹窄到複雜畸形、外傷與腫瘤，提供全方面的治療。</p></article>
         <article class="panel"><h3>關節重建科</h3><p>以髖、膝人工關節置換及翻修為主，也處理人工關節感染。</p></article>
         <article class="panel"><h3>運動醫學骨科</h3><p>以關節鏡與關節保留手術治療運動傷害。</p></article>
         <article class="panel"><h3>外傷骨科與小兒骨科</h3><p>處理複雜骨折，以及兒童骨折、先天疾患與脊椎側彎等問題。</p></article>
@@ -764,7 +764,7 @@ def about(lang: str) -> str:
       <h2>The hospital and department</h2>
       <p>The Linkou campus is in Guishan, Taoyuan, beside Chang Gung Memorial Hospital Station (A8) on the Airport MRT. The hospital’s 2024 profile reported nearly 3,500 beds and 38 specialist treatment centers. The main orthopaedic wards are in the Rehabilitation Building: 7H and 7G on the seventh floor, and 6H and 6G on the sixth floor.</p>
       <div class="cards-2">
-        <article class="panel"><h3>Spine Division</h3><p>Non-operative and operative care for cervical and lumbar degenerative disease and spinal stenosis, as well as complex deformity, trauma and tumors.</p></article>
+        <article class="panel panel-highlight"><h3>Spine Division</h3><p>For cervical and lumbar degenerative disease and spinal stenosis, as well as complex deformity, trauma and tumors, we provide comprehensive treatment.</p></article>
         <article class="panel"><h3>Joint Reconstruction</h3><p>Primary and revision hip and knee replacement, including treatment of periprosthetic joint infection.</p></article>
         <article class="panel"><h3>Sports Medicine</h3><p>Arthroscopic and joint-preserving treatment for sports injuries.</p></article>
         <article class="panel"><h3>Trauma and Pediatric Orthopaedics</h3><p>Fixation and reconstruction for complex fractures, and care for children’s fractures, congenital disorders and scoliosis.</p></article>

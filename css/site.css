@@ -720,18 +720,12 @@ tr:last-child td { border-bottom: 0; }
   .warning-signs { padding: 22px 18px; }
 }
 
-.section.research-center {
+.panel.panel-highlight {
   background: var(--orange-soft);
   border: 1px solid #F5C4A3;
-  border-radius: 14px;
-  padding: 24px 26px;
 }
-.section.research-center h2 { color: var(--navy); }
-.section.research-center p { margin-bottom: 0; color: var(--ink); }
-@media (max-width: 560px) {
-  .section.research-center { padding: 22px; }
-}
-
+.panel.panel-highlight h3 { color: var(--navy); }
+.section.research-center h2 { margin: 0 0 8px; font-size: 19px; color: var(--navy); }
 .primer-card.primer-pending { background: #F6F7F9; }
 .feature.primer-card .primer-status { margin-top: 18px; margin-bottom: 0; }
 .primer-status span {
