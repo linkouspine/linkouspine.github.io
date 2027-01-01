@@ -284,6 +284,30 @@ DOCTORS = [
         "photo": None,
     },
     {
+        "id": "yu",
+        "zh": "游家偉",
+        "en": "Chia-Wei Yu, MD",
+        "title_zh": "主治醫師、講師",
+        "title_en": "Attending Physician; Lecturer",
+        "spec_zh": [
+            "脊椎骨質疏鬆相關疾病的預防、治療及手術",
+            "頸椎與腰椎退化性疾病、脊椎側彎及駝背畸形",
+            "胸腰椎外傷：壓迫性骨折、爆裂性骨折合併神經損傷",
+            "脊椎骨骼及神經腫瘤、脊椎感染",
+            "非融合式脊椎手術及人工替代骨、脊椎填充支架",
+        ],
+        "spec_en": [
+            "Prevention, treatment and surgery for spinal osteoporosis",
+            "Cervical and lumbar degenerative disease, scoliosis and kyphosis",
+            "Thoracolumbar trauma: compression fractures and burst fractures with nerve injury",
+            "Spinal bone and nerve tumors, and spinal infections",
+            "Non-fusion spine surgery, bone substitutes and vertebral replacement cages",
+        ],
+        "bio_zh": "現任長庚醫院講師、林口長庚骨科部脊椎科主治醫師。台北醫學大學醫學系畢業。曾於林口長庚醫學中心擔任外科住院醫師、骨科住院醫師及骨科總醫師，並為外科及骨科專科醫師。",
+        "bio_en": "Lecturer at Chang Gung Hospital and attending physician in the Spine Division, Department of Orthopaedic Surgery, at Linkou Chang Gung. He graduated from Taipei Medical University School of Medicine. At Linkou Chang Gung Medical Center he was a surgery resident, an orthopaedic resident and chief orthopaedic resident. He is board-certified in surgery and orthopaedic surgery.",
+        "photo": None,
+    },
+    {
         "id": "chen-wc",
         "zh": "陳韋誠",
         "en": "Wei-Cheng Chen, MD",
@@ -483,7 +507,7 @@ def home(lang: str) -> str:
   <main id="content">
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><strong>12</strong><span>位脊椎科醫師</span></div>
+        <div class="stat"><strong>13</strong><span>位脊椎科醫師</span></div>
         <div class="stat"><strong>26,313</strong><span>2016–2025 年手術與處置登錄筆數</span></div>
         <div class="stat"><strong>2,631</strong><span>同期平均每年登錄筆數</span></div>
       </div>
@@ -491,7 +515,7 @@ def home(lang: str) -> str:
         <h2>團隊工作</h2>
         <p class="lede">本科以脊椎畸形矯正及微創脊椎手術為主要特色。團隊依症狀、神經受壓位置、脊椎穩定度及整體排列，評估保守治療與手術的適用時機。</p>
         <div class="feature-grid">
-          <article class="feature"><h3>醫師團隊</h3><p>十二位醫師以相同格式介紹職稱、專長與經歷。</p><a href="{p}team/">查看團隊</a></article>
+          <article class="feature"><h3>醫師團隊</h3><p>十三位醫師以相同格式介紹職稱、專長與經歷。</p><a href="{p}team/">查看團隊</a></article>
           <article class="feature"><h3>特色手術</h3><p>微創與椎間盤手術、畸形矯正、重建、感染與翻修手術。</p><a href="{p}procedures/">查看手術</a></article>
           <article class="feature"><h3>研究與論文</h3><p>影像分析、微創手術、固定、感染與腫瘤，以及手術前後照護。</p><a href="{p}research/">查看研究</a></article>
           <article class="feature"><h3>研修與訪問</h3><p>國外醫師可申請短期觀察或臨床研修，並查看歷年來訪紀錄。</p><a href="{p}fellowship/">了解申請</a></article>
@@ -524,7 +548,7 @@ def home(lang: str) -> str:
   <main id="content">
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><strong>12</strong><span>Spine Division physicians</span></div>
+        <div class="stat"><strong>13</strong><span>Spine Division physicians</span></div>
         <div class="stat"><strong>26,313</strong><span>Surgical and procedural entries, 2016–2025</span></div>
         <div class="stat"><strong>2,631</strong><span>Average entries per year in the same period</span></div>
       </div>
@@ -532,7 +556,7 @@ def home(lang: str) -> str:
         <h2>The work of the division</h2>
         <p class="lede">The division’s main areas of focus are spinal deformity correction and minimally invasive spine surgery. We consider symptoms, the site of nerve compression, spinal stability and overall alignment when deciding between non-operative care and surgery.</p>
         <div class="feature-grid">
-          <article class="feature"><h3>Team</h3><p>Twelve physicians, presented in the same format with title, specialties and biography.</p><a href="{p}en/team/">View the team</a></article>
+          <article class="feature"><h3>Team</h3><p>Thirteen physicians, presented in the same format with title, specialties and biography.</p><a href="{p}en/team/">View the team</a></article>
           <article class="feature"><h3>Signature surgeries</h3><p>Minimally invasive and disc surgery, deformity correction, reconstruction, infection and revision surgery.</p><a href="{p}en/procedures/">View surgeries</a></article>
           <article class="feature"><h3>Research</h3><p>Imaging analysis, minimally invasive surgery, fixation, infection and tumours, and perioperative care.</p><a href="{p}en/research/">View research</a></article>
           <article class="feature"><h3>Fellowship</h3><p>Physicians from other countries may apply for an observership or clinical fellowship, and review past visits.</p><a href="{p}en/fellowship/">How to apply</a></article>
@@ -685,11 +709,11 @@ def team(lang: str) -> str:
           </div>
         </article>""")
     if lang == "zh":
-        intro = "十二位醫師以相同卡片呈現。已上傳資料者依最新上傳內容；其餘醫師先依既有公開資料整理，職稱與專長待本人確認。缺少人像者以一致的佔位圖表示。"
+        intro = "十三位醫師以相同卡片呈現。已上傳資料者依最新上傳內容；其餘醫師先依既有公開資料整理，職稱與專長待本人確認。缺少人像者以一致的佔位圖表示。"
         note = "目前僅邱炳燁醫師完成資料上傳。其餘醫師的代表論文、以及多數人像，仍待補齊。"
         h1, eye = "醫師團隊", "醫師團隊"
     else:
-        intro = "The twelve physicians are presented in the same card format. Where a physician has uploaded materials, those details are used. Other profiles currently follow existing public information and await confirmation. Missing portraits use the same placeholder."
+        intro = "The thirteen physicians are presented in the same card format. Where a physician has uploaded materials, those details are used. Other profiles currently follow existing public information and await confirmation. Missing portraits use the same placeholder."
         note = "Only Dr Ping-Yeh Chiu has uploaded materials so far. Representative publications for the other physicians, and most portraits, are still to be added."
         h1, eye = "Physician team", "Team"
     return f"""
@@ -1313,8 +1337,8 @@ def build() -> None:
         ("team/", "team/", team,
          "醫師團隊｜林口長庚脊椎科",
          "Team | Linkou Spine Division",
-         "林口長庚脊椎科十二位醫師。",
-         "The twelve physicians of the Linkou Spine Division."),
+         "林口長庚脊椎科十三位醫師。",
+         "The thirteen physicians of the Linkou Spine Division."),
         ("procedures/", "procedures/", procedures,
          "特色手術｜林口長庚脊椎科",
          "Signature Surgeries | Linkou Spine Division",
