@@ -1648,7 +1648,6 @@ def contact(lang: str) -> str:
 INTL_PHOTOS = [
     ("intl-20241116-forum-group.jpg", "2024 年 11 月 16 日 · 單一體位側方脊椎手術論壇團體合照。", "16 November 2024 · Group photograph at the single-position lateral spine surgery forum."),
     ("intl-20240713-tohoku-meeting.jpg", "2024 年 7 月 13 日 · 東北大學脊椎交流會議。", "13 July 2024 · Tohoku University spine exchange meeting."),
-    ("intl-2024-takeo-furuya.jpg", "2024 年 · Takeo Furuya 醫師。", "2024 · Dr. Takeo Furuya."),
     ("intl-20250311-jssr.jpg", "2025 年 3 月 11 日 · JSSR 交流，林口長庚。", "11 March 2025 · JSSR exchange at Linkou Chang Gung."),
     ("intl-202511-visit-dinner-table.jpg", "2025 年 11 月 · 千葉大學來訪週聚餐。", "November 2025 · Dinner during the Chiba University visit week."),
     ("intl-202511-visit-dinner-group.jpg", "2025 年 11 月 · 來訪週聚餐合影。", "November 2025 · Group photograph at the visit-week dinner."),
