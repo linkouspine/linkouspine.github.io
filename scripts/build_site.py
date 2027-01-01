@@ -198,7 +198,7 @@ DOCTORS = [
         ],
         "bio_zh": "現任長庚醫院講師、林口長庚骨科部脊椎科主治醫師。台北醫學大學醫學系畢業。曾於林口長庚醫學中心擔任外科住院醫師、骨科住院醫師及骨科總醫師，並為外科及骨科專科醫師。",
         "bio_en": "Lecturer at Chang Gung Hospital and attending physician in the Spine Division, Department of Orthopaedic Surgery, at Linkou Chang Gung. He graduated from Taipei Medical University School of Medicine. At Linkou Chang Gung Medical Center he was a surgery resident, an orthopaedic resident and chief orthopaedic resident. He is board-certified in surgery and orthopaedic surgery.",
-        "photo": None,
+        "photo": "chia-wei-yu.jpg",
     },
     {
         "id": "kao",
@@ -299,7 +299,7 @@ DOCTORS = [
         ],
         "bio_zh": "現任長庚醫院助理教授、林口長庚主治醫師。台灣大學醫學系畢業。曾任林口長庚骨科研修醫師及骨科住院醫師。",
         "bio_en": "Assistant Professor at Chang Gung Hospital and attending physician at Linkou Chang Gung. He graduated from National Taiwan University College of Medicine and trained as an orthopaedic fellow and resident at Linkou Chang Gung.",
-        "photo": None,
+        "photo": "yung-hsueh-hu.jpg",
     },
     {
         "id": "luo",
