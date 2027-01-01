@@ -48,6 +48,71 @@ UNITS = [
     },
 ]
 
+# Landing-page entries only; these units have no published pages.
+PENDING_UNITS = [
+    {
+        "id": "u1",
+        "zh_no": "第一單元",
+        "en_no": "Unit 1",
+        "zh_title": "脊椎構造與基本評估",
+        "en_title": "Spinal Anatomy and Basic Assessment",
+        "zh_ch": "第 1–3 章",
+        "en_ch": "Chapters 1–3",
+    },
+    {
+        "id": "u3",
+        "zh_no": "第三單元",
+        "en_no": "Unit 3",
+        "zh_title": "常見胸腰椎疾病",
+        "en_title": "Common Thoracic and Lumbar Spine Disorders",
+        "zh_ch": "第 7–9 章",
+        "en_ch": "Chapters 7–9",
+    },
+    {
+        "id": "u4",
+        "zh_no": "第四單元",
+        "en_no": "Unit 4",
+        "zh_title": "脊椎骨折與骨質疏鬆",
+        "en_title": "Spinal Fractures and Osteoporosis",
+        "zh_ch": "第 10–12 章",
+        "en_ch": "Chapters 10–12",
+        "zh_author": "蔡宗廷 醫師",
+        "en_author": "Tsung-Ting Tsai, MD, PhD",
+    },
+    {
+        "id": "u6",
+        "zh_no": "第六單元",
+        "en_no": "Unit 6",
+        "zh_title": "脊椎腫瘤",
+        "en_title": "Spinal Tumors",
+        "zh_ch": "第 16–18 章",
+        "en_ch": "Chapters 16–18",
+        "zh_author": "葉祐成 醫師",
+        "en_author": "Yu-Cheng Yeh, MD",
+    },
+    {
+        "id": "u7",
+        "zh_no": "第七單元",
+        "en_no": "Unit 7",
+        "zh_title": "側彎、後凸與脊椎平衡",
+        "en_title": "Scoliosis, Kyphosis, and Spinal Balance",
+        "zh_ch": "第 19–21 章",
+        "en_ch": "Chapters 19–21",
+        "zh_author": "葉祐成 醫師",
+        "en_author": "Yu-Cheng Yeh, MD",
+    },
+    {
+        "id": "u8",
+        "zh_no": "第八單元",
+        "en_no": "Unit 8",
+        "zh_title": "手術與術後照護",
+        "en_title": "Surgery and Postoperative Care",
+        "zh_ch": "第 22–24 章",
+        "en_ch": "Chapters 22–24",
+    },
+]
+
+
 CITE = re.compile(r"\[(R\d+[a-z]?(?:\s*[,，、]\s*R\d+[a-z]?)*)\]")
 
 
@@ -320,7 +385,16 @@ def unit_body(unit, lang, prefix):
 
 def index_body(lang, prefix=""):
     cards = []
-    for u in UNITS:
+    for u in sorted(UNITS + PENDING_UNITS, key=lambda unit: int(unit["id"][1:])):
+        if "slug" not in u:
+            author = ""
+            if u.get(f"{lang}_author"):
+                label = "主責醫師：" if lang == "zh" else "Lead author: "
+                author = f'<p class="primer-author">{label}{e(u[f"{lang}_author"])}</p>'
+            sep = "　" if lang == "zh" else " · "
+            status = "編寫中" if lang == "zh" else "In preparation"
+            cards.append(f'<article class="feature primer-card primer-pending"><p class="eyebrow">{e(u[f"{lang}_no"])}{sep}{e(u[f"{lang}_ch"])}</p><h3>{e(u[f"{lang}_title"])}</h3>{author}<p class="primer-status"><span>{status}</span></p></article>')
+            continue
         href = u["slug"].split("/")[-2] + "/"
         if lang == "zh":
             cards.append(f'<article class="feature primer-card"><p class="eyebrow">{e(u["zh_no"])}　{e(u["zh_ch"])}</p><h3>{e(u["zh_title"])}</h3><p>{e(u["zh_desc"])}</p><p class="primer-author">主責醫師：{e(u["zh_author"])}</p><a href="{href}">閱讀本單元</a></article>')

@@ -520,6 +520,8 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
     alt_en = f"{prefix}en/{slug}" if slug else en_home
 
     css_version = "" if slug.startswith("primer/") else "?v=20270102-research-center"
+    if slug == "primer/":
+        css_version = "?v=20270102-primer-units"
     return f"""<!DOCTYPE html>
 <html lang="{html_lang}">
 <head>
