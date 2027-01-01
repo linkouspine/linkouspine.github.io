@@ -1,0 +1,356 @@
+{
+ "note": "Verified author roles for representative papers on /research/. '*' in authors_marked marks division members, not corresponding authors.",
+ "roles": {
+  "fu": {
+   "72": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "69": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "175": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "253": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "100": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   }
+  },
+  "lai": {
+   "202": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "9": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "78": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "87": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "150": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   }
+  },
+  "tsai": {
+   "177": {
+    "first": true,
+    "cofirst": true,
+    "corresponding": false
+   },
+   "35": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "221": {
+    "first": true,
+    "cofirst": true,
+    "corresponding": false
+   },
+   "58": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "107": {
+    "first": false,
+    "cofirst": true,
+    "corresponding": false
+   }
+  },
+  "chen-lh": {
+   "349": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "18": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "306": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "297": {
+    "first": true,
+    "cofirst": true,
+    "corresponding": false
+   },
+   "288": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": true
+   }
+  },
+  "niu": {
+   "363": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "178": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "194": {
+    "first": true,
+    "cofirst": true,
+    "corresponding": true
+   },
+   "15": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "366": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": true
+   }
+  },
+  "hsieh": {
+   "197": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "39": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "51": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "15": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "75": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   }
+  },
+  "kao": {
+   "4": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "143": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "15": {
+    "first": true,
+    "cofirst": true,
+    "corresponding": false
+   },
+   "20": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "64": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   }
+  },
+  "hu": {
+   "40": {
+    "first": true,
+    "cofirst": true,
+    "corresponding": false
+   },
+   "106": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "18": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "169": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "41": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   }
+  },
+  "yeh": {
+   "41": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "127": {
+    "first": true,
+    "cofirst": true,
+    "corresponding": false
+   },
+   "217": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "56": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "18": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
+   }
+  },
+  "luo": {
+   "99": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "12": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "91": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "54": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "183": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   }
+  },
+  "yu": {
+   "271": {
+    "first": true,
+    "cofirst": true,
+    "corresponding": false
+   },
+   "41": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "186": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "212": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "227": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   }
+  },
+  "chen-wc": {
+   "27": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "123": {
+    "first": true,
+    "cofirst": true,
+    "corresponding": false
+   },
+   "95": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "115": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "92": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": false
+   }
+  },
+  "chiu": {
+   "42": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
+   },
+   "doi:10.3171/2024.5.spine24105": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "1": {
+    "first": false,
+    "cofirst": true,
+    "corresponding": false
+   },
+   "76": {
+    "first": false,
+    "cofirst": true,
+    "corresponding": false
+   },
+   "27": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
+   }
+  }
+ }
+}

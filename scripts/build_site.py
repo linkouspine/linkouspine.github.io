@@ -372,26 +372,55 @@ def representative_papers(doc_id: str) -> list:
     return [by_id[i] for i in ids if i in by_id]
 
 
-def representative_role(paper: dict, abbr: str, lang: str) -> str:
-    marked = [part.strip() for part in paper["authors_marked"].split(";") if part.strip()]
-    idxs = [i for i, part in enumerate(marked) if part.replace("*", "").strip() == abbr]
-    first = 0 in idxs
-    corr = any("*" in marked[i] for i in idxs)
+def publication_roles() -> dict:
+    path = ROOT / "data" / "publication_roles.json"
+    return json.loads(path.read_text(encoding="utf-8"))["roles"]
+
+
+def role_label(role: dict, lang: str) -> str:
+    """Format a verified author role. Co-first counts as first; co-corresponding counts as corresponding."""
+    first = bool(role.get("first") or role.get("cofirst"))
+    corr = bool(role.get("corresponding"))
     if lang == "zh":
+        f = "共同第一作者" if role.get("cofirst") else "第一作者"
         if first and corr:
-            return "第一作者、通訊作者"
+            return f + "、通訊作者"
         if first:
-            return "第一作者"
+            return f
         if corr:
             return "通訊作者"
         return "共同作者"
+    f = "Co-first author" if role.get("cofirst") else "First author"
     if first and corr:
-        return "First and corresponding author"
+        return f + " and corresponding author"
     if first:
-        return "First author"
+        return f
     if corr:
         return "Corresponding author"
     return "Co-author"
+
+
+def representative_role(paper: dict, doc_id: str, lang: str) -> str:
+    # Roles come from data/publication_roles.json, verified against publisher /
+    # PMC records (see publications/corresponding_audit.csv).
+    # Note: "*" in authors_marked marks division members, not corresponding authors.
+    roles = publication_roles().get(doc_id, {})
+    role = roles.get(str(paper["id"]))
+    if role is None:
+        raise SystemExit(f"no verified role for {doc_id} paper {paper['id']}")
+    return role_label(role, lang)
+
+
+def chiu_role(doi: str, lang: str) -> str:
+    data = json.loads((ROOT / "data" / "publications.json").read_text(encoding="utf-8"))
+    roles = publication_roles().get("chiu", {})
+    for paper in data["papers"]:
+        if (paper.get("doi") or "").lower() == doi.lower() and str(paper["id"]) in roles:
+            return role_label(roles[str(paper["id"])], lang)
+    role = roles.get("doi:" + doi.lower())
+    if role is None:
+        raise SystemExit(f"no verified role for chiu paper {doi}")
+    return role_label(role, lang)
 
 
 AUTHOR_ABBR = {
@@ -415,7 +444,7 @@ def representative_list_html(doc: dict, lang: str) -> str:
     if doc.get("pubs"):
         lis = []
         for cite, doi, role_zh, role_en in CHIU_PUBS:
-            role = role_zh if lang == "zh" else role_en
+            role = chiu_role(doi, lang)
             lis.append(f'<li><p class="cite">{e(cite)}</p><p class="pub-meta">{e(role)} · <a href="https://doi.org/{e(doi)}">DOI: {e(doi)}</a></p></li>')
         return f'<ul class="pub-list">{"".join(lis)}</ul>'
     papers = representative_papers(doc["id"])
@@ -426,7 +455,7 @@ def representative_list_html(doc: dict, lang: str) -> str:
     for paper in papers:
         authors = publication_authors_html(paper["authors_marked"])
         cite = f'{authors}. {e(paper["title"])}. {e(publication_citation(paper))}'
-        role = representative_role(paper, abbr, lang)
+        role = representative_role(paper, doc["id"], lang)
         links = []
         if paper.get("doi"):
             links.append(f'<a href="https://doi.org/{e(paper["doi"])}">DOI: {e(paper["doi"])}</a>')
