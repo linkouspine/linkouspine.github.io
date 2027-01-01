@@ -39,7 +39,7 @@ UNITS = [
     },
     {
         "id": "u9", "slug": "primer/minimally-invasive/",
-        "zh_no": "第九單元", "en_no": "Unit 9",
+        "zh_no": "第八單元", "en_no": "Unit 8",
         "zh_title": "脊椎微創手術與內視鏡", "en_title": "Minimally Invasive and Endoscopic Spine Surgery",
         "zh_ch": "第 25–28 章", "en_ch": "Chapters 25–28",
         "zh_author": "高福成 醫師", "en_author": "Fu-Cheng Kao, MD, PhD",
@@ -100,15 +100,6 @@ PENDING_UNITS = [
         "en_ch": "Chapters 19–21",
         "zh_author": "葉祐成 醫師",
         "en_author": "Yu-Cheng Yeh, MD",
-    },
-    {
-        "id": "u8",
-        "zh_no": "第八單元",
-        "en_no": "Unit 8",
-        "zh_title": "手術與術後照護",
-        "en_title": "Surgery and Postoperative Care",
-        "zh_ch": "第 22–24 章",
-        "en_ch": "Chapters 22–24",
     },
 ]
 
