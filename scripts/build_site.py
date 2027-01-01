@@ -1499,6 +1499,18 @@ def patients(lang: str) -> str:
       </ul>
       <p><a class="btn btn-solid" href="https://register.cgmh.org.tw/">長庚網路掛號</a></p>
     </section>
+    <section class="section warning-signs" id="warning-signs" aria-labelledby="warning-signs-heading">
+      <h2 id="warning-signs-heading">緊急警訊</h2>
+      <p class="warning-intro">脊椎手術或治療後，如果出現下列情況，請儘快就醫。必要的時候可以先到門診或急診：</p>
+      <ul>
+        <li>手腳無力持續加重</li>
+        <li>大小便失禁、解不出尿，或會陰部（胯下）麻木</li>
+        <li>背痛合併發燒，或傷口紅腫、流膿</li>
+        <li>疼痛非常嚴重，而且無法緩解</li>
+        <li>新發生的外傷，例如跌倒或撞擊後疼痛明顯加重</li>
+      </ul>
+      <p class="warning-reassurance">傷口周圍麻麻的很常見，多半是主觀感覺，請放心。這不是上述需要儘快就醫的警訊。</p>
+    </section>
     <section class="section"><h2>治療或恢復期間</h2>
       <p>如果您有任何疑問，歡迎回門診與我們討論。若出現新的手腳無力、明顯加重的麻木，或其他需要立即處理的警訊，請立即前往急診。</p>
       <p><a href="{contact}">聯絡與交通</a></p>
@@ -1518,6 +1530,18 @@ def patients(lang: str) -> str:
         <li>For outpatient appointments, use Chang Gung online registration and select Linkou Chang Gung Memorial Hospital.</li>
       </ul>
       <p><a class="btn btn-solid" href="https://register.cgmh.org.tw/">Chang Gung online registration</a></p>
+    </section>
+    <section class="section warning-signs" id="warning-signs" aria-labelledby="warning-signs-heading">
+      <h2 id="warning-signs-heading">Warning Signs</h2>
+      <p class="warning-intro">After spine surgery or treatment, seek care promptly if you have any of the following. If needed, you can go to the clinic or the emergency department first:</p>
+      <ul>
+        <li>Weakness in the arms or legs that keeps getting worse</li>
+        <li>Loss of bowel or bladder control, inability to urinate, or numbness in the groin or saddle area</li>
+        <li>Back pain with fever, or redness, swelling, or discharge from the wound</li>
+        <li>Very severe pain that you cannot control</li>
+        <li>A new injury, such as a fall or blow, followed by clearly worse pain</li>
+      </ul>
+      <p class="warning-reassurance">Numbness around the surgical wound is common and is a subjective feeling. Please be reassured. It is not one of the warning signs above.</p>
     </section>
     <section class="section"><h2>During treatment or recovery</h2>
       <p>If you have questions, please return to the outpatient clinic to discuss them with us. If you develop new weakness in the arms or legs, significantly worsening numbness, or other warning signs that need immediate attention, please go to the emergency department immediately.</p>

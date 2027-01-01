@@ -659,3 +659,26 @@ tr:last-child td { border-bottom: 0; }
 
 .journal-if { white-space: nowrap; font-weight: 600; color: var(--navy); }
 .if-note { margin-top: -4px; color: var(--muted); font-size: 14px; }
+
+.warning-signs {
+  background: var(--navy-soft);
+  border-left: 5px solid var(--orange);
+  border-radius: 12px;
+  padding: 28px 32px;
+}
+.warning-signs h2 { color: var(--orange-ink); }
+.warning-intro { color: var(--navy); font-weight: 500; }
+.warning-signs ul { padding-left: 1.4em; margin: 16px 0 20px; }
+.warning-signs li { margin: 8px 0; }
+.warning-signs li::marker { color: var(--orange-ink); }
+.warning-signs .warning-reassurance {
+  background: var(--navy-band);
+  border-top: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin: 0;
+  color: var(--navy);
+}
+@media (max-width: 560px) {
+  .warning-signs { padding: 22px 18px; }
+}
