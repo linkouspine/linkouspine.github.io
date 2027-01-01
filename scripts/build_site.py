@@ -1512,7 +1512,7 @@ def patients(lang: str) -> str:
       <p class="warning-reassurance">傷口周圍麻麻的很常見，多半是主觀感覺，請放心。這不是上述需要儘快就醫的警訊。</p>
     </section>
     <section class="section"><h2>治療或恢復期間</h2>
-      <p>如果您有任何疑問，歡迎回門診與我們討論。若出現新的手腳無力、明顯加重的麻木，或其他需要立即處理的警訊，請立即前往急診。</p>
+      <p>如果您有任何疑問，歡迎回門診與我們討論。若出現新的手腳無力、明顯加重的麻木，或其他需要立即處理的警訊，請儘快就醫。必要的時候可以先到門診或急診。</p>
       <p><a href="{contact}">聯絡與交通</a></p>
     </section>
   </div></main>
@@ -1544,7 +1544,7 @@ def patients(lang: str) -> str:
       <p class="warning-reassurance">Numbness around the surgical wound is common and is a subjective feeling. Please be reassured. It is not one of the warning signs above.</p>
     </section>
     <section class="section"><h2>During treatment or recovery</h2>
-      <p>If you have questions, please return to the outpatient clinic to discuss them with us. If you develop new weakness in the arms or legs, significantly worsening numbness, or other warning signs that need immediate attention, please go to the emergency department immediately.</p>
+      <p>If you have questions, please return to the outpatient clinic to discuss them with us. If you develop new weakness in the arms or legs, significantly worsening numbness, or other warning signs that need immediate attention, seek care promptly. If needed, you can go to the clinic or the emergency department first.</p>
       <p><a href="{contact}">Contact and directions</a></p>
     </section>
   </div></main>
