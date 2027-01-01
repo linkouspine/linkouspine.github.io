@@ -39,8 +39,8 @@ def main() -> None:
     source = Path(sys.argv[1])
     data = json.loads(source.read_text(encoding="utf-8"))
     papers = data["papers"]
-    if data.get("count") != 382 or len(papers) != 382:
-        raise SystemExit(f"expected 382 papers, found count={data.get('count')} len={len(papers)}")
+    if data.get("count") != len(papers):
+        raise SystemExit(f"publication count mismatch: count={data.get('count')} len={len(papers)}")
     years = [paper["year"] for paper in papers]
     if years != sorted(years, reverse=True):
         raise SystemExit("papers are not newest first")
@@ -54,7 +54,7 @@ def main() -> None:
         slim.append({key: paper[key] for key in KEEP})
 
     out = {
-        "count": 382,
+        "count": len(papers),
         "doctors": [split_doctor(label) for label in data["division_doctors"]],
         "papers": slim,
     }
