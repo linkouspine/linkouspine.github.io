@@ -679,10 +679,6 @@ def about(lang: str) -> str:
         return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">關於脊椎科</p><h1>團隊、醫院與照護範圍</h1><p>林口長庚脊椎科是台灣複雜脊椎疾病的轉診中心。我們同時進行臨床診療、研究與醫師訓練。</p></div></section>
   <main id="content"><div class="wrap">
-    <section class="section">
-      <h2>臨床特色</h2>
-      {feature_grid("zh", ABOUT_FEATURES, p)}
-    </section>
     <section class="section split">
       <div>
         <h2>我們的團隊</h2>
@@ -733,10 +729,6 @@ def about(lang: str) -> str:
     return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">About the Division</p><h1>Team, hospital and scope of care</h1><p>The Spine Division at Linkou Chang Gung Memorial Hospital is a referral center in Taiwan for complex spinal disorders. Our work combines clinical care, research and physician training.</p></div></section>
   <main id="content"><div class="wrap">
-    <section class="section">
-      <h2>Clinical strengths</h2>
-      {feature_grid("en", ABOUT_FEATURES, p)}
-    </section>
     <section class="section split">
       <div>
         <h2>Our team</h2>
@@ -1680,14 +1672,6 @@ EVENT_PHOTOS = [
 
 
 
-
-ABOUT_FEATURES = [
-    ("mis-fusion-lateral.jpg", "腰椎融合術後側位 X 光。", "Lateral X-ray after lumbar fusion."),
-    ("endo-view.jpg", "脊椎內視鏡手術視野。", "Endoscopic view during spine surgery."),
-    ("tumour-reconstruction.jpg", "脊椎腫瘤切除與重建。", "Spinal tumor excision and reconstruction."),
-    ("mis-scar.jpg", "微創手術後的背部傷口。", "Back incisions after minimally invasive surgery."),
-    ("endo-approach.jpg", "胸椎椎體間清創減壓路徑示意。", "Approach for thoracic interbody debridement and decompression."),
-]
 
 MIS_FEATURES = [
     ("mis-lateral.jpg", "術前側位 X 光。", "Preoperative lateral radiograph."),
