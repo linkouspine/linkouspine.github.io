@@ -599,8 +599,8 @@ def home(lang: str) -> str:
         </div>
       </div>
       <div class="hero-photo">
-        <img src="{p}images/campus.jpg" alt="林口長庚紀念醫院院區外觀">
-        <p class="hero-credit">Foxy1219, CC BY-SA 4.0</p>
+        <img src="{p}images/campus-lake.jpg" alt="林口長庚紀念醫院院區外觀">
+        <p class="hero-credit">照片：Imccgmh／Wikimedia Commons，CC BY-SA 4.0</p>
       </div>
     </div>
   </section>
@@ -612,15 +612,15 @@ def home(lang: str) -> str:
         <div class="stat"><strong>2,631</strong><span>同期平均每年登錄筆數</span></div>
       </div>
       <section class="section" style="margin-top:48px">
-        <h2>團隊工作</h2>
+        <h2>關於本科</h2>
         <p class="lede">本科以脊椎畸形矯正及微創脊椎手術為主要特色。團隊依症狀、神經受壓位置、脊椎穩定度及整體排列，評估保守治療與手術的適用時機。</p>
         <div class="feature-grid">
-          <article class="feature"><h3>醫師團隊</h3><p>十三位醫師以相同格式介紹職稱、專長與經歷。</p><a href="{p}team/">查看團隊</a></article>
-          <article class="feature"><h3>特色手術</h3><p>微創與椎間盤手術、畸形矯正、重建、感染與翻修手術。</p><a href="{p}procedures/">查看手術</a></article>
-          <article class="feature"><h3>研究與論文</h3><p>影像分析、微創手術、固定、感染與腫瘤，以及手術前後照護。</p><a href="{p}research/">查看研究</a></article>
-          <article class="feature"><h3>研修與訪問</h3><p>國外醫師可申請短期觀察或臨床研修，並查看歷年來訪紀錄。</p><a href="{p}fellowship/">了解申請</a></article>
-          <article class="feature"><h3>病人專區</h3><p>就醫準備、共同決定治療方式，以及長庚網路掛號。</p><a href="{p}patients/">病人資訊</a></article>
-          <article class="feature"><h3>聯絡與交通</h3><p>院區地址、機場捷運與骨科病房位置。</p><a href="{p}contact/">聯絡資訊</a></article>
+          <article class="feature"><h3>醫師團隊</h3><p>認識本科十三位醫師的職稱、專長與經歷。</p><a href="{p}team/">查看團隊</a></article>
+          <article class="feature"><h3>特色手術</h3><p>微創與椎間盤手術、脊椎畸形矯正、重建、感染及翻修手術。</p><a href="{p}procedures/">查看手術</a></article>
+          <article class="feature"><h3>研究與論文</h3><p>依主題整理本科發表的論文，涵蓋影像分析、微創手術、脊椎固定、感染與腫瘤，以及手術前後照護。</p><a href="{p}research/">查看研究</a></article>
+          <article class="feature"><h3>研修與訪問</h3><p>歡迎國外醫師申請短期觀察或臨床研修，並可查看歷年訪問醫師紀錄。</p><a href="{p}fellowship/">了解申請</a></article>
+          <article class="feature"><h3>病人專區</h3><p>就醫準備、醫病共同決策、需要儘快就醫的警訊，以及長庚網路掛號。</p><a href="{p}patients/">病人資訊</a></article>
+          <article class="feature"><h3>聯絡與交通</h3><p>院區地址、機場捷運交通方式，以及骨科病房位置。</p><a href="{p}contact/">聯絡資訊</a></article>
         </div>
       </section>
     </div>
@@ -640,8 +640,8 @@ def home(lang: str) -> str:
         </div>
       </div>
       <div class="hero-photo">
-        <img src="{p}images/campus.jpg" alt="Exterior of Linkou Chang Gung Memorial Hospital">
-        <p class="hero-credit">Foxy1219, CC BY-SA 4.0</p>
+        <img src="{p}images/campus-lake.jpg" alt="Exterior of Linkou Chang Gung Memorial Hospital">
+        <p class="hero-credit">Photo: Imccgmh / Wikimedia Commons, CC BY-SA 4.0</p>
       </div>
     </div>
   </section>
@@ -653,15 +653,15 @@ def home(lang: str) -> str:
         <div class="stat"><strong>2,631</strong><span>Average entries per year in the same period</span></div>
       </div>
       <section class="section" style="margin-top:48px">
-        <h2>The work of the division</h2>
+        <h2>About the division</h2>
         <p class="lede">The division’s main areas of focus are spinal deformity correction and minimally invasive spine surgery. We consider symptoms, the site of nerve compression, spinal stability and overall alignment when deciding between non-operative care and surgery.</p>
         <div class="feature-grid">
-          <article class="feature"><h3>Team</h3><p>Thirteen physicians, presented in the same format with title, specialties and biography.</p><a href="{p}en/team/">View the team</a></article>
-          <article class="feature"><h3>Signature surgeries</h3><p>Minimally invasive and disc surgery, deformity correction, reconstruction, infection and revision surgery.</p><a href="{p}en/procedures/">View surgeries</a></article>
-          <article class="feature"><h3>Research</h3><p>Imaging analysis, minimally invasive surgery, fixation, infection and tumours, and perioperative care.</p><a href="{p}en/research/">View research</a></article>
-          <article class="feature"><h3>Fellowship</h3><p>Physicians from other countries may apply for an observership or clinical fellowship, and review past visits.</p><a href="{p}en/fellowship/">How to apply</a></article>
-          <article class="feature"><h3>For patients</h3><p>What to bring, shared decision-making, and Chang Gung online registration.</p><a href="{p}en/patients/">Patient information</a></article>
-          <article class="feature"><h3>Contact</h3><p>Campus address, Airport MRT access and orthopaedic ward locations.</p><a href="{p}en/contact/">Contact details</a></article>
+          <article class="feature"><h3>Team</h3><p>Meet the division’s thirteen physicians, with their titles, specialties and experience.</p><a href="{p}en/team/">View the team</a></article>
+          <article class="feature"><h3>Signature surgeries</h3><p>Minimally invasive and disc surgery, spinal deformity correction, reconstruction, infection and revision surgery.</p><a href="{p}en/procedures/">View surgeries</a></article>
+          <article class="feature"><h3>Research</h3><p>The division’s publications by topic, including imaging analysis, minimally invasive surgery, spinal fixation, infection and tumors, and perioperative care.</p><a href="{p}en/research/">View research</a></article>
+          <article class="feature"><h3>Fellowship</h3><p>Physicians from other countries are welcome to apply for an observership or clinical fellowship, and to view past visiting physicians.</p><a href="{p}en/fellowship/">How to apply</a></article>
+          <article class="feature"><h3>For patients</h3><p>Preparing for your visit, shared decision-making, warning signs that need prompt care, and Chang Gung online registration.</p><a href="{p}en/patients/">Patient information</a></article>
+          <article class="feature"><h3>Contact</h3><p>Campus address, getting here by Airport MRT, and orthopaedic ward locations.</p><a href="{p}en/contact/">Contact details</a></article>
         </div>
       </section>
     </div>
