@@ -523,10 +523,11 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
         nav_items.append(f'<a href="{href}"{current_attr}>{e(label)}</a>')
     zh_href = other_href(prefix, "en", slug) if lang == "en" else None
     en_href = other_href(prefix, "zh", slug) if lang == "zh" else None
+    globe = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>'
     if lang == "zh":
-        lang_html = f'<div class="lang"><span class="current">中文</span><a href="{en_href}" hreflang="en">EN</a></div>'
+        lang_html = f'<div class="lang"><a href="{en_href}" hreflang="en" lang="en">{globe}<span>English</span></a></div>'
     else:
-        lang_html = f'<div class="lang"><a href="{zh_href}" hreflang="zh-Hant">中文</a><span class="current">EN</span></div>'
+        lang_html = f'<div class="lang"><a href="{zh_href}" hreflang="zh-Hant" lang="zh-Hant">{globe}<span>中文</span></a></div>'
 
     footer_org = (
         "林口長庚紀念醫院　骨科部　脊椎科"
@@ -554,9 +555,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
         gallery_href = prefix + ("en/" if lang == "en" else "") + "gallery/"
         gallery_label = "活動剪影" if lang == "zh" else "Gallery"
         footer_gallery += f'        <p><a href="{gallery_href}">{gallery_label}</a></p>\n'
-    css_version = "" if slug.startswith("primer/") else "?v=20270102-nav-past-visitors"
-    if slug == "primer/":
-        css_version = "?v=20270102-nav-past-visitors"
+    css_version = "?v=20270102-language-switch"
     return f"""<!DOCTYPE html>
 <html lang="{html_lang}">
 <head>
@@ -583,10 +582,10 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
           <span class="brand-name">{e(brand_name)}</span>
         </span>
       </a>
+      {lang_html}
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">{menu}</button>
       <nav class="site-nav" id="site-nav" aria-label="{'主要導覽' if lang == 'zh' else 'Primary'}">
         {''.join(nav_items)}
-        {lang_html}
       </nav>
     </div>
   </header>
