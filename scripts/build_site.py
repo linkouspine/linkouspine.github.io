@@ -1685,7 +1685,6 @@ ABOUT_FEATURES = [
 
 MIS_FEATURES = [
     ("mis-lateral.jpg", "術前側位 X 光。", "Preoperative lateral radiograph."),
-    ("mis-fusion-lateral.jpg", "腰椎融合術後側位 X 光。", "Lateral X-ray after lumbar fusion."),
     ("mis-mri-sagittal.jpg", "矢狀面核磁共振影像。", "Sagittal MRI."),
     ("mis-mri-axial.jpg", "橫斷面核磁共振影像。", "Axial MRI."),
     ("mis-implant-model.jpg", "椎間融合器與骨釘模型。", "Model of an interbody cage and pedicle screws."),
