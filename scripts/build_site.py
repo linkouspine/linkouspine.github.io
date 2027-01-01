@@ -21,6 +21,7 @@ NAV = [
     ("procedures/", "特色手術", "Signature Surgeries"),
     ("research/", "研究與論文", "Research"),
     ("fellowship/", "研修與訪問", "Fellowship"),
+    ("fellowship/past/", "歷年來訪", "Past Visitors"),
     ("gallery/", "活動剪影", "Gallery"),
     ("patients/", "病人專區", "For Patients"),
     ("primer/", "脊椎專書", "Spine Primer"),
@@ -524,9 +525,9 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
         gallery_href = prefix + ("en/" if lang == "en" else "") + "gallery/"
         gallery_label = "活動剪影" if lang == "zh" else "Gallery"
         footer_gallery += f'        <p><a href="{gallery_href}">{gallery_label}</a></p>\n'
-    css_version = "" if slug.startswith("primer/") else "?v=20270102-home-stat-team"
+    css_version = "" if slug.startswith("primer/") else "?v=20270102-nav-past-visitors"
     if slug == "primer/":
-        css_version = "?v=20270102-primer-units"
+        css_version = "?v=20270102-nav-past-visitors"
     return f"""<!DOCTYPE html>
 <html lang="{html_lang}">
 <head>
@@ -610,8 +611,7 @@ def home(lang: str) -> str:
     <div class="wrap">
       <div class="stats">
         <div class="stat stat-highlight"><strong>全台灣最大脊椎專科團隊</strong><span>提供全方面的脊椎治療</span></div>
-        <div class="stat"><strong>26,313</strong><span>2016–2025 年手術與處置登錄筆數</span></div>
-        <div class="stat"><strong>2,631</strong><span>2016–2025 年平均每年登錄筆數</span></div>
+        <div class="stat stat-volume"><strong>26,313</strong><span class="stat-subtitle">全台灣最大脊椎手術量能</span><span>2016–2025 年手術與處置登錄筆數</span></div>
       </div>
       <section class="section" style="margin-top:48px">
         <h2>關於本科</h2>
@@ -647,8 +647,7 @@ def home(lang: str) -> str:
     <div class="wrap">
       <div class="stats">
         <div class="stat stat-highlight"><strong>Taiwan's largest dedicated spine team</strong><span>Providing comprehensive spine care</span></div>
-        <div class="stat"><strong>26,313</strong><span>Surgical and procedural entries, 2016–2025</span></div>
-        <div class="stat"><strong>2,631</strong><span>Average annual entries, 2016–2025</span></div>
+        <div class="stat stat-volume"><strong>26,313</strong><span class="stat-subtitle">Taiwan's largest spine surgical volume</span><span>Surgeries and procedures recorded, 2016–2025</span></div>
       </div>
       <section class="section" style="margin-top:48px">
         <h2>About the division</h2>
