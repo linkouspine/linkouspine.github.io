@@ -39,4 +39,3 @@ Chinese pages live at `/`, `/about/`, `/team/` and the matching paths. English p
 - The Research pages list the division publications, newest first, with search and filters by year and physician.
 - External links are Chang Gung online registration, DOI links, and PubMed links for papers that have no DOI.
 
-Website design: Allison Tsai

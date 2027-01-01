@@ -2,7 +2,6 @@
 
 This repository is the bilingual static site for the Spine Division, Department of Orthopaedic Surgery, Linkou Chang Gung Memorial Hospital. It is plain HTML, CSS, JavaScript, images, and fonts. GitHub Pages can serve it with no build step. The planned domain is `linkouspine.com`.
 
-Website design: Allison Tsai.
 
 ## Structure
 

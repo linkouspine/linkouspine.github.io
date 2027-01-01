@@ -50,7 +50,7 @@ DOCTORS = [
         ],
         "bio_zh": "現任林口長庚紀念醫院骨科部部長、長庚大學醫學系教授、國立清華大學醫學系合聘教授，並擔任台灣脊椎外科醫學會理事長及中華民國骨科醫學會常務理事。畢業於台北醫學大學醫學系。曾於美國史丹福大學醫學中心擔任脊椎外科研究員，曾任基隆長庚紀念醫院骨科部主任及台灣脊椎微創醫學會理事長。",
         "bio_en": "Chief of the Department of Orthopaedic Surgery at Linkou Chang Gung Memorial Hospital, Professor at Chang Gung University, and jointly appointed Professor at National Tsing Hua University. He is President of the Taiwan Spine Society and an executive director of the Taiwan Orthopaedic Association. He graduated from Taipei Medical University and trained as a spine research fellow at Stanford University Medical Center. He is a former Chief of the Department of Orthopaedic Surgery at Keelung Chang Gung Memorial Hospital and a former President of the Taiwan Society of Minimally Invasive Spine Surgery.",
-        "photo": None,
+        "photo": "tsai-sheng-fu.jpg",
     },
     {
         "id": "lai",
@@ -72,7 +72,7 @@ DOCTORS = [
         ],
         "bio_zh": "現任林口長庚執行副院長、長庚醫院教授及長庚大學醫學系兼任教授，並為骨科部脊椎科主治醫師。曾任骨科部副部主任及脊椎科科主任、骨骼關節研究中心主任。台灣大學醫學系畢業，清華大學化工研究所博士。曾於美國紐約州立大學擔任脊椎研究員，並赴韓國上溪白病院進修。",
         "bio_en": "Executive Vice Superintendent of Linkou Chang Gung Memorial Hospital, Professor at Chang Gung Hospital and adjunct Professor at Chang Gung University, and an attending physician in the Spine Division. He is a former Deputy Chief of the Department and former Chief of the Spine Division. He graduated from National Taiwan University College of Medicine and holds a PhD from National Tsing Hua University. He was a spine research fellow at the State University of New York and completed further training at Sanggye Paik Hospital in Korea.",
-        "photo": None,
+        "photo": "po-liang-lai.jpg",
     },
     {
         "id": "tsai",
@@ -120,7 +120,7 @@ DOCTORS = [
         ],
         "bio_zh": "現任長庚醫院教授、長庚大學兼任教授及骨科部脊椎科主治醫師。曾任骨科部部主任及脊椎科科主任，並於 2010–2012 年擔任台灣脊椎外科醫學會理事長。中國醫藥學院醫學系畢業，曾於加拿大多倫多大學 Sunnybrook Medical Center 擔任研究員。",
         "bio_en": "Professor at Chang Gung Hospital, adjunct Professor at Chang Gung University, and attending physician in the Spine Division. He is a former Chief of the Department and former Chief of the Spine Division, and served as President of the Taiwan Spine Society in 2010–2012. He graduated from China Medical College and was a research fellow at Sunnybrook Medical Center, University of Toronto.",
-        "photo": None,
+        "photo": "lih-huei-chen.jpg",
     },
     {
         "id": "niu",
@@ -144,7 +144,7 @@ DOCTORS = [
         ],
         "bio_zh": "現任長庚醫院教授、長庚大學兼任教授及骨科部脊椎科主治醫師。曾任骨科部副部主任及脊椎科科主任，並曾任台灣脊椎外科醫學會理事長、監事、理事及秘書長。台灣大學醫學系畢業。曾於美國雪城紐約州立大學醫學中心脊椎中心及美國鳳凰城貝諾神經中心擔任研究員。",
         "bio_en": "Professor at Chang Gung Hospital, adjunct Professor at Chang Gung University, and attending physician in the Spine Division. He is a former Deputy Chief of the Department and former Chief of the Spine Division, and has served as President, supervisor, director and Secretary-General of the Taiwan Spine Society. He graduated from National Taiwan University College of Medicine and was a research fellow at the Spine Center of the State University of New York Upstate Medical University in Syracuse and at the Barrow Neurological Institute in Phoenix.",
-        "photo": None,
+        "photo": "chi-chien-niu.jpg",
     },
     {
         "id": "hsieh",
@@ -273,7 +273,7 @@ DOCTORS = [
         ],
         "bio_zh": "現任長庚醫院助理教授、骨科部脊椎科主治醫師。台灣大學醫學系畢業。曾於台大醫院脊椎腫瘤中心擔任研究員，並赴日本及中國多家醫院進修。",
         "bio_en": "Assistant Professor at Chang Gung Hospital and attending physician in the Spine Division. He graduated from National Taiwan University College of Medicine and was a research fellow at the Spinal Tumour Center of National Taiwan University Hospital.",
-        "photo": None,
+        "photo": "yu-cheng-yeh.jpg",
     },
     {
         "id": "luo",
@@ -412,7 +412,6 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
         else f"Email: {email_link()}"
     )
     extra_scripts = f'  <script src="{prefix}js/publications.js"></script>\n' if slug == "research/" else ""
-    credit = "網站設計：Allison Tsai" if lang == "zh" else "Website design: Allison Tsai"
     proto = "網站雛形，內容待確認。" if lang == "zh" else "Prototype for review. Content is pending confirmation."
     addr = (
         "桃園市龜山區復興街5號"
@@ -465,9 +464,6 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
         <p>{e(addr)}</p>
         <p>{footer_email}</p>
         <p>{e(proto)}</p>
-      </div>
-      <div>
-        <p class="footer-credit">{e(credit)}</p>
       </div>
     </div>
   </footer>
@@ -700,8 +696,6 @@ def team(lang: str) -> str:
         photo_note = ""
         if not photo:
             photo_note = f'<p class="muted">{"人像待補" if lang == "zh" else "Portrait to be added"}</p>'
-        elif photo not in ("ping-yeh-chiu.jpg", "tsung-ting-tsai.jpg"):
-            photo_note = f'<p class="muted">{"高解析度人像待補" if lang == "zh" else "Higher-resolution portrait to be added"}</p>'
         cards.append(f"""
         <article class="doctor" id="{doc['id']}">
           <div class="doctor-photo"><img src="{src}" alt="{e(alt)}"></div>
@@ -718,16 +712,13 @@ def team(lang: str) -> str:
         </article>""")
     if lang == "zh":
         intro = "十三位醫師以相同卡片呈現。已上傳資料者依最新上傳內容；其餘醫師先依既有公開資料整理，職稱與專長待本人確認。缺少人像者以一致的佔位圖表示。"
-        note = "目前僅邱炳燁醫師完成資料上傳。其餘醫師的代表論文、以及多數人像，仍待補齊。"
         h1, eye = "醫師團隊", "醫師團隊"
     else:
         intro = "The thirteen physicians are presented in the same card format. Where a physician has uploaded materials, those details are used. Other profiles currently follow existing public information and await confirmation. Missing portraits use the same placeholder."
-        note = "Only Dr Ping-Yeh Chiu has uploaded materials so far. Representative publications for the other physicians, and most portraits, are still to be added."
         h1, eye = "Physician team", "Team"
     return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">{eye}</p><h1>{h1}</h1><p>{e(intro)}</p></div></section>
   <main id="content"><div class="wrap">
-    <p class="note" style="margin-bottom:24px">{e(note)}</p>
     <div class="team-grid">{''.join(cards)}</div>
   </div></main>
 """
