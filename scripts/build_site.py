@@ -1225,7 +1225,7 @@ def fellowship(lang: str) -> str:
       <div>
         <h2>交通與住宿</h2>
         <p>林口長庚紀念醫院，桃園市龜山區復興街 5 號。從桃園機場搭乘機場捷運至 A8 長庚醫院站，約 16–21 分鐘。</p>
-        <p>訪問醫師可申請免費四人宿舍床位，是否提供由醫院確認。報到地點為綜合大樓 B 棟一樓接待處，桃園市龜山區文化二路 11-5 號。接待時間為每日 08:00–21:00，鑰匙請於 09:00–17:00 領取。短期停留也可自費入住與 A8 站相連的福容大飯店。</p>
+        <p>訪問醫師可申請免費四人宿舍床位，是否提供由醫院確認。報到地點為綜合大樓 B 棟一樓接待處，桃園市龜山區文化二路 11-5 號。接待時間為每日 08:00–21:00，鑰匙請於 09:00–17:00 領取。短期停留也可自費入住與 A8 站相連的<a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A6%8F%E5%AE%B9%E5%A4%A7%E9%A3%AF%E5%BA%97+%E6%A1%83%E5%9C%92%E6%A9%9F%E5%A0%B4%E6%8D%B7%E9%81%8BA8">福容大飯店</a>（Google Maps）。</p>
       </div>
       <div>
         <figure class="figure"><img src="{p}images/campus-map.jpg" alt="林口院區英文示意地圖"><figcaption>林口院區示意圖（英文標示）。</figcaption></figure>
@@ -1286,7 +1286,7 @@ def fellowship(lang: str) -> str:
       <div>
         <h2>Getting here and where to stay</h2>
         <p>Linkou Chang Gung Memorial Hospital, No. 5, Fuxing Street, Guishan District, Taoyuan City, Taiwan. From Taoyuan Airport, take the Airport MRT to Chang Gung Memorial Hospital Station (A8). The journey takes about 16–21 minutes.</p>
-        <p>Visiting physicians may request a bed in a shared four-person room free of charge, subject to hospital confirmation. Check in at the first-floor reception desk in General Building B, No. 11-5, Wenhua 2nd Road, Guishan District, Taoyuan City. Reception is open daily from 8:00 am to 9:00 pm. Collect the key between 9:00 am and 5:00 pm. For a shorter stay, Fullon Hotel at Airport MRT A8 is connected to the station and can be booked at your own expense.</p>
+        <p>Visiting physicians may request a bed in a shared four-person room free of charge, subject to hospital confirmation. Check in at the first-floor reception desk in General Building B, No. 11-5, Wenhua 2nd Road, Guishan District, Taoyuan City. Reception is open daily from 8:00 am to 9:00 pm. Collect the key between 9:00 am and 5:00 pm. For a shorter stay, <a href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A6%8F%E5%AE%B9%E5%A4%A7%E9%A3%AF%E5%BA%97+%E6%A1%83%E5%9C%92%E6%A9%9F%E5%A0%B4%E6%8D%B7%E9%81%8BA8">Fullon Hotel at Airport MRT A8</a> (Google Maps) is connected to the station and can be booked at your own expense.</p>
       </div>
       <div>
         <figure class="figure"><img src="{p}images/campus-map.jpg" alt="Schematic map of the Linkou campus"><figcaption>Linkou campus map.</figcaption></figure>
