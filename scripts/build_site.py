@@ -519,6 +519,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
     alt_zh = f"{prefix}{slug}" if slug else zh_home
     alt_en = f"{prefix}en/{slug}" if slug else en_home
 
+    css_version = "" if slug.startswith("primer/") else "?v=20270102-mobile"
     return f"""<!DOCTYPE html>
 <html lang="{html_lang}">
 <head>
@@ -530,7 +531,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
   <link rel="icon" href="{prefix}favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="{prefix}favicon-16.png" type="image/png" sizes="16x16">
   <link rel="apple-touch-icon" href="{prefix}apple-touch-icon.png">
-  <link rel="stylesheet" href="{prefix}css/site.css">
+  <link rel="stylesheet" href="{prefix}css/site.css{css_version}">
   <link rel="alternate" hreflang="zh-Hant" href="{alt_zh}">
   <link rel="alternate" hreflang="en" href="{alt_en}">
 </head>
@@ -1683,12 +1684,12 @@ EVENT_PHOTOS = [
 
 
 ABOUT_FEATURES = [
-    ("mis-fusion-lateral.jpg", "微創融合術後側位 X 光。", "Lateral radiograph after minimally invasive fusion."),
+    ("mis-fusion-lateral.jpg", "腰椎融合術後側位 X 光。", "Lateral X-ray after lumbar fusion."),
     ("endo-view.jpg", "脊椎內視鏡手術視野。", "Endoscopic view during spine surgery."),
     ("rosa-or.jpg", "ROSA 機械手臂脊椎手術。", "ROSA robotic spine surgery."),
     ("tumour-reconstruction.jpg", "脊椎腫瘤切除與重建。", "Spinal tumor excision and reconstruction."),
     ("mis-scar.jpg", "微創手術後的背部傷口。", "Back incisions after minimally invasive surgery."),
-    ("endo-approach.jpg", "脊椎內視鏡手術入路示意。", "Approaches for endoscopic spine surgery."),
+    ("endo-approach.jpg", "胸椎椎體間清創減壓路徑示意。", "Approach for thoracic interbody debridement and decompression."),
 ]
 
 MIS_FEATURES = [
