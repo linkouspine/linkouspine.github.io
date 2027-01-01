@@ -1656,7 +1656,6 @@ INTL_PHOTOS = [
     ("intl-20261030-gift.jpg", "2026 年 10 月 30 日 · 參訪交流致贈紀念品。", "30 October 2026 · Exchange of gifts during the visit."),
     ("intl-20261030-certificates.jpg", "2026 年 10 月 30 日 · 參訪交流致贈證書。", "30 October 2026 · Certificates presented during the visit."),
     ("intl-20261030-handshake.jpg", "2026 年 10 月 30 日 · 參訪交流握手致意。", "30 October 2026 · Handshake during the visit."),
-    ("intl-visitors-group.jpg", "脊椎科與來訪醫師合影。", "The Spine Division with visiting physicians."),
     ("intl-visitors-dinner.jpg", "來訪交流聚餐合影。", "Group photograph at a dinner with visiting physicians."),
 ]
 
