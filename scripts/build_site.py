@@ -1206,7 +1206,7 @@ def fellowship(lang: str) -> str:
         <h2>交通與住宿</h2>
         <p>林口長庚紀念醫院，桃園市龜山區復興街 5 號。從桃園機場搭乘機場捷運至 A8 長庚醫院站，約 16–21 分鐘。</p>
         <p>訪問醫師可申請免費四人宿舍床位，是否提供由醫院確認。報到地點為綜合大樓 B 棟一樓接待處，桃園市龜山區文化二路 11-5 號。接待時間為每日 08:00–21:00，鑰匙請於 09:00–17:00 領取。短期停留也可自費入住與 A8 站相連的福容大飯店。</p>
-        <p><a href="{past}">查看歷年訪問醫師</a>　<a href="../gallery/#international">查看國際交流照片</a></p>
+        <p><a href="{past}">查看歷年訪問醫師</a>　<a href="../gallery/">照片請見活動剪影</a></p>
       </div>
       <div>
         <figure class="figure"><img src="{p}images/campus-map.jpg" alt="林口院區英文示意地圖"><figcaption>林口院區示意圖（英文標示）。</figcaption></figure>
@@ -1268,7 +1268,7 @@ def fellowship(lang: str) -> str:
         <h2>Getting here and where to stay</h2>
         <p>Linkou Chang Gung Memorial Hospital, No. 5, Fuxing Street, Guishan District, Taoyuan City, Taiwan. From Taoyuan Airport, take the Airport MRT to Chang Gung Memorial Hospital Station (A8). The journey takes about 16–21 minutes.</p>
         <p>Visiting physicians may request a bed in a shared four-person room free of charge, subject to hospital confirmation. Check in at the first-floor reception desk in General Building B, No. 11-5, Wenhua 2nd Road, Guishan District, Taoyuan City. Reception is open daily from 8:00 am to 9:00 pm. Collect the key between 9:00 am and 5:00 pm. For a shorter stay, Fullon Hotel at Airport MRT A8 is connected to the station and can be booked at your own expense.</p>
-        <p><a href="{past}">See past fellows and visiting physicians</a> · <a href="../../en/gallery/#international">See international exchange photos</a></p>
+        <p><a href="{past}">See past fellows and visiting physicians</a> · <a href="../../en/gallery/">Photos are in the Gallery</a></p>
       </div>
       <div>
         <figure class="figure"><img src="{p}images/campus-map.jpg" alt="Schematic map of the Linkou campus"><figcaption>Linkou campus map.</figcaption></figure>
@@ -1467,37 +1467,183 @@ VISITS = [
 ]
 
 
+# Chronological gallery. Each date is taken from an existing caption or visit record.
+# Visitor start dates: (month, day); day 0 means the month only is known.
+VISIT_DATES = {
+    "Yasushi Iijima": (10, 19),
+    "Takashi Hozumi and Takuto Takeda": (10, 26),
+    "Taiwan Spine Society visiting delegation": (3, 13),
+    "Christopher P. Ames, MD": (3, 12),
+    "CSRS-AP cervical spine course and cadaver workshop": (1, 17),
+    "Masaya Mizutani and Hiroyuki Yamagata": (11, 10),
+    "Femi Olu Taiwo": (8, 1),
+    "Tomonori Morita and Toru Doi": (3, 11),
+    "Japanese visiting physicians": (11, 19),
+    "Single-position lateral approach spine surgery forum": (11, 16),
+    "Takeo Furuya": (11, 4),
+    "Masato Nakano": (10, 21),
+    "May Faye De Vera Quinto": (9, 1),
+    "Professor Aizawa and the Tohoku University delegation": (7, 0),
+    "Professor Yasuhisa Tanaka": (3, 14),
+    "Sung Cheol Park and Hyung Rae Lee": (3, 13),
+    "Kyota Kitagawa": (10, 30),
+    "Nanyang Technological University and Chang Gung University research visit": (10, 20),
+    "Tomotaka Umimura": (10, 28),
+    "Efe Levent Aras and Sri Krishna Chaitanya Kondety": (3, 26),
+    "Kenichiro Kakutani and Narihito Nagoshi": (11, 15),
+    "Masahiro Inoue": (10, 22),
+    "Arun Kumar Kaliya Perumal": (7, 27),
+    "Professor Todd J. Albert": (11, 0),
+    "Chiba University and JSSR visiting physicians": (11, 5),
+    "Visiting physicians from Japan": (10, 20),
+    "JSSR visiting fellowship": (11, 12),
+}
+
+# Visitor photo captions as displayed dates.
+VISIT_PHOTO_DATES = {
+    "iijima-team.jpg": ("2026 年 10 月 19–24 日", "19–24 October 2026"),
+    "chiba-2026-team.jpg": ("2026 年 10 月 26–30 日", "26–30 October 2026"),
+    "twss-2026.jpg": ("2026 年 3 月 13 日", "13 March 2026"),
+    "ames-2026.jpg": ("2026 年 3 月 12 日", "12 March 2026"),
+    "csrs-foyer.jpg": ("2026 年 1 月 17–18 日", "17–18 January 2026"),
+    "csrs-workshop.jpg": ("2026 年 1 月 17–18 日", "17–18 January 2026"),
+    "csrs-faculty.jpg": ("2026 年 1 月 17–18 日", "17–18 January 2026"),
+    "mizutani-2025.jpg": ("2025 年 11 月 10–14 日", "10–14 November 2025"),
+    "taiwo-2025.jpg": ("2025 年 8 月 1 日–11 月 1 日", "1 August–1 November 2025"),
+    "japanese-2024.jpg": ("2024 年 11 月 19 日", "19 November 2024"),
+    "forum-2024.jpg": ("2024 年 11 月 16 日", "16 November 2024"),
+    "forum-poster.jpg": ("2024 年 11 月 16 日", "16 November 2024"),
+    "furuya-2024.jpg": ("2024 年 11 月 4–10 日", "4–10 November 2024"),
+    "may-meeting.jpg": ("2024 年 9 月 1 日–2025 年 5 月 1 日", "1 September 2024–1 May 2025"),
+    "tohoku-2024.jpg": ("2024 年 7 月", "July 2024"),
+    "tanaka-2024.jpg": ("2024 年 3 月 14 日", "14 March 2024"),
+    "park-lee-2024.jpg": ("2024 年 3 月 13–14 日", "13–14 March 2024"),
+    "ntu-2023.jpg": ("2023 年 10 月 20 日", "20 October 2023"),
+    "arun-2018.jpg": ("2018 年 7 月 27 日", "27 July 2018"),
+    "albert-2017.jpg": ("2017 年 11 月", "November 2017"),
+    "japan-2017.jpg": ("2017 年 11 月", "November 2017"),
+    "jssr-2017.jpg": ("2017 年 11 月", "November 2017"),
+    "japan-2016.jpg": ("2016 年 10 月 20 日", "20 October 2016"),
+    "jssr-2015.jpg": ("2015 年 11 月 12 日", "12 November 2015"),
+}
+
+PHOTO_DESCRIPTION_OVERRIDES = {
+    "jssr-2015.jpg": ("JSSR 訪問醫師參訪期間的室內合影。", "Indoor group photograph during the JSSR exchange."),
+    "twss-2026.jpg": ("台灣脊椎外科醫學會訪問團成員講授原發性脊椎腫瘤。", "A member of the Taiwan Spine Society visiting delegation lectures on primary spinal tumors."),
+    "csrs-foyer.jpg": ("CSRS-AP 頸椎講習會，與會醫師在會議廳外展區交流。", "CSRS-AP cervical spine course delegates in the exhibition area."),
+    "csrs-workshop.jpg": ("CSRS-AP 頸椎大體手術工作坊講師與學員合影。", "Faculty and participants at the CSRS-AP cervical spine cadaver workshop."),
+    "csrs-faculty.jpg": ("CSRS-AP 頸椎工作坊休息時，國際講師合影。", "International faculty during a break at the CSRS-AP cervical spine workshop."),
+    "mizutani-2025.jpg": ("千葉大學參訪期間，於林口長庚會議室頒贈證書。", "Certificate presentation in the conference room during the Chiba University exchange."),
+    "forum-2024.jpg": ("單一體位側方脊椎手術論壇講者與主辦團隊合影。", "Speakers and hosts at the single-position lateral approach spine surgery forum."),
+    "forum-poster.jpg": ("單一體位側方脊椎手術論壇中英文海報。", "Bilingual poster for the single-position lateral approach spine surgery forum."),
+    "tanaka-2024.jpg": ("田中靖久教授來訪合影，中央為田中教授。", "Group photograph during Professor Yasuhisa Tanaka's visit; Professor Tanaka is in the center."),
+    "park-lee-2024.jpg": ("Sung Cheol Park 與 Hyung Rae Lee 醫師在訪問行程中的列車合影。", "Dr. Sung Cheol Park and Dr. Hyung Rae Lee on a train during their visit."),
+    "ntu-2023.jpg": ("南洋理工大學與長庚大學參訪團隊和研究人員合影。", "Visitors from Nanyang Technological University and Chang Gung University with the host research team."),
+    "japan-2017.jpg": ("日本訪問醫師與接待團隊合影。", "Japanese visiting physicians with the host team."),
+    "japan-2016.jpg": ("日本訪問醫師與接待團隊聚餐合影，左邊為 Arun Kumar Kaliya Perumal 醫師。", "Dinner with visiting physicians from Japan and their hosts; Dr. Arun Kumar Kaliya Perumal is seated on the left."),
+    "jssr-2017.jpg": ("千葉大學與 JSSR 交流期間，訪問醫師與接待團隊進行臨床觀摩。", "Visiting physicians and hosts during the Chiba University and JSSR clinical exchange."),
+    "intl-202511-visit-dinner-group.jpg": ("千葉大學來訪週聚餐合影。", "Group photograph at dinner during the Chiba University visit week."),
+    "intl-visitors-dinner.jpg": ("飯島醫師來訪期間與林口長庚脊椎科團隊合影。", "Dr. Iijima with the Spine Division team at Linkou."),
+    "intl-20261030-gift.jpg": ("千葉大學醫師參訪，交流致贈紀念品。", "Exchange of gifts during the Chiba University visit."),
+    "intl-20261030-certificates.jpg": ("千葉大學醫師參訪，交流頒贈證書。", "Certificates presented during the Chiba University visit."),
+    "intl-20261030-handshake.jpg": ("千葉大學醫師參訪，交流握手致意。", "Handshake during the Chiba University visit."),
+}
+
+# Lower-resolution cropped copies: duplicate -> retained full image.
+GALLERY_DUPLICATES = {
+    "chiba-2026-team.jpg": "intl-20261030-meeting-room.jpg",
+    "iijima-team.jpg": "intl-visitors-dinner.jpg",
+}
+
+GALLERY_PHOTO_DATES = {
+    "intl-20241116-forum-group.jpg": (2024, 11, 16, "2024 年 11 月 16 日", "16 November 2024"),
+    "intl-20240713-tohoku-meeting.jpg": (2024, 7, 13, "2024 年 7 月 13 日", "13 July 2024"),
+    "intl-20250311-jssr.jpg": (2025, 3, 11, "2025 年 3 月 11 日", "11 March 2025"),
+    "intl-202511-visit-dinner-table.jpg": (2025, 11, 0, "2025 年 11 月", "November 2025"),
+    "intl-202511-visit-dinner-group.jpg": (2025, 11, 0, "2025 年 11 月", "November 2025"),
+    "intl-20261030-meeting-room.jpg": (2026, 10, 30, "2026 年 10 月 30 日", "30 October 2026"),
+    "intl-20261030-gift.jpg": (2026, 10, 30, "2026 年 10 月 30 日", "30 October 2026"),
+    "intl-20261030-certificates.jpg": (2026, 10, 30, "2026 年 10 月 30 日", "30 October 2026"),
+    "intl-20261030-handshake.jpg": (2026, 10, 30, "2026 年 10 月 30 日", "30 October 2026"),
+    "intl-visitors-dinner.jpg": (2026, 10, 19, "2026 年 10 月 19–24 日", "19–24 October 2026"),
+}
+
+
+def visit_date(year, visit):
+    name = visit[1]
+    if name not in VISIT_DATES:
+        return (int(year) if str(year).isdigit() else 0, 0, 0)
+    month, day = VISIT_DATES[name]
+    return (int(year), month, day)
+
+
+def sorted_visits():
+    return [
+        (year, sorted(visits, key=lambda v: visit_date(year, v), reverse=True))
+        for year, visits in sorted(VISITS, key=lambda item: int(item[0]) if str(item[0]).isdigit() else 0, reverse=True)
+    ]
+
+
+def unified_gallery_photos():
+    import re as _re
+    entries = []
+    for src, zh, en in INTL_PHOTOS + EVENT_PHOTOS:
+        date = GALLERY_PHOTO_DATES.get(src)
+        if date is None:
+            m = _re.match(r"event-(\d{4})(\d{2})(\d{2})-", src)
+            if m:
+                y, mo, d = map(int, m.groups())
+                date = (y, mo, d, zh.split(" · ", 1)[0], en.split(" · ", 1)[0])
+        dz = zh.split(" · ", 1)[1] if " · " in zh else zh
+        de = en.split(" · ", 1)[1] if " · " in en else en
+        dz, de = PHOTO_DESCRIPTION_OVERRIDES.get(src, (dz, de))
+        entries.append(("gallery/" + src, date, dz, de))
+    for year, visits in VISITS:
+        for visit in visits:
+            for src, zh, en in visit[6]:
+                if src in GALLERY_DUPLICATES:
+                    continue
+                y, mo, d = visit_date(year, visit)
+                dates = VISIT_PHOTO_DATES.get(src)
+                date = (y, mo, d, dates[0], dates[1]) if dates else None
+                if src in ("japan-2017.jpg", "jssr-2017.jpg"):
+                    date = (y, mo, 0, dates[0], dates[1])
+                zh, en = PHOTO_DESCRIPTION_OVERRIDES.get(src, (zh, en))
+                entries.append(("fellows/" + src, date, zh, en))
+    seen = set()
+    unique = []
+    for entry in entries:
+        src = entry[0]
+        if src.rsplit("/", 1)[-1] in ("intl-visitors-group.jpg", "intl-2024-takeo-furuya.jpg"):
+            continue
+        if src not in seen:
+            seen.add(src)
+            unique.append(entry)
+    return sorted(unique, key=lambda x: tuple(x[1][:3]) if x[1] else (0, 0, 0), reverse=True)
+
 def past(lang: str) -> str:
     p = "../../" if lang == "zh" else "../../../"
     back = f"{p}fellowship/" if lang == "zh" else f"{p}en/fellowship/"
     blocks = []
-    for year, visits in VISITS:
+    for year, visits in sorted_visits():
         blocks.append(f'<p class="year-label">{year}</p>')
         for zh_name, en_name, zh_when, en_when, zh_text, en_text, photos in visits:
             name = zh_name if lang == "zh" else en_name
             when = zh_when if lang == "zh" else en_when
             text = zh_text if lang == "zh" else en_text
-            gallery = ""
-            if photos:
-                figs = []
-                for src, cap_zh, cap_en in photos:
-                    cap = cap_zh if lang == "zh" else cap_en
-                    figs.append(f'<figure><img src="{p}images/fellows/{src}" alt="{e(cap)}"><figcaption>{e(cap)}</figcaption></figure>')
-                cls = "gallery one" if len(photos) == 1 else "gallery"
-                gallery = f'<div class="{cls}">{"".join(figs)}</div>'
-            blocks.append(f'<article class="visit"><h3>{e(name)}</h3><p class="when">{e(when)}</p><p>{e(text)}</p>{gallery}</article>')
+            blocks.append(f'<article class="visit"><h3>{e(name)}</h3><p class="when">{e(when)}</p><p>{e(text)}</p></article>')
     if lang == "zh":
         return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">歷年訪問醫師</p><h1>歷年來訪與學術交流</h1><p>以下記錄來訪林口長庚的醫師與訪問團，以及歷年舉辦的學術課程。</p></div></section>
   <main id="content"><div class="wrap">
-    <p><a href="{back}">返回研修與訪問</a>　<a href="../../gallery/#international">查看國際交流照片</a></p>
+    <p><a href="{back}">返回研修與訪問</a>　<a href="../../gallery/">照片請見活動剪影</a></p>
     {''.join(blocks)}
   </div></main>
 """
     return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">Past fellows and visiting physicians</p><h1>Physicians who visited the division</h1><p>The following records physicians and delegations who have visited Linkou, as well as academic courses held here over the years.</p></div></section>
   <main id="content"><div class="wrap">
-    <p><a href="{back}">Back to fellowship and visits</a> · <a href="../../../en/gallery/#international">See international exchange photos</a></p>
+    <p><a href="{back}">Back to fellowship and visits</a> · <a href="../../../en/gallery/">Photos are in the Gallery</a></p>
     {''.join(blocks)}
   </div></main>
 """
@@ -1733,35 +1879,38 @@ def photo_grid(lang: str, photos: list, prefix: str) -> str:
 
 def gallery(lang: str) -> str:
     p = "../" if lang == "zh" else "../../"
+    groups = {}
+    for src, date, zh, en in unified_gallery_photos():
+        year = str(date[0]) if date else "unknown"
+        desc = zh if lang == "zh" else en
+        if date:
+            cap = f"{date[3] if lang == 'zh' else date[4]} · {desc}"
+        else:
+            cap = f"{'年份未詳' if lang == 'zh' else 'Year unknown'} · {desc}"
+        href = f"{p}images/{src}"
+        groups.setdefault(year, []).append(
+            f'<figure><a href="{href}"><img src="{href}" alt="{e(cap)}" loading="lazy"></a>'
+            f"<figcaption>{e(cap)}</figcaption></figure>"
+        )
+    sections = []
+    for year, figs in groups.items():
+        heading = year if year != "unknown" else ("年份未詳" if lang == "zh" else "Year unknown")
+        sections.append(
+            f'    <section class="section" id="year-{year}">\n'
+            f'      <h2>{heading}</h2>\n'
+            f'      <div class="photo-grid">{"".join(figs)}</div>\n'
+            f'    </section>'
+        )
     if lang == "zh":
-        return f"""
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">活動剪影</p><h1>國際交流與學術活動</h1><p>記錄本科接待來訪醫師，以及參與研討會與研習營的活動。</p></div></section>
-  <main id="content"><div class="wrap">
-    <section class="section" id="international">
-      <h2>國際交流</h2>
-      <p>國外醫師與訪問團來訪林口長庚脊椎科的合影與交流紀錄。</p>
-      {photo_grid(lang, INTL_PHOTOS, p)}
-    </section>
-    <section class="section" id="events">
-      <h2>學術活動</h2>
-      <p>2018 年北亞脊椎研討會，以及 2019 年台灣脊椎外科醫學會脊椎醫學研習營。</p>
-      {photo_grid(lang, EVENT_PHOTOS, p)}
-    </section>
-  </div></main>
-"""
+        hero = '<p class="eyebrow">活動剪影</p><h1>國際交流與學術活動</h1><p>記錄本科接待來訪醫師，以及參與研討會與研習營的活動。</p>'
+    else:
+        hero = '<p class="eyebrow">Gallery</p><h1>International exchange and academic events</h1><p>Photographs of visits to the Spine Division, symposia and courses.</p>'
+    body = "\n".join(sections)
     return f"""
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">Gallery</p><h1>International exchange and academic events</h1><p>Photographs of visits to the Spine Division, symposia and courses.</p></div></section>
+  <section class="page-hero"><div class="wrap">{hero}</div></section>
   <main id="content"><div class="wrap">
-    <section class="section" id="international">
-      <h2>International exchange</h2>
-      <p>Photographs from visits and exchanges with physicians and delegations from other countries.</p>
-      {photo_grid(lang, INTL_PHOTOS, p)}
-    </section>
-    <section class="section" id="events">
-      <h2>Academic events</h2>
-      <p>The North Asia Spine Symposium in 2018 and the Taiwan Spine Society spine workshop in 2019.</p>
-      {photo_grid(lang, EVENT_PHOTOS, p)}
-    </section>
+    <span id="international"></span><span id="events"></span>
+{body}
   </div></main>
 """
 
