@@ -1,0 +1,681 @@
+[
+ {
+  "k": "chapter",
+  "text": "Chapter 4  Neck Pain and Degeneration"
+ },
+ {
+  "k": "callout",
+  "text": "[Learning objectives] First recognize acute trauma and red-flag warnings and take them out of the routine outpatient pathway, then distinguish axial neck pain, radiculopathy, and myelopathy."
+ },
+ {
+  "k": "callout",
+  "text": "[Flowchart] Four-step triage of nontraumatic neck pain (acute blunt trauma must move immediately to the trauma pathway and must not be managed as ordinary neck pain)"
+ },
+ {
+  "k": "item",
+  "text": "1. Exclude trauma and red flags (acute blunt trauma → trauma pathway; fever, history of cancer, bowel or bladder change; clumsy hands, unsteady gait)  →  2. Distinguish the three patterns (axial neck pain (local); nerve root (unilateral radiation); spinal cord (bilateral / lower limbs))  →  3. Imaging for nontraumatic pain (do not rush to image simple neck pain; obtain X-rays if it persists without improvement; arrange MRI for neurological symptoms)  →  4. Activity and follow-up (analgesia and posture adjustment; follow strength if stable; return earlier for warning signs of worsening)"
+ },
+ {
+  "k": "fig",
+  "fig": "2-01",
+  "src": "media/image_1.png",
+  "keep": false,
+  "cap": "Figure 2-01 | Lateral cervical anatomy and the four smooth alignment lines: (1) anterior vertebral line, (2) posterior vertebral line, (3) spinolaminar line, and (4) posterior spinous line, together with the prevertebral soft tissues (RP/RT)."
+ },
+ {
+  "k": "point",
+  "text": "Separate pathway for acute blunt trauma (do not follow the ordinary neck-pain pathway): If acute cervical trauma is suspected, protect the cervical spine and assess along the trauma pathway (the CCR/NEXUS rules decide whether imaging is needed; when indicated, noncontrast cervical CT is preferred; if there is a spinal cord or neurological abnormality, MRI is still required even if CT is normal). Do not perform flexion-extension views or the Spurling test until acute instability has been excluded.[R08]"
+ },
+ {
+  "k": "point",
+  "text": "Assessment cannot look only at the neck: Every time you see a patient with neck pain, ask three more questions: Is there numbness or weakness in the hands? Have buttoning or using chopsticks become clumsy? Has walking slowed, or is there a cotton-wool sensation underfoot?"
+ },
+ {
+  "k": "point",
+  "text": "Degenerative imaging ≠ the cause of symptoms: Loss of disc height and osteophytes are common in asymptomatic adults. Treatment is always directed at the patient’s symptoms and neurological function, not at a degenerative image.[R02]"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Clinical pattern",
+    "Typical symptoms",
+    "Key bedside clues"
+   ],
+   [
+    "Axial neck pain",
+    "Local aching and stiffness in the posterior neck, occiput, or upper back, changing with posture or turning the head",
+    "No radiating arm pain, no neurological deficit, normal gait"
+   ],
+   [
+    "Radiculopathy",
+    "Pain or numbness radiating along a specific dermatome into the shoulder, arm, and fingers (usually unilateral)",
+    "Weakness of the corresponding muscles, reduced reflexes, positive Spurling test"
+   ],
+   [
+    "Myelopathy",
+    "Declining fine hand movements, numbness of both hands, unsteady walking (neck pain is often not the main complaint)",
+    "Hyperreflexia, clonus, positive Hoffmann/Babinski signs, abnormal 10-second grip-and-release test"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Adapted from [R01, R02, R03]. The three conditions can coexist. Do not miss signs of myelopathy because the pain is local."
+ },
+ {
+  "k": "section",
+  "text": "Chapter 4 · Cervical radiographic measurements and dynamic assessment — Medical students first identify the levels and alignment lines; residents then practice measuring the values"
+ },
+ {
+  "k": "fig",
+  "fig": "2-02",
+  "src": "media/image_2.png",
+  "keep": true,
+  "cap": "Figure 2-02 | Flexion (left) and extension (right) dynamic lateral radiographs (facing left): use only for nontraumatic assessment after acute trauma and instability have been excluded."
+ },
+ {
+  "k": "fig",
+  "fig": "2-03",
+  "src": "media/image_3.png",
+  "keep": true,
+  "cap": "Figure 2-03 | Measurement demonstration on a real lateral radiograph: McGregor line, C2/C7 inferior endplates (C2–C7 Cobb), the horizontal double arrow for cSVA, and T1 slope."
+ },
+ {
+  "k": "fig",
+  "fig": "2-04",
+  "src": "media/image_4.jpg",
+  "keep": true,
+  "cap": "Figure 2-04 | Integrated C0–T1 anatomical diagram (facing left): upper cervical ADI/PADI, C2–C7 Cobb (parallel to the C2/C7 inferior endplates), and the C5 canal diameter a / vertebral body diameter b."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Radiographic parameter",
+    "Measurement method (lateral radiograph)",
+    "Key interpretation points and clinical use"
+   ],
+   [
+    "McGregor line and O–C2 angle / basilar invagination",
+    "Drawn from the posterior edge of the hard palate to the lowest point of the occipital squama; the angle with the C2 inferior endplate is the O–C2 angle",
+    "Used to assess O–C2 alignment; projection of the odontoid tip more than 4.5 mm above this line strongly suggests basilar invagination [R10a]"
+   ],
+   [
+    "C1–C2 instability (ADI/PADI)",
+    "On a flexion lateral view, measure from the posterior edge of the anterior arch of C1 to the anterior edge of the odontoid (ADI), and from the posterior edge of the odontoid to the posterior arch (PADI)",
+    "In adults (especially with rheumatoid arthritis, RA), ADI >3 mm suggests instability; PADI <14 mm raises concern for spinal cord compression [R10b]"
+   ],
+   [
+    "C2–C7 Cobb angle",
+    "Angle between the C2 and C7 inferior endplates (or between lines perpendicular to them); the Harrison posterior tangent method is recorded separately",
+    "Lordosis varies widely in asymptomatic people; the priority is to recognize straightening or kyphosis. The two methods give different values, so follow-up must use the same method and a consistent posture [R09]"
+   ],
+   [
+    "cSVA and T1 slope (advanced)",
+    "cSVA: horizontal distance from a vertical line through C2 to the posterosuperior corner of C7; T1S: inclination of the T1 superior endplate",
+    "The commonly used cSVA reference of about 40 mm comes from studies of posterior fusion cohorts; the T1S − CL threshold is influenced by the population and is an advanced assessment [R09]"
+   ],
+   [
+    "Flexion-extension translation / Torg–Pavlov ratio",
+    "Horizontal translation and relative angular difference between adjacent vertebrae on flexion-extension views; canal diameter (a) ÷ vertebral body diameter (b)",
+    "Do not apply the White & Panjabi reference (>3.5 mm or relative angulation >11°) directly to total motion of a single segment; a/b <0.8 suggests developmental stenosis"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Adapted from [R08, R09, R10a, R10b]. A lateral radiograph must show C0–C2 through C7–T1 (if the lower cervical spine is obscured by the shoulders, review the original images or obtain another view)."
+ },
+ {
+  "k": "callout",
+  "text": "[Red flags: Which neck pain must not simply be observed and needs immediate further investigation?]"
+ },
+ {
+  "k": "p",
+  "text": "Acute trauma (go immediately to the trauma pathway and noncontrast CT), fever/chills or immunocompromise (suspect spinal infection), history of malignancy with night pain, rheumatoid arthritis (watch for C1–C2 instability), or any progressive loss of strength / signs of myelopathy.[R01, R08]"
+ },
+ {
+  "k": "section",
+  "text": "Chapter 4 · Disc degeneration and nonoperative care — Suzuki degeneration grades and principles of conservative care for simple axial neck pain"
+ },
+ {
+  "k": "fig",
+  "fig": "2-05",
+  "src": "media/image_5.png",
+  "keep": false,
+  "cap": "Figure 2-05 | Suzuki T2 MRI grades of cervical disc degeneration: grade 0, uniformly high nucleus signal, normal height, no bulging; grade 1, inhomogeneous or reduced signal, normal height, no bulging; grade 2, decreased signal with an unclear boundary and bulging/protrusion, height normal or slightly reduced; grade 3, the above degenerative findings plus marked loss of height.[R11]"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Aspect of conservative care",
+    "Core clinical approach",
+    "Counseling points for residents"
+   ],
+   [
+    "Posture and work adjustment",
+    "Adjust screen and phone height and avoid holding the same head-down posture for long periods",
+    "Get up regularly to move the shoulders and neck, focusing on posture habits that can be kept long term [R01]"
+   ],
+   [
+    "Short-term medication for pain",
+    "Choose acetaminophen, NSAIDs, or a short course of muscle relaxant according to contraindications",
+    "The purpose of pain relief is to help a gradual return to daily activity, not long-term dependence [R01]"
+   ],
+   [
+    "Physical therapy and exercise",
+    "Resume activity gradually as symptoms allow, and practice the deep neck flexors and scapular stabilizers",
+    "Move from passive relief to active strengthening and stabilization training to support functional recovery [R02]"
+   ],
+   [
+    "Soft collar (not routine)",
+    "Not a routine measure; only a short-term aid to rest during acute severe pain, after physician assessment",
+    "If a soft collar is used briefly, reassess at follow-up whether it is still needed [R01]"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Adapted from [R01, R02]. Avoid high-velocity, forceful cervical manipulation until severe stenosis, OPLL, or trauma has been excluded [R06]."
+ },
+ {
+  "k": "bullet",
+  "text": "1. Pillow and sleeping position: When lying on the back, support the natural curve of the neck so the chin neither extends backward nor presses forward. When lying on the side, the pillow height should match shoulder width so the cervical and thoracic spine stay in one line."
+ },
+ {
+  "k": "bullet",
+  "text": "2. Daily activity rhythm: When working or reading, adjust screen and phone height and avoid holding one posture for long periods; as symptoms allow, gradually resume activity of the neck and scapular stabilizers."
+ },
+ {
+  "k": "bullet",
+  "text": "3. When to return early or refer: If neurological function is stable, conservative observation for 4–6 weeks is reasonable. If objective strength keeps declining, or there is hand clumsiness or gait unsteadiness, assess promptly rather than waiting 4–6 weeks."
+ },
+ {
+  "k": "callout",
+  "text": "[Chapter 4 key points]"
+ },
+ {
+  "k": "item",
+  "text": "1. Neck pain after acute blunt trauma must leave the ordinary outpatient pathway immediately; by trauma principles, noncontrast CT is considered first (add MRI if spinal cord injury is suspected)."
+ },
+ {
+  "k": "item",
+  "text": "2. Medical students first identify the vertebral levels and the four smooth lines; residents then integrate McGregor, ADI/PADI, C2–C7 Cobb, and dynamic views."
+ },
+ {
+  "k": "item",
+  "text": "3. When red flags are excluded and neurological function is stable, care centers on posture adjustment, short-term analgesia, and active exercise; a soft collar is not routine and should be reassessed at follow-up."
+ },
+ {
+  "k": "chapter",
+  "text": "Chapter 5  Cervical Radiculopathy"
+ },
+ {
+  "k": "callout",
+  "text": "[Learning objectives] First use the history, strength, reflexes, and sensory distribution to propose the nerve root that may be compressed, then correlate with imaging to confirm the responsible level."
+ },
+ {
+  "k": "fig",
+  "fig": "2-06",
+  "src": "media/image_6.png",
+  "keep": false,
+  "cap": "Figure 2-06 | Spinal nerve root anatomy: the sensory dorsal root (DRG) and the motor ventral root join and then exit through the intervertebral foramen."
+ },
+ {
+  "k": "fig",
+  "fig": "2-07",
+  "src": "media/image_7.jpg",
+  "keep": true,
+  "cap": "Figure 2-07 | Common scapular/upper-back pain regions for the C5–C8 nerve roots (regions may overlap; the pain area alone cannot confirm the level)[R12]."
+ },
+ {
+  "k": "fig",
+  "fig": "2-08",
+  "src": "media/image_8.jpg",
+  "keep": false,
+  "cap": "Figure 2-08 | Spurling test: the head is slightly extended and bent to the side while gentle axial pressure is applied; reproduction of the patient’s usual radiating arm symptoms is positive."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Nerve root",
+    "Corresponding level",
+    "Common scapular pain area (may overlap)",
+    "Typical dermatomal pain or numbness in the arm",
+    "Key muscles / reflex"
+   ],
+   [
+    "C5",
+    "C4–C5",
+    "Upper scapula, upper trapezius region",
+    "Lateral upper arm (deltoid region)",
+    "Deltoid, biceps / biceps reflex"
+   ],
+   [
+    "C6",
+    "C5–C6",
+    "Upper scapula and superomedial angle",
+    "Radial forearm, thumb, and index finger",
+    "Wrist extensors, biceps / brachioradialis reflex"
+   ],
+   [
+    "C7",
+    "C6–C7",
+    "Interscapular region (medial border of the scapula)",
+    "Middle finger (may extend to the dorsal forearm)",
+    "Triceps, wrist flexors / triceps reflex"
+   ],
+   [
+    "C8",
+    "C7–T1",
+    "Lower interscapular region (inferior angle of the scapula)",
+    "Ring finger, little finger, and ulnar forearm",
+    "Finger flexion and grip strength / no specific reflex"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Mnemonic: the C1–C7 roots exit above the vertebra of the same number, so a C5–C6 herniation usually compresses C6; C8 exits at C7–T1. C6 and C7 are the most common.[R03, R04, R12]"
+ },
+ {
+  "k": "callout",
+  "text": "[Clinical pearl: Scapular pain is a clue, but localization still depends on strength, reflexes, and sensation]"
+ },
+ {
+  "k": "p",
+  "text": "Pain around the scapula sometimes precedes arm pain or hand numbness. Pain above the scapula may be seen with C5 or C6, and interscapular pain with C7 or C8 [R12]. Pain location alone cannot identify the compressed root; localize by combining strength, reflexes, and dermatomal distribution. Do not perform the Spurling test if there is acute traumatic instability or suspected spinal cord compression."
+ },
+ {
+  "k": "section",
+  "text": "Chapter 5 · MRI correlation and upper-limb differential diagnosis — Localize clinically before reading the MRI, and distinguish rotator cuff disease, frozen shoulder, elbow disorders, and peripheral nerve lesions"
+ },
+ {
+  "k": "fig",
+  "fig": "2-09",
+  "src": "media/image_9.png",
+  "keep": true,
+  "cap": "Figure 2-09 | Sagittal T2 image showing multilevel degeneration and narrowing of the ventral cerebrospinal fluid space."
+ },
+ {
+  "k": "fig",
+  "fig": "2-10",
+  "src": "media/image_10.png",
+  "keep": true,
+  "cap": "Figure 2-10 | Axial image used to assess the central canal and both intervertebral foramina."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Common differential diagnosis",
+    "Level that may be confused",
+    "Key bedside distinguishing tests"
+   ],
+   [
+    "Rotator cuff / biceps tendinitis",
+    "C5 (lateral upper arm / anterior shoulder pain)",
+    "Pain or weakness with active shoulder elevation, but passive range relatively preserved; bicipital groove tenderness; positive Speed/Yergason and Neer/Hawkins tests"
+   ],
+   [
+    "Frozen shoulder (adhesive capsulitis)",
+    "C5 (deep shoulder stiffness and pain)",
+    "Both active and passive range are limited, especially passive external rotation; no dermatomal numbness in the arm"
+   ],
+   [
+    "Elbow epicondylitis (tennis / golfer’s elbow)",
+    "C6–C7 or C8 (forearm pain)",
+    "Focal tenderness at the lateral or medial epicondyle, pain provoked by resisted wrist extension or flexion, without dermatomal numbness or reduced reflexes"
+   ],
+   [
+    "Carpal tunnel syndrome (CTS)",
+    "C6/C7 (numbness of the first three fingers)",
+    "Night waking with numbness relieved by shaking the hand; positive Phalen/Tinel signs; thenar atrophy is more often seen in advanced disease, and disease is still possible without atrophy"
+   ],
+   [
+    "Cubital tunnel syndrome (CuTS) / double crush",
+    "C8 (ulnar two fingers) or multiple levels",
+    "Worse with elbow flexion; positive Tinel sign at the medial elbow; NCS/EMG may help when the presentation is atypical or double crush is suspected [R04]"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Adapted from [R03, R04]. Electromyography (EMG) may be normal early, in mild disease, or with purely sensory symptoms. Do not delay assessment of progressive weakness while waiting for the test."
+ },
+ {
+  "k": "callout",
+  "text": "[Teaching question: “The arm no longer hurts. Does the patient still need to return early?”]"
+ },
+ {
+  "k": "p",
+  "text": "Scenario: One week ago, right elbow extension strength was 5/5. Today the pain is less, but repeat testing shows only 3/5. First confirm effort and whether pain is interfering, and repeat a complete neurological examination. If new, clear weakness is confirmed, less pain does not mean improvement: assess urgently the same day, arrange imaging, and contact the spine team!"
+ },
+ {
+  "k": "section",
+  "text": "Chapter 5 · Triage decisions, anterior anatomy, and postoperative airway warnings — First exclude progressive weakness and red flags; after anterior surgery, a call for airway help cannot wait"
+ },
+ {
+  "k": "callout",
+  "text": "[Flowchart] Care pathway for cervical radiculopathy (the 4–6 week observation period is only for patients with no red flags and stable neurological function)"
+ },
+ {
+  "k": "item",
+  "text": "1. Urgent triage (check first) (rapid deterioration / paralysis / bowel or bladder change → emergency department; objective progressive weakness / myelopathic signs; → prompt MRI and spine specialist)  →  2. Conservative care if neurologically stable (analgesia, stay active, follow strength; (short-term steroid or block as an option); observe 4–6 weeks to assess response)  →  3. No improvement after 4–6 weeks (arrange MRI to confirm concordance; refer to a spine specialist to discuss surgery; ACDF / TDR / posterior decompression)"
+ },
+ {
+  "k": "fig",
+  "fig": "2-11",
+  "src": "media/image_11.jpg",
+  "keep": true,
+  "cap": "Figure 2-11 | Safe anterior Smith-Robinson anatomical corridor (C5–C6 cross-section): approach the front of the vertebral body medial to the sternocleidomastoid/carotid sheath and lateral to the trachea/esophagus."
+ },
+ {
+  "k": "fig",
+  "fig": "2-12",
+  "src": "media/image_12.png",
+  "keep": true,
+  "cap": "Figure 2-12 | Postoperative lateral radiograph after two-level anterior cervical disc replacement (TDR): used to recognize the two implants and alignment (a single static film cannot prove preserved motion)."
+ },
+ {
+  "k": "bullet",
+  "text": "Key points in assessing disc replacement (TDR): there must be concordant radicular or myelopathic symptoms, and segmental motion, facet degeneration, and stability must be assessed. Instability, kyphosis, severe osteoporosis, OPLL, infection, or tumor are usually contraindications. The approved number of levels and contraindications depend on the labeling of the specific device."
+ },
+ {
+  "k": "bullet",
+  "text": "Common procedure concepts: anterior cervical discectomy and fusion (ACDF) removes the anterior compressive lesion and fuses the segment; TDR preserves segmental motion under suitable conditions; posterior foraminotomy is suitable for a simple lateral soft herniation."
+ },
+ {
+  "k": "callout",
+  "text": "[Emergency airway warning after anterior surgery: When should help be called immediately?]"
+ },
+ {
+  "k": "p",
+  "text": "Hoarseness or swallowing discomfort may occur briefly. But if there is rapid neck swelling, a throat that feels tighter and tighter, rapidly worsening swallowing or voice, stridor, or breathing difficulty, go to the bedside immediately to assess the airway, notify the operating surgeon and anesthesia team at the same time, and activate the hospital emergency airway pathway! Oxygen saturation may be normal early. Do not wait for saturation to fall or for an imaging report before calling for help."
+ },
+ {
+  "k": "chapter",
+  "text": "Chapter 6  Cervical Myelopathy"
+ },
+ {
+  "k": "callout",
+  "text": "[Learning objectives] Recognize cervical myelopathy early from clumsy hands and unsteady walking, and distinguish sensory phenomena from upper motor neuron signs."
+ },
+ {
+  "k": "fig",
+  "fig": "2-13",
+  "src": "media/image_13.png",
+  "keep": false,
+  "cap": "Figure 2-13 | Classic hand tests for cervical myelopathy: (A) finger escape sign, (B) 10-second grip-and-release test (<20 repetitions may suggest abnormality; consider age, sex, and hand disorders), (C) hyperactive pectoralis reflex, (D) inverted radial reflex, (E) Hoffmann sign."
+ },
+ {
+  "k": "fig",
+  "fig": "2-14",
+  "src": "media/image_14.png",
+  "keep": false,
+  "cap": "Figure 2-14 | Upper motor neuron signs: Babinski sign (great toe extends upward and the other toes fan out) and Hoffmann sign (note: a negative Hoffmann sign does not exclude early disease)."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Clinical assessment domain",
+    "Common patient complaints",
+    "Corresponding bedside tests and interpretation notes"
+   ],
+   [
+    "Fine hand movements",
+    "Slower buttoning, crooked handwriting, dropping chopsticks or a bottle cap",
+    "10-second grip-and-release (<20 repetitions suggests abnormality; consider age, sex, and hand joint disease) and the finger escape sign [R05]"
+   ],
+   [
+    "Gait and balance",
+    "Walking as if on cotton, fear of falling on stairs, wide-based gait, frequent tripping",
+    "First watch natural walking; when safe, have someone guard the patient during heel-to-toe tandem gait"
+   ],
+   [
+    "Sensory symptoms and sphincter function",
+    "Glove-like numbness of both hands, electric shock down the back on neck flexion (Lhermitte phenomenon); urinary frequency, urgency, or difficulty voiding",
+    "Lhermitte phenomenon is a sensory symptom; always ask specifically about changes in urination and bowel function"
+   ],
+   [
+    "Upper motor neuron signs",
+    "Stiff, tight legs and cramps",
+    "Hyperreflexia, ankle clonus, Hoffmann, Babinski (a negative Hoffmann sign does not exclude early disease)"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Adapted from [R05, R06]. Important concept: many patients with moderate or severe cervical myelopathy have almost no neck pain. Do not skip cervical assessment because there is no pain."
+ },
+ {
+  "k": "bullet",
+  "text": "Three-minute bedside screen: (1) Ask about the hands: have buttoning, writing, or using chopsticks become clumsy? (2) Watch walking: observe natural gait first, and test tandem gait with a guard when safe. (3) Test reflexes: bilateral Hoffmann, knee/ankle reflexes, clonus, and Babinski."
+ },
+ {
+  "k": "bullet",
+  "text": "Quick distinction, root (LMN) vs cord (UMN): pure radiculopathy shows lower motor neuron signs (unilateral dermatomal pain, reduced reflexes); myelopathy shows upper motor neuron signs below the level of compression (bilateral stiffness, hyperreflexia, clonus, positive pathological reflexes)."
+ },
+ {
+  "k": "section",
+  "text": "Chapter 6 · OPLL and quantifying DCM severity — Imaging interpretation of OPLL and severity assessment of DCM"
+ },
+ {
+  "k": "fig",
+  "fig": "2-15",
+  "src": "media/image_15.png",
+  "keep": false,
+  "cap": "Figure 2-15 | Four-type classification of ossification of the posterior longitudinal ligament (OPLL): (A) localized, (B) segmental, (C) continuous, (D) mixed. Prevalence is high in Taiwan and East Asian populations, and CT is the easiest way to confirm the diagnosis."
+ },
+ {
+  "k": "fig",
+  "fig": "2-16",
+  "src": "media/image_16.png",
+  "keep": false,
+  "cap": "Figure 2-16 | Definition of the K-line (on a neutral lateral radiograph, a line connecting the midpoints of the spinal canal at C2 and C7): if the OPLL mass does not cross the line, the K-line is (+); if it crosses posteriorly, the K-line is (−) (in the latter, posterior shift of the cord after decompression alone may be insufficient).[R07]"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "mJOA severity grade (maximum 18)",
+    "Score range",
+    "Management suggested by AO Spine / CSRS guidelines"
+   ],
+   [
+    "Mild DCM",
+    "15–17",
+    "Surgery may be offered, or supervised structured rehabilitation plus close follow-up; surgery is recommended if neurological function worsens, and should also be considered if there is no improvement"
+   ],
+   [
+    "Moderate DCM",
+    "12–14",
+    "Surgical decompression is strongly recommended to stop further irreversible neurological decline and to allow recovery"
+   ],
+   [
+    "Severe DCM",
+    "≤ 11",
+    "Early surgical decompression is strongly recommended to avoid long-term disability or becoming bedridden"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "The mJOA has four domains: upper-limb motor (5), lower-limb motor (7), upper-limb sensory (3), and sphincter function (3). It quantifies functional severity; the surgical approach must separately integrate imaging assessment [R06]."
+ },
+ {
+  "k": "callout",
+  "text": "[What if imaging already shows cord compression, but clinical myelopathy has not yet appeared?]"
+ },
+ {
+  "k": "p",
+  "text": "If there are no radicular symptoms or signs, prophylactic surgery is usually not recommended; counsel about falls and warning signs of worsening, and follow regularly. If clinical radiculopathy is also present, the risk of progression to myelopathy is higher, and surgery or close follow-up with structured rehabilitation can be discussed with the patient.[R06]"
+ },
+ {
+  "k": "callout",
+  "text": "[Do not rely on a single measure before interpreting OPLL and choosing an approach]"
+ },
+ {
+  "k": "p",
+  "text": "Besides K-line (+) / (−), assessment of OPLL should also review the proportion of the canal occupied by ossification, the number of compressed levels, overall cervical alignment, and segmental stability [R07]. OPLL is easily missed on plain radiographs; on CT it appears as a clear high-density mass behind the vertebral bodies."
+ },
+ {
+  "k": "section",
+  "text": "Chapter 6 · Choice of decompression and safety counseling — The surgical goal is to stop deterioration and decompress: anterior surgery, laminoplasty, and posterior decompression and fusion"
+ },
+ {
+  "k": "fig",
+  "fig": "2-17",
+  "src": "media/image_17.png",
+  "keep": true,
+  "cap": "Figure 2-17 | Chang Gung case comparison (C3 laminectomy with C4–C6 open-door laminoplasty): (A) preoperative T2 MRI shows multilevel cord compression; (B) postoperative lateral radiograph shows parallel miniplate fixation; (C) postoperative axial CT marks the open side (plate) and the hinge side, with marked enlargement of the canal."
+ },
+ {
+  "k": "fig",
+  "fig": "2-18",
+  "src": "media/image_18.png",
+  "keep": false,
+  "cap": "Figure 2-18 | Axial concept of posterior open-door laminoplasty: one side is opened as the open side (held open with a miniplate), and the opposite side is preserved as the hinge, enlarging the canal for indirect cord decompression."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Common decompression procedures",
+    "Main indications (introductory principles)",
+    "Features and considerations"
+   ],
+   [
+    "Anterior decompression and fusion (ACDF / corpectomy)",
+    "Disease at 1–2 levels, marked anterior compression, or cervical kyphosis",
+    "Directly removes the anterior compressive lesion and corrects local kyphosis"
+   ],
+   [
+    "Posterior laminoplasty",
+    "Multilevel compression at ≥3 levels, preserved cervical lordosis, no marked instability or severe neck pain",
+    "Enlarges the canal, preserves some cervical motion, and does not require fusion"
+   ],
+   [
+    "Posterior decompression and instrumented fusion (PDF)",
+    "Multilevel compression with segmental instability, kyphosis/malalignment, or marked axial neck pain",
+    "Laminectomy combined with lateral mass or pedicle screw fixation, addressing decompression and preventing postoperative kyphosis"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Adapted from [R06, R07, R13]. The primary surgical goal is to stop neurological deterioration. A single-level T2 hyperintensity has limited prognostic value; multilevel T2 hyperintensity, or T2 hyperintensity combined with T1 hypointensity, is more associated with poorer recovery [R13]."
+ },
+ {
+  "k": "callout",
+  "text": "[Safety warning: Prevent falls, avoid forceful neck manipulation, and go to the emergency department immediately if weakness follows a fall!]"
+ },
+ {
+  "k": "p",
+  "text": "Patients known to have cervical stenosis or cord compression should prevent falls and avoid forceful neck massage or manipulation while waiting for surgery or during follow-up. Even a minor extension injury can trigger central cord syndrome (arm weakness greater than leg weakness). If new limb weakness appears after a fall, seek emergency assessment immediately![R06]"
+ },
+ {
+  "k": "callout",
+  "text": "[Chapter 6 key points]"
+ },
+ {
+  "k": "item",
+  "text": "1. If the hands are clumsy, walking is unsteady, and reflexes are brisk, suspect cervical myelopathy even without neck pain; Lhermitte is a sensory phenomenon."
+ },
+ {
+  "k": "item",
+  "text": "2. Quantify function with the mJOA (surgery is recommended for moderate or severe disease, ≤14; surgery should also be considered for mild disease that worsens or does not improve); asymptomatic compression is triaged by whether radiculopathy is present."
+ },
+ {
+  "k": "item",
+  "text": "3. Choose anterior surgery, laminoplasty, or posterior decompression and instrumented fusion (PDF) according to the number of compressed levels, the K-line, stability, and alignment."
+ },
+ {
+  "k": "callout",
+  "text": "Unit 2 · References and post-chapter self-check — Evidence references and bedside learning questions"
+ },
+ {
+  "k": "ref",
+  "text": "[R01] AAOS OrthoInfo — Neck Pain: assessment of axial neck pain, red flags, and principles of conservative treatment."
+ },
+ {
+  "k": "ref",
+  "text": "[R02] AAOS OrthoInfo — Cervical Spondylosis: imaging of cervical degeneration and the concept of active rehabilitation."
+ },
+ {
+  "k": "ref",
+  "text": "[R03] AAOS OrthoInfo — Cervical Radiculopathy: localizing and managing nerve root symptoms."
+ },
+ {
+  "k": "ref",
+  "text": "[R04] Childress MA & Becker BA, Am Fam Physician (2016) — Nonoperative Management of Cervical Radiculopathy."
+ },
+ {
+  "k": "ref",
+  "text": "[R05] AAOS OrthoInfo — Cervical Spondylotic Myelopathy; age- and sex-specific reference values for the 10-second grip-and-release test (PMID 31306894); diagnostic value of Hoffmann’s sign (PMID 29668564)."
+ },
+ {
+  "k": "ref",
+  "text": "[R06] Fehlings MG et al., Global Spine J (2017) — AO Spine / CSRS guideline for degenerative cervical myelopathy."
+ },
+ {
+  "k": "ref",
+  "text": "[R07] Fujiyoshi T et al., Spine (2008) — original definition of the K-line and surgical decision-making in OPLL."
+ },
+ {
+  "k": "ref",
+  "text": "[R08] ACR Acute Spinal Trauma (initial imaging of adult blunt trauma) & NICE NG41 (recommendations 1.5.6–1.5.7); ACR Cervical Neck Pain / Radiculopathy."
+ },
+ {
+  "k": "ref",
+  "text": "[R09] Tang JA et al., Spine (2012) — cervical sagittal alignment, cSVA and T1 slope; meta-analysis of asymptomatic lordosis."
+ },
+ {
+  "k": "ref",
+  "text": "[R10a] McGregor’s line and basilar invagination (Complications in Occipitocervical Surgery)."
+ },
+ {
+  "k": "ref",
+  "text": "[R10b] Rheumatoid Arthritis in the Cervical Spine: clinical use of ADI and PADI in adults."
+ },
+ {
+  "k": "ref",
+  "text": "[R11] Suzuki A et al., Clin Spine Surg (2017); 30:E547–E553 — a four-grade MRI classification system for cervical disc degeneration."
+ },
+ {
+  "k": "ref",
+  "text": "[R12] Tanaka N et al., Spine (2006) & Carmichael JP et al., NASSJ (2025) — scapular pain distribution of cervical nerve roots."
+ },
+ {
+  "k": "ref",
+  "text": "[R13] AO Spine Clinical Practice Recommendations (2025) — MRI signal change in the cervical cord and prognosis."
+ },
+ {
+  "k": "callout",
+  "text": "[Post-chapter bedside self-check (learner practice)]"
+ },
+ {
+  "k": "item",
+  "text": "1. In the emergency department, an adult has neck pain after a motor vehicle crash. Why can the first step not follow the ordinary outpatient pathway of ordering X-rays or flexion-extension views?"
+ },
+ {
+  "k": "item",
+  "text": "2. If right elbow extension was 5/5 one week ago, and today the arm no longer hurts but strength has fallen to 3/5, should the patient continue observation for 4–6 weeks, or be assessed and the spine team contacted the same day?"
+ },
+ {
+  "k": "item",
+  "text": "3. In a patient with suspected C5 radiculopathy and shoulder pain, how can rotator cuff disease be distinguished from frozen shoulder at the bedside within 1 minute?"
+ },
+ {
+  "k": "item",
+  "text": "4. On call after anterior cervical surgery, a patient develops neck swelling and rapidly worsening swallowing, but oxygen saturation is still 99%. Should you wait for saturation to fall, obtain an X-ray first, or start emergency airway management immediately?"
+ },
+ {
+  "k": "item",
+  "text": "5. A 68-year-old patient has no neck pain, but buttoning has slowed and walking feels like stepping on cotton. What three bedside tests must you do?"
+ }
+]

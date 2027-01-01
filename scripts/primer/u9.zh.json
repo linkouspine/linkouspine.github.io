@@ -1,0 +1,974 @@
+[
+ {
+  "k": "chapter",
+  "text": "第 25 章 微創手術的原理與選擇"
+ },
+ {
+  "k": "goal",
+  "text": "學習目標：理解微創改變的是「怎麼進去」，不是「要解決什麼」。"
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image1.png",
+    "fig": "9-01",
+    "keep": true
+   }
+  ],
+  "caps": [
+   "圖 9-01  同一個椎間盤突出（紅色），三種進入方式。病人俯臥，背側朝上；示意圖，未依實際比例。"
+  ]
+ },
+ {
+  "k": "point",
+  "text": "目標相同｜和開放手術一樣，要完成足夠的減壓、穩定或融合。 [R01]"
+ },
+ {
+  "k": "point",
+  "text": "改變的部分｜傷口較小，把肌肉撐開而不是切開或大範圍剝離。 [R01]"
+ },
+ {
+  "k": "point",
+  "text": "可能的好處｜出血較少、術後疼痛較輕、住院較短、較早下床。 [R01,R09]"
+ },
+ {
+  "k": "point",
+  "text": "要付出的代價｜器材較貴、學習曲線長； [R02] 視野較小，也更依賴影像定位。"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "證據怎麼說",
+   "▸ 荷蘭多中心隨機試驗：經椎間孔內視鏡與開放式顯微椎間盤切除相比，術後 12 個月腿痛的改善不劣於開放手術；兩組差異小，未必有臨床意義。 [R09]"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "記住這句",
+   "▸ 小傷口不等於小手術，也不等於小風險。"
+  ]
+ },
+ {
+  "k": "crumb",
+  "text": "第 25 章｜ 微創手術的原理與選擇"
+ },
+ {
+  "k": "p",
+  "text": "先確定問題，再選擇方法"
+ },
+ {
+  "k": "p",
+  "text": "微創手術的適應症與開放手術相同；先決定要不要開，再決定怎麼開。"
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image2.png",
+    "fig": "9-02A",
+    "keep": false
+   },
+   {
+    "src": "media/image3.png",
+    "fig": "9-02B",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "圖 9-02A  矢狀 T2 MRI：黃線是右圖的切面位置，在 L3–4。",
+   "圖 9-02B  軸位：右側（畫面左側）椎間盤突出，壓迫右側 L4 神經根，與病人的右腿坐骨神經痛相符。"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "決定前的四個問題",
+   "1. 症狀、神經檢查與影像對得上嗎？",
+   "2. 適當的非手術治療試過了嗎？有沒有急症警訊？",
+   "3. 目標是減壓、固定，還是融合？",
+   "4. 這個病灶，用微創能不能安全地處理完整？"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "較適合討論微創",
+    "較需要考慮其他方式"
+   ],
+   [
+    "單一節段、位置明確",
+    "多節段或複雜的突出 [R02]"
+   ],
+   [
+    "症狀與影像一致",
+    "疼痛來源不清楚 [R01]"
+   ],
+   [
+    "脊椎穩定",
+    "明顯不穩定或嚴重變形"
+   ],
+   [
+    "第一次手術、解剖清楚",
+    "再次手術、嚴重沾黏"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "RED FLAGS｜不要為了等微創而延誤",
+   "▸ 懷疑馬尾症候群：立即安排緊急 MRI；確診後儘快減壓，建議 48 小時內，最好 24 小時內。 [R15]",
+   "▸ 進行性無力：立即通知脊椎團隊評估。"
+  ]
+ },
+ {
+  "k": "crumb",
+  "text": "第 25 章 ｜ 微創手術的原理與選擇"
+ },
+ {
+  "k": "p",
+  "text": "工具不同，治療目標相同"
+ },
+ {
+  "k": "p",
+  "text": "先問「要解決什麼」，再問「用什麼看、從哪裡進」。"
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image4.png",
+    "fig": "9-03",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "圖 9-03  脊椎內視鏡手術（UBE）的實際場景：一手持鏡、一手操作器械，醫師看著螢幕手術。後方是影像主機，右側是包覆無菌套的 C 臂 X 光機。"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "工具",
+    "怎麼看",
+    "特點"
+   ],
+   [
+    "顯微鏡＋管狀通道",
+    "從體外往下看",
+    "立體視野，可雙手操作"
+   ],
+   [
+    "內視鏡",
+    "鏡頭在體內",
+    "近距離放大，持續沖水"
+   ],
+   [
+    "經皮螺釘",
+    "靠 X 光或導航定位",
+    "用於固定，本身不解除神經壓迫"
+   ]
+  ]
+ },
+ {
+  "k": "point",
+  "text": "輻射防護｜微創常需要術中透視：穿戴防護、保持距離、減少曝露時間。"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "本章記住",
+   "1. 微創描述的是進入方式，不是治療目的。",
+   "2. 適應症先於工具。",
+   "3. 無法安全完成時，改變策略是正確的決定。"
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "第 26 章  脊椎內視鏡入門"
+ },
+ {
+  "k": "goal",
+  "text": "學習目標：分清楚入路、通道與處置。"
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image5.png",
+    "fig": "9-04",
+    "keep": true
+   }
+  ],
+  "caps": [
+   "圖 9-04  兩種常用入路。左：從後外側經椎間孔進入。右：從後方經椎板之間、穿過黃韌帶進入椎管。病人俯臥，背側朝上；示意圖，未依實際比例。"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "入路",
+    "從哪裡進",
+    "常用來處理"
+   ],
+   [
+    "經椎間孔 Transforaminal",
+    "後外側，經椎間孔",
+    "椎間孔、極外側與部分旁中央突出 [R05]"
+   ],
+   [
+    "椎板間 Interlaminar",
+    "後方，經椎板之間",
+    "椎管內突出、側隱窩狹窄； [R04] L5–S1 常用 [R16]"
+   ]
+  ]
+ },
+ {
+  "k": "point",
+  "text": "兩條神經根｜以 L4–5 為例：出口根（Exiting nerve root）是 L4，從這一節的椎間孔離開；走行根（Traversing nerve root）是 L5，往下一節才離開。"
+ },
+ {
+  "k": "point",
+  "text": "安全三角 Kambin’s triangle｜經椎間孔入路的進入區，位在出口根下方。 [R04,R05]"
+ },
+ {
+  "k": "point",
+  "text": "為什麼 L5–S1 不同｜椎間孔較窄、椎板間隙較寬； [R10] 髂骨較高時，側方路徑也會被擋住。 [R16]"
+ },
+ {
+  "k": "point",
+  "text": "怎麼選｜看突出的位置與移位方向、椎間孔大小、髂骨高度，以及醫師的經驗。 [R10]"
+ },
+ {
+  "k": "crumb",
+  "text": "第 26 章｜ 脊椎內視鏡入門"
+ },
+ {
+  "k": "p",
+  "text": "內視鏡視野：先找地標"
+ },
+ {
+  "k": "p",
+  "text": "畫面放得很大，卻只看得到局部。先定方向，再認構造。"
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image6.png",
+    "fig": "9-05A",
+    "keep": false
+   },
+   {
+    "src": "media/image7.png",
+    "fig": "9-05B",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "圖 9-05A  ① 硬膜囊，表面有細小血管；② 咬骨鉗，正在硬膜囊上方操作。",
+   "圖 9-05B  另一病人，L4–5 椎板切開與椎間盤切除：中央橫向的淡粉色構造為減壓後的神經。"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "看影片時，依序找",
+   "1. 方向：哪邊是頭側？哪邊是內側？",
+   "2. 骨頭：椎板、關節突或椎弓根在哪裡？",
+   "3. 神經：硬膜囊與神經根在哪裡？",
+   "4. 病灶：突出的椎間盤或增厚的黃韌帶在哪裡？",
+   "5. 結束：神經鬆開了嗎？還有沒有出血？"
+  ]
+ },
+ {
+  "k": "point",
+  "text": "回到術前影像｜不斷對照 MRI 與術中 X 光，確認節段與左右側。 [R05]"
+ },
+ {
+  "k": "point",
+  "text": "沖水的作用｜持續沖洗讓視野清楚；但水壓過高有風險，見第 28 章。"
+ },
+ {
+  "k": "crumb",
+  "text": "第 26 章 ｜ 脊椎內視鏡入門"
+ },
+ {
+  "k": "p",
+  "text": "單通道與雙通道"
+ },
+ {
+  "k": "p",
+  "text": "通道數是「配置」，和入路、處置是不同的資訊。"
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image8.png",
+    "fig": "9-06",
+    "keep": true
+   }
+  ],
+  "caps": [
+   "圖 9-06  左：鏡頭與器械共用一個通道。右：鏡頭與器械從兩個小孔進入，在體內會合。矢狀切面示意圖，未依實際比例。"
+  ]
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image9.png",
+    "fig": "9-07",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "圖 9-07  雙通道手術的體表：下方為鏡頭，上方為器械，各走一個小切口。"
+  ]
+ },
+ {
+  "k": "point",
+  "text": "單通道 Uniportal｜又稱全內視鏡（full-endoscopic），器械走鏡頭內的工作通道。 [R04]"
+ },
+ {
+  "k": "point",
+  "text": "雙通道 Biportal／UBE｜可以使用一般骨科脊椎手術器械，兩手分開操作。 [R17]"
+ },
+ {
+  "k": "point",
+  "text": "只寫「UBE」不完整｜它只說明通道配置，還要寫部位、入路與處置。 [R06]"
+ },
+ {
+  "k": "crumb",
+  "text": "第 26 章 ｜ 脊椎內視鏡入門"
+ },
+ {
+  "k": "p",
+  "text": "看到縮寫，拆成四個問題"
+ },
+ {
+  "k": "p",
+  "text": "從哪裡進、用什麼看、哪個部位、做什麼。"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "T",
+    "E",
+    "L",
+    "D"
+   ],
+   [
+    "從哪裡進？\n經椎間孔",
+    "用什麼看？\n內視鏡",
+    "哪個部位？\n腰椎",
+    "做什麼？\n椎間盤切除"
+   ]
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "縮寫",
+    "英文",
+    "意思"
+   ],
+   [
+    "TELD",
+    "Transforaminal endoscopic lumbar discectomy",
+    "經椎間孔內視鏡腰椎椎間盤切除"
+   ],
+   [
+    "IELD",
+    "Interlaminar endoscopic lumbar discectomy",
+    "椎板間內視鏡腰椎椎間盤切除"
+   ],
+   [
+    "TELF",
+    "Transforaminal endoscopic lumbar foraminotomy",
+    "經椎間孔內視鏡腰椎椎間孔擴大"
+   ],
+   [
+    "IE-LRD",
+    "Interlaminar endoscopic lateral recess decompression",
+    "椎板間內視鏡側隱窩減壓"
+   ],
+   [
+    "LE-ULBD",
+    "Lumbar endoscopic unilateral laminotomy for bilateral decompression",
+    "腰椎內視鏡單側椎板切開、雙側減壓"
+   ],
+   [
+    "PECF",
+    "Posterior endoscopic cervical foraminotomy",
+    "後側內視鏡頸椎椎間孔擴大"
+   ]
+  ]
+ },
+ {
+  "k": "point",
+  "text": "適用範圍｜這套 2020 年 AO Spine 命名是為單通道全內視鏡訂的； [R04] 雙通道如何納入仍在討論，請以手術紀錄的完整描述為準。 [R06]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "本章記住",
+   "1. 經椎間孔、椎板間是入路。",
+   "2. 單通道、雙通道是配置。",
+   "3. 切除、擴大、減壓、融合才是處置。"
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "第 27 章  內視鏡脊椎融合 Endo-LIF"
+ },
+ {
+  "k": "goal",
+  "text": "學習目標：理解 Endo-LIF 是「用內視鏡完成椎體間融合」，目標和傳統融合相同。"
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image10.png",
+    "fig": "9-08",
+    "keep": true
+   }
+  ],
+  "caps": [
+   "圖 9-08  兩種常見路徑。左：經 Kambin 三角進入椎間盤。右：由後方切除部分椎板與關節突後進入。病人俯臥，背側朝上；示意圖，未依實際比例。"
+  ]
+ },
+ {
+  "k": "point",
+  "text": "Endo-LIF 是什麼｜Endoscopic lumbar interbody fusion：在內視鏡下清除椎間盤、植骨並放入 cage，再用螺釘固定。 [R18]"
+ },
+ {
+  "k": "point",
+  "text": "名稱是總稱｜文獻中的 Endo-TLIF、BE-TLIF／UBE-TLIF、ULIF 都屬此類，差別在入路與通道數。 [R19]"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "路徑",
+    "關節突",
+    "神經如何鬆開",
+    "要注意"
+   ],
+   [
+    "經 Kambin 三角",
+    "大多保留",
+    "以撐高椎間隙為主（間接減壓）",
+    "嚴重骨性狹窄要另外減壓；小心出口根 [R20]"
+   ],
+   [
+    "後方／後外側",
+    "切除一部分",
+    "直接磨除骨頭與黃韌帶",
+    "可處理椎管狹窄；技術要求高 [R20,R21]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "先問：真的需要融合嗎？",
+   "▸ 只有神經壓迫、沒有不穩定時，通常先考慮單純減壓。",
+   "▸ 適合討論：單節段、低度滑脫（第 1–2 級）或不穩定，合併坐骨神經痛或間歇性跛行。 [R21]",
+   "▸ 證據較少：高度滑脫、多節段、再次手術、感染或腫瘤，多數研究未納入。 [R18,R21]"
+  ]
+ },
+ {
+  "k": "crumb",
+  "text": "第 27 章 ｜ 內視鏡脊椎融合 Endo-LIF"
+ },
+ {
+  "k": "p",
+  "text": "四個步驟，和傳統融合一樣"
+ },
+ {
+  "k": "p",
+  "text": "改變的是傷口與視野；該做的步驟一個都不能少。"
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image11.png",
+    "fig": "9-09",
+    "keep": true
+   }
+  ],
+  "caps": [
+   "圖 9-09  常見順序（以雙通道後方路徑為例）。藍綠色為鏡頭，橘色為器械，黃色為出口根，紅色虛線為要處理的範圍。側面示意圖，左為頭側，未依實際比例。"
+  ]
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image12.png",
+    "fig": "9-10",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "圖 9-10  內視鏡下置入 cage：灰黑色為 cage，中央填滿植骨。"
+  ]
+ },
+ {
+  "k": "point",
+  "text": "終板是關鍵｜軟骨要刮乾淨，骨頭才長得過去；骨性終板不能刮破，否則 cage 容易下沉。 [R18]"
+ },
+ {
+  "k": "point",
+  "text": "植骨來源｜常用減壓時取下的自體骨，再加上骨替代物。 [R21]"
+ },
+ {
+  "k": "point",
+  "text": "螺釘的角色｜維持穩定，等骨頭長牢；螺釘本身不等於融合。 [R03]"
+ },
+ {
+  "k": "crumb",
+  "text": "第 27 章 ｜ 內視鏡脊椎融合 Endo-LIF"
+ },
+ {
+  "k": "p",
+  "text": "效果與風險：恢復較快，長期相近"
+ },
+ {
+  "k": "p",
+  "text": "好處主要在術後早期；融合成功與否，要等時間和影像證明。"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "比較",
+    "Endo-LIF 與微創或開放融合相比"
+   ],
+   [
+    "出血、住院",
+    "出血較少，住院約短 2–3 天 [R18]"
+   ],
+   [
+    "早期背痛",
+    "較輕，但差距未達臨床有感的程度 [R18]"
+   ],
+   [
+    "手術時間",
+    "較長：比微創約多 31 分鐘，比開放約多 68 分鐘 [R18]"
+   ],
+   [
+    "融合率、併發症",
+    "目前沒有顯著差異 [R18]"
+   ],
+   [
+    "單通道與雙通道",
+    "症狀改善相近；雙通道手術時間較短 [R22]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "證據怎麼說",
+   "▸ 27 篇研究的統合分析中只有 1 篇隨機試驗，其餘多為回溯研究，結論要保守看待。 [R18]",
+   "▸ 隨機試驗（102 人，單節段滑脫）：18 個月時，Endo-TLIF 與 MIS-TLIF 融合率相近。 [R23]",
+   "▸ BE-TLIF 與 OLIF 24 個月融合率為 93.3% 與 91.2%；BE-TLIF 出血較少，OLIF 手術較快、前凸恢復較好。 [R21]"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "要特別留意",
+    "為什麼、怎麼看"
+   ],
+   [
+    "cage 下沉或移位",
+    "終板受損或骨質差時要小心；追蹤 X 光比較高度與位置"
+   ],
+   [
+    "出口根刺激",
+    "經 Kambin 三角時風險較高 [R20]；表現為新的腿部灼熱或麻痛"
+   ],
+   [
+    "硬膜破損",
+    "減壓與放 cage 時都可能發生；處理見第 28 章"
+   ],
+   [
+    "不癒合",
+    "持續背痛、螺釘鬆動時要想到；必要時安排 CT"
+   ]
+  ]
+ },
+ {
+  "k": "point",
+  "text": "學習曲線更長｜約 19 至 40 多例才達熟練；手術時間先進步，安全性較晚才穩定。 [R19] 應先熟練內視鏡減壓，再學融合。"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "本章記住",
+   "1. Endo-LIF 改變的是進入方式，融合的原則不變。",
+   "2. 先確認需要融合，再選路徑。",
+   "3. 終板處理好、植骨足夠，才有機會長牢。"
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "第 28 章  安全、照護與學習重點"
+ },
+ {
+  "k": "goal",
+  "text": "學習目標：知道哪裡會出錯，以及術後要看什麼。"
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image13.png",
+    "fig": "9-11",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "圖 9-11  雙通道手術的術中 X 光（前後位）：鏡頭與器械的尖端在 L4–5 目標處會合。動手前先用影像確認節段。"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "時間",
+    "確認什麼"
+   ],
+   [
+    "術前",
+    "病人、節段、左右側、影像、抗凝血藥"
+   ],
+   [
+    "定位時",
+    "用 X 光確認節段，和術前影像比對，並存檔"
+   ],
+   [
+    "術中",
+    "視野清楚、辨認神經、注意沖洗水壓與出血"
+   ],
+   [
+    "結束前",
+    "減壓足夠、確實止血、器械完整"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "三個要特別記得的併發症"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "硬膜破損",
+    "硬膜外血腫",
+    "NS irrigation相關神經症狀"
+   ],
+   [
+    "• 常見的術中併發症之一。 [R08]\n• 表現：姿勢性頭痛、傷口滲出清澈液體。\n• 術中發現時，儘快結束沖洗並決定如何修補。",
+    "• 沖洗水壓會暫時蓋住出血點。 [R17]\n• 雙通道減壓後需再手術清除者，回溯研究報告約 2–8%。 [R12,R13]\n• 表現：劇痛、新的無力或麻木。",
+    "• 頸痛、頭痛、躁動，嚴重時抽搐。\n• 單一醫院報告抽搐發生率 0.52%，約半數合併硬膜破損。 [R11]\n• 處理：立即停止NS沖洗，通知麻醉科。"
+   ]
+  ]
+ },
+ {
+  "k": "point",
+  "text": "其他併發症｜暫時性神經症狀、感覺異常、感染、椎間盤殘留或復發。 [R02,R08]"
+ },
+ {
+  "k": "point",
+  "text": "最怕的錯誤｜做錯節段或做錯邊。暫停核對時，請把影像一起放上螢幕。"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "RED FLAGS｜術中或術後出現就要停下來想",
+   "▸ 沖洗中出現血壓上升、心跳變快、頸部僵硬或抽搐。",
+   "▸ 術後新的無力、會陰麻木、尿滯留或失禁：立即評估並安排緊急 MRI。 [R07,R15]"
+  ]
+ },
+ {
+  "k": "crumb",
+  "text": "第 28 章 ｜ 安全、照護與學習重點"
+ },
+ {
+  "k": "p",
+  "text": "傷口小，也要完整追蹤"
+ },
+ {
+  "k": "p",
+  "text": "成效看症狀與功能，不看傷口長度。"
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image14.png",
+    "fig": "9-12",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "圖 9-12  單通道內視鏡椎間盤切除術後傷口，長度不到 1 公分（尺上每小格 1 mm）。"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "術後檢查",
+    "要問、要看"
+   ],
+   [
+    "腿痛",
+    "比術前好？一樣？還是換了位置？"
+   ],
+   [
+    "肌力與感覺",
+    "和術前逐項比較"
+   ],
+   [
+    "新的灼熱或麻痛",
+    "可能是神經根受刺激，要記錄並追蹤 [R05,R08]"
+   ],
+   [
+    "頭痛、頸痛",
+    "想到硬膜破損或沖洗相關的壓力變化 [R11]"
+   ],
+   [
+    "解尿與行走",
+    "返家前要能自行解尿、安全步行"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "症狀沒有改善時，依序想",
+   "1. 減壓是否足夠？有沒有殘留碎片？",
+   "2. 節段或診斷是否正確？",
+   "3. 有沒有血腫、感染或復發？",
+   "4. 是不是神經恢復需要時間？"
+  ]
+ },
+ {
+  "k": "point",
+  "text": "恢復安排｜單純減壓後鼓勵走路並逐步增加活動； [R07] 融合後骨頭要數個月才長牢，限制較多。 [R03]"
+ },
+ {
+  "k": "point",
+  "text": "當天出院｜病人要能說出警訊與聯絡方式，才可以離開。"
+ },
+ {
+  "k": "crumb",
+  "text": "第 28 章｜ 安全、照護與學習重點"
+ },
+ {
+  "k": "p",
+  "text": "住院醫師的學習階梯"
+ },
+ {
+  "k": "p",
+  "text": "先看懂，再動手；先監督，再獨立。"
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image15.png",
+    "fig": "9-13",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "圖 9-13  術者看著螢幕操作，雙手與視線方向不同；這種手眼協調需要先在模型上練習。"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "階段",
+    "學會什麼",
+    "怎麼確認"
+   ],
+   [
+    "1 看懂問題",
+    "說出症狀、病灶與手術目標",
+    "術前討論時能自己報告"
+   ],
+   [
+    "2 看懂畫面",
+    "指出骨性地標、神經與病灶",
+    "看影片時能說出方向"
+   ],
+   [
+    "3 模擬練習",
+    "持鏡、三角定位、器械配合",
+    "模型或大體訓練"
+   ],
+   [
+    "4 監督下操作",
+    "由簡單步驟開始",
+    "指導醫師在場並回饋"
+   ],
+   [
+    "5 追蹤結果",
+    "比較術前術後功能與併發症",
+    "定期檢討自己的病例"
+   ]
+  ]
+ },
+ {
+  "k": "point",
+  "text": "學習曲線是真的｜統合分析估計，約 20 例可跨過大部分的學習曲線，約 60 例才接近穩定。 [R14]"
+ },
+ {
+  "k": "point",
+  "text": "也要會開放手術｜遇到出血、硬膜破損或視野不清時，要有能力安全地改變做法。"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "報告病例的一句話（虛構範例）",
+   "▸ 「L4–5 左側旁中央突出，壓迫左 L5 神經根，做 IELD；術後腿痛改善，大拇趾背屈由 4 分進步到 5 分。」"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "本章記住",
+   "1. 病灶、入路與處置要一致。",
+   "2. 頭痛、抽搐、新的無力，都要立即處理。",
+   "3. 成效看症狀與功能，不看傷口長度。"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "第九單元 ｜ 參考文獻"
+ },
+ {
+  "k": "refhead",
+  "text": "參考文獻（References）"
+ },
+ {
+  "k": "p",
+  "text": "文內上標編號對應下列來源；查閱日期 2026-12-25 至 12-26。"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "[R01]",
+    "AAOS OrthoInfo. Minimally Invasive Spine Surgery. orthoinfo.org"
+   ],
+   [
+    "[R02]",
+    "AAOS OrthoInfo. Endoscopic Diskectomy. orthoinfo.org"
+   ],
+   [
+    "[R03]",
+    "AAOS OrthoInfo. Spinal Fusion. orthoinfo.org"
+   ],
+   [
+    "[R04]",
+    "Hofstetter CP, et al. AOSpine Consensus Paper on Nomenclature for Working-Channel Endoscopic Spinal Procedures. Global Spine J. 2020;10(2 Suppl):111S–121S. doi:10.1177/2192568219887364"
+   ],
+   [
+    "[R05]",
+    "AO Surgery Reference. Transforaminal endoscopic lumbar discectomy. surgeryreference.aofoundation.org"
+   ],
+   [
+    "[R06]",
+    "Kim JS, Kotheeranurak V, Heo DH, Taha MM. Nomenclature: a call for consensus. AO Spine Blog, 2026-11-06（倡議文章，非定稿共識）"
+   ],
+   [
+    "[R07]",
+    "Cambridge University Hospitals. Post-operative recovery following lumbar decompression surgery. cuh.nhs.uk"
+   ],
+   [
+    "[R08]",
+    "Compagnone D, et al. Complications in endoscopic spine surgery: a systematic review. Eur Spine J. 2024;33(2):401–408. doi:10.1007/s00586-023-07891-2"
+   ],
+   [
+    "[R09]",
+    "Gadjradj PS, et al. Full endoscopic versus open discectomy for sciatica: randomised controlled non-inferiority trial. BMJ. 2022;376:e065846. doi:10.1136/bmj-2021-065846"
+   ],
+   [
+    "[R10]",
+    "Choi KC, et al. Percutaneous endoscopic lumbar discectomy for L5-S1 disc herniation: transforaminal versus interlaminar approach. Pain Physician. 2013;16(6):547–556. PMID 24284840"
+   ],
+   [
+    "[R11]",
+    "Zhang Y, et al. Clinical features and management of seizure after percutaneous endoscopic spine surgery. World Neurosurg. 2022;167:e891–e903. doi:10.1016/j.wneu.2022.08.104"
+   ],
+   [
+    "[R12]",
+    "Ahn DK, et al. Postoperative spinal epidural hematoma in a biportal endoscopic spine surgery. Medicine. 2021;100(6):e24685. doi:10.1097/MD.0000000000024685"
+   ],
+   [
+    "[R13]",
+    "Kim JE, et al. Risk factors of postoperative spinal epidural hematoma after biportal endoscopic spinal surgery. World Neurosurg. 2019;129:e324–e329. doi:10.1016/j.wneu.2019.05.141"
+   ],
+   [
+    "[R14]",
+    "Koh CH, et al. Learning curve of endoscopic lumbar discectomy: a systematic review and meta-analysis. Global Spine J. 2025;15(2):1435–1444. doi:10.1177/21925682241289901"
+   ],
+   [
+    "[R15]",
+    "Vaishya S, et al. Cauda equina, conus medullaris and syndromes mimicking sciatic pain: WFNS spine committee recommendations. World Neurosurg X. 2024;22:100274. doi:10.1016/j.wnsx.2024.100274"
+   ],
+   [
+    "[R16]",
+    "Krzok G. Transpedicular endoscopic surgery for highly downmigrated L5-S1 disc herniation. Case Rep Med. 2019;2019:5724342. doi:10.1155/2019/5724342"
+   ],
+   [
+    "[R17]",
+    "Park DK, et al. Unilateral biportal endoscopy for lumbar spinal stenosis and lumbar disc herniation. JBJS Essent Surg Tech. 2023;13(2). doi:10.2106/JBJS.ST.22.00020"
+   ],
+   [
+    "[R18]",
+    "Relvas-Silva M, et al. Is endoscopic technique an effective and safe alternative for lumbar interbody fusion? A systematic review and meta-analysis. EFORT Open Rev. 2024;9(6):536–555. doi:10.1530/EOR-23-0167"
+   ],
+   [
+    "[R19]",
+    "Egu C, et al. How many cases to proficiency? A systematic review of the learning curve in endoscopic lumbar interbody fusion. Eur Spine J. 2026. doi:10.1007/s00586-026-10056-6"
+   ],
+   [
+    "[R20]",
+    "Nakajima Y, et al. Full-endoscopic posterior lumbar interbody fusion: a review and technical note. World Neurosurg. 2024;189:418–427.e3. doi:10.1016/j.wneu.2024.06.147"
+   ],
+   [
+    "[R21]",
+    "Kao FC, Hung SF, et al. Comparison of midterm outcomes between biportal endoscopic transforaminal lumbar interbody fusion and oblique lumbar interbody fusion with lateral vertebral body screw fixation for single level spondylolisthesis. BMC Musculoskelet Disord. 2025;26:1025. doi:10.1186/s12891-025-09251-1"
+   ],
+   [
+    "[R22]",
+    "Ding Y, et al. Comparison of efficacy and safety between unilateral biportal endoscopic transforaminal lumbar interbody fusion versus uniportal endoscopic transforaminal lumbar interbody fusion for the treatment of lumbar degenerative diseases: a systematic review and meta-analysis. BMC Musculoskelet Disord. 2024;25:1037. doi:10.1186/s12891-024-08146-x"
+   ],
+   [
+    "[R23]",
+    "Lv Y, et al. Endo-TLIF versus MIS-TLIF in 1-segment lumbar spondylolisthesis: a prospective randomized pilot study. Clin Neurol Neurosurg. 2022;212:107082. doi:10.1016/j.clineuro.2021.107082"
+   ]
+  ]
+ }
+]

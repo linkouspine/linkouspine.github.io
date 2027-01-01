@@ -4,8 +4,12 @@
 from __future__ import annotations
 
 import html
+import sys
 import json
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import primer_render
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -17,6 +21,7 @@ NAV = [
     ("research/", "研究與論文", "Research"),
     ("fellowship/", "研修與訪問", "Fellowship"),
     ("patients/", "病人專區", "For Patients"),
+    ("primer/", "脊椎入門", "Spine Primer"),
     ("contact/", "聯絡與掛號", "Contact"),
 ]
 
@@ -426,7 +431,10 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{e(title)}</title>
   <meta name="description" content="{e(description)}">
-  <link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{prefix}favicon.ico" sizes="any">
+  <link rel="icon" href="{prefix}favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="{prefix}favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="{prefix}apple-touch-icon.png">
   <link rel="stylesheet" href="{prefix}css/site.css">
   <link rel="alternate" hreflang="zh-Hant" href="{alt_zh}">
   <link rel="alternate" hreflang="en" href="{alt_en}">
@@ -436,7 +444,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="{home}">
-        <img src="{prefix}favicon.svg" alt="">
+        <img src="{prefix}images/logo.png" alt="" width="52" height="52">
         <span class="brand-text">
           <span class="brand-kicker">{e(brand_kicker)}</span>
           <span class="brand-name">{e(brand_name)}</span>
@@ -1370,6 +1378,7 @@ def build() -> None:
          "林口長庚院區地址、交通與掛號。",
          "Address, directions and appointments at Linkou Chang Gung Memorial Hospital."),
     ]
+    pages.extend(primer_render.pages())
     for slug, current, builder, zh_title, en_title, zh_desc, en_desc in pages:
         write_page("zh", slug, zh_title, zh_desc, builder("zh"), current if slug else "")
         write_page("en", slug, en_title, en_desc, builder("en"), current if slug else "")

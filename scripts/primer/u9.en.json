@@ -1,0 +1,974 @@
+[
+ {
+  "k": "chapter",
+  "text": "Chapter 25  Principles and Selection of Minimally Invasive Surgery"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objectives: Understand that minimally invasive surgery changes “how you get in,” not “what needs to be solved.”"
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image1.png",
+    "fig": "9-01",
+    "keep": true
+   }
+  ],
+  "caps": [
+   "Figure 9-01  The same disc herniation (red), approached in three ways. The patient is prone, with the back facing up; schematic, not to scale."
+  ]
+ },
+ {
+  "k": "point",
+  "text": "Same goal｜As in open surgery, the aim is adequate decompression, stabilization, or fusion. [R01]"
+ },
+ {
+  "k": "point",
+  "text": "What changes｜The incision is smaller, and the muscles are spread apart rather than cut or widely stripped. [R01]"
+ },
+ {
+  "k": "point",
+  "text": "Possible benefits｜Less blood loss, less postoperative pain, a shorter hospital stay, and earlier mobilization. [R01,R09]"
+ },
+ {
+  "k": "point",
+  "text": "The trade-offs｜Equipment is more expensive and the learning curve is long; [R02] the field of view is smaller, and the procedure depends more on image guidance."
+ },
+ {
+  "k": "box",
+  "paras": [
+   "What the evidence says",
+   "▸ Dutch multicenter randomized trial: compared with open microdiscectomy, transforaminal endoscopic discectomy was non-inferior for improvement in leg pain at 12 months; the difference between groups was small and may not be clinically meaningful. [R09]"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Remember this",
+   "▸ A small incision does not mean a small operation, and it does not mean a small risk."
+  ]
+ },
+ {
+  "k": "crumb",
+  "text": "Chapter 25 | Principles and Selection of Minimally Invasive Surgery"
+ },
+ {
+  "k": "p",
+  "text": "Define the problem first, then choose the method"
+ },
+ {
+  "k": "p",
+  "text": "The indications for minimally invasive surgery are the same as for open surgery; first decide whether to operate, then decide how."
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image2.png",
+    "fig": "9-02A",
+    "keep": false
+   },
+   {
+    "src": "media/image3.png",
+    "fig": "9-02B",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "Figure 9-02A  Sagittal T2 MRI: the yellow line marks the slice position of the image on the right, at L3–4.",
+   "Figure 9-02B  Axial view: a right-sided disc herniation (left side of the image) compresses the right L4 nerve root, matching the patient’s right-leg sciatica."
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Four questions before deciding",
+   "1. Do the symptoms, neurological examination, and imaging agree?",
+   "2. Has appropriate nonoperative treatment been tried? Are there emergency warning signs?",
+   "3. Is the goal decompression, fixation, or fusion?",
+   "4. Can this lesion be treated completely and safely with a minimally invasive approach?"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "More suitable for discussing a minimally invasive approach",
+    "More reason to consider another approach"
+   ],
+   [
+    "Single level, clearly located",
+    "Multilevel or complex herniation [R02]"
+   ],
+   [
+    "Symptoms and imaging agree",
+    "Source of pain unclear [R01]"
+   ],
+   [
+    "Spine is stable",
+    "Marked instability or severe deformity"
+   ],
+   [
+    "First operation, clear anatomy",
+    "Revision surgery, severe adhesions"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "RED FLAGS | Do not delay while waiting for a minimally invasive option",
+   "▸ Suspected cauda equina syndrome: arrange emergency MRI immediately; once confirmed, decompress as soon as possible, recommended within 48 hours and preferably within 24 hours. [R15]",
+   "▸ Progressive weakness: notify the spine team immediately for assessment."
+  ]
+ },
+ {
+  "k": "crumb",
+  "text": "Chapter 25 | Principles and Selection of Minimally Invasive Surgery"
+ },
+ {
+  "k": "p",
+  "text": "Different tools, the same treatment goal"
+ },
+ {
+  "k": "p",
+  "text": "First ask “what needs to be solved,” then ask “what will I look with, and where will I enter.”"
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image4.png",
+    "fig": "9-03",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "Figure 9-03  A spinal endoscopic operation (UBE) in progress: one hand holds the endoscope and the other the instrument, while the surgeon watches the monitor. The imaging tower is behind, and on the right is a C-arm X-ray unit covered with a sterile drape."
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Tool",
+    "How you see",
+    "Features"
+   ],
+   [
+    "Microscope + tubular retractor",
+    "Looking down from outside the body",
+    "Stereoscopic view; both hands can operate"
+   ],
+   [
+    "Endoscope",
+    "The camera is inside the body",
+    "Close-up magnification, continuous irrigation"
+   ],
+   [
+    "Percutaneous screws",
+    "Positioned with X-ray or navigation",
+    "Used for fixation; does not itself relieve nerve compression"
+   ]
+  ]
+ },
+ {
+  "k": "point",
+  "text": "Radiation protection｜Minimally invasive surgery often needs intraoperative fluoroscopy: wear protection, keep your distance, and reduce exposure time."
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Key points of this chapter",
+   "1. “Minimally invasive” describes how you enter, not the purpose of treatment.",
+   "2. The indication comes before the tool.",
+   "3. When it cannot be completed safely, changing strategy is the right decision."
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "Chapter 26  Introduction to Spinal Endoscopy"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objectives: Distinguish the approach, the portal configuration, and the procedure."
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image5.png",
+    "fig": "9-04",
+    "keep": true
+   }
+  ],
+  "caps": [
+   "Figure 9-04  Two commonly used approaches. Left: entering posterolaterally through the foramen. Right: entering the canal from the back, between the laminae and through the ligamentum flavum. The patient is prone, with the back facing up; schematic, not to scale."
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Approach",
+    "Where you enter",
+    "Commonly used for"
+   ],
+   [
+    "Transforaminal",
+    "Posterolateral, through the foramen",
+    "Foraminal, far-lateral, and some paracentral herniations [R05]"
+   ],
+   [
+    "Interlaminar",
+    "Posterior, between the laminae",
+    "Intracanal herniation and lateral recess stenosis; [R04] commonly used at L5–S1 [R16]"
+   ]
+  ]
+ },
+ {
+  "k": "point",
+  "text": "Two nerve roots｜Taking L4–5 as the example: the exiting nerve root is L4, which leaves through the foramen at this level; the traversing nerve root is L5, which leaves at the next level down."
+ },
+ {
+  "k": "point",
+  "text": "Kambin’s triangle｜The entry zone of the transforaminal approach, lying below the exiting nerve root. [R04,R05]"
+ },
+ {
+  "k": "point",
+  "text": "Why L5–S1 is different｜The foramen is narrower and the interlaminar window is wider; [R10] when the iliac crest is high, the lateral path is also blocked. [R16]"
+ },
+ {
+  "k": "point",
+  "text": "How to choose｜Consider the location and migration of the herniation, the size of the foramen, the height of the iliac crest, and the surgeon’s experience. [R10]"
+ },
+ {
+  "k": "crumb",
+  "text": "Chapter 26 | Introduction to Spinal Endoscopy"
+ },
+ {
+  "k": "p",
+  "text": "The endoscopic view: find the landmarks first"
+ },
+ {
+  "k": "p",
+  "text": "The image is highly magnified, yet only a small area is visible. Orient yourself first, then identify the structures."
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image6.png",
+    "fig": "9-05A",
+    "keep": false
+   },
+   {
+    "src": "media/image7.png",
+    "fig": "9-05B",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "Figure 9-05A  ① The dural sac, with fine vessels on its surface; ② a Kerrison rongeur working above the dural sac.",
+   "Figure 9-05B  Another patient, L4–5 laminotomy and discectomy: the pale pink structure running transversely across the center is the nerve after decompression."
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "When watching a video, look in this order",
+   "1. Orientation: which side is cranial? Which side is medial?",
+   "2. Bone: where are the lamina, facet joint, or pedicle?",
+   "3. Nerves: where are the dural sac and nerve roots?",
+   "4. Lesion: where is the herniated disc or thickened ligamentum flavum?",
+   "5. Finish: is the nerve free? Is there still bleeding?"
+  ]
+ },
+ {
+  "k": "point",
+  "text": "Return to the preoperative images｜Keep comparing the MRI and intraoperative X-rays to confirm the level and the side. [R05]"
+ },
+ {
+  "k": "point",
+  "text": "Role of irrigation｜Continuous irrigation keeps the view clear, but excessive irrigation pressure carries risk; see Chapter 28."
+ },
+ {
+  "k": "crumb",
+  "text": "Chapter 26 | Introduction to Spinal Endoscopy"
+ },
+ {
+  "k": "p",
+  "text": "Uniportal and biportal"
+ },
+ {
+  "k": "p",
+  "text": "The number of portals is a “configuration,” which is different information from the approach and the procedure."
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image8.png",
+    "fig": "9-06",
+    "keep": true
+   }
+  ],
+  "caps": [
+   "Figure 9-06  Left: the endoscope and instruments share one portal. Right: the endoscope and instruments enter through two small openings and meet inside the body. Sagittal schematic, not to scale."
+  ]
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image9.png",
+    "fig": "9-07",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "Figure 9-07  The skin surface during biportal surgery: the endoscope is below and the instrument above, each through its own small incision."
+  ]
+ },
+ {
+  "k": "point",
+  "text": "Uniportal｜Also called full-endoscopic; the instruments pass through the working channel inside the endoscope. [R04]"
+ },
+ {
+  "k": "point",
+  "text": "Biportal / UBE｜Standard orthopaedic spine instruments can be used, and the two hands work separately. [R17]"
+ },
+ {
+  "k": "point",
+  "text": "Writing only “UBE” is incomplete｜It describes only the portal configuration; the region, approach, and procedure should also be stated. [R06]"
+ },
+ {
+  "k": "crumb",
+  "text": "Chapter 26 | Introduction to Spinal Endoscopy"
+ },
+ {
+  "k": "p",
+  "text": "When you see an abbreviation, break it into four questions"
+ },
+ {
+  "k": "p",
+  "text": "Where you enter, what you look with, which region, and what is done."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "T",
+    "E",
+    "L",
+    "D"
+   ],
+   [
+    "Where do you enter?\nTransforaminal",
+    "What do you look with?\nEndoscope",
+    "Which region?\nLumbar",
+    "What is done?\nDiscectomy"
+   ]
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Abbreviation",
+    "English",
+    "Meaning"
+   ],
+   [
+    "TELD",
+    "Transforaminal endoscopic lumbar discectomy",
+    "Transforaminal endoscopic lumbar discectomy"
+   ],
+   [
+    "IELD",
+    "Interlaminar endoscopic lumbar discectomy",
+    "Interlaminar endoscopic lumbar discectomy"
+   ],
+   [
+    "TELF",
+    "Transforaminal endoscopic lumbar foraminotomy",
+    "Transforaminal endoscopic lumbar foraminotomy"
+   ],
+   [
+    "IE-LRD",
+    "Interlaminar endoscopic lateral recess decompression",
+    "Interlaminar endoscopic lateral recess decompression"
+   ],
+   [
+    "LE-ULBD",
+    "Lumbar endoscopic unilateral laminotomy for bilateral decompression",
+    "Lumbar endoscopic unilateral laminotomy for bilateral decompression"
+   ],
+   [
+    "PECF",
+    "Posterior endoscopic cervical foraminotomy",
+    "Posterior endoscopic cervical foraminotomy"
+   ]
+  ]
+ },
+ {
+  "k": "point",
+  "text": "Scope｜This 2020 AO Spine nomenclature was designed for uniportal full-endoscopic procedures; [R04] how biportal procedures fit in is still under discussion, so rely on the full description in the operative record. [R06]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Key points of this chapter",
+   "1. Transforaminal and interlaminar are approaches.",
+   "2. Uniportal and biportal are configurations.",
+   "3. Discectomy, foraminotomy, decompression, and fusion are the procedures."
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "Chapter 27  Endoscopic Lumbar Interbody Fusion (Endo-LIF)"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objectives: Understand that Endo-LIF means “interbody fusion performed with an endoscope,” and that its goal is the same as traditional fusion."
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image10.png",
+    "fig": "9-08",
+    "keep": true
+   }
+  ],
+  "caps": [
+   "Figure 9-08  Two common routes. Left: entering the disc through Kambin’s triangle. Right: entering from the back after removing part of the lamina and facet joint. The patient is prone, with the back facing up; schematic, not to scale."
+  ]
+ },
+ {
+  "k": "point",
+  "text": "What Endo-LIF is｜Endoscopic lumbar interbody fusion: under the endoscope, the disc is removed, bone graft is placed, and a cage is inserted, followed by screw fixation. [R18]"
+ },
+ {
+  "k": "point",
+  "text": "The name is an umbrella term｜Endo-TLIF, BE-TLIF/UBE-TLIF, and ULIF in the literature all belong to this group; they differ in approach and number of portals. [R19]"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Route",
+    "Facet joint",
+    "How the nerve is freed",
+    "Points to watch"
+   ],
+   [
+    "Through Kambin’s triangle",
+    "Mostly preserved",
+    "Mainly by restoring disc height (indirect decompression)",
+    "Severe bony stenosis needs separate decompression; watch the exiting root [R20]"
+   ],
+   [
+    "Posterior / posterolateral",
+    "Partly removed",
+    "Direct removal of bone and ligamentum flavum",
+    "Can address canal stenosis; technically demanding [R20,R21]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "First ask: is fusion really needed?",
+   "▸ When there is only nerve compression without instability, decompression alone is usually considered first.",
+   "▸ Suitable to discuss: single level, low-grade spondylolisthesis (grade 1–2) or instability, with sciatica or intermittent claudication. [R21]",
+   "▸ Less evidence: high-grade spondylolisthesis, multilevel disease, revision surgery, infection, or tumor; most studies did not include these. [R18,R21]"
+  ]
+ },
+ {
+  "k": "crumb",
+  "text": "Chapter 27 | Endoscopic Lumbar Interbody Fusion (Endo-LIF)"
+ },
+ {
+  "k": "p",
+  "text": "Four steps, the same as traditional fusion"
+ },
+ {
+  "k": "p",
+  "text": "What changes is the incision and the view; none of the required steps can be skipped."
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image11.png",
+    "fig": "9-09",
+    "keep": true
+   }
+  ],
+  "caps": [
+   "Figure 9-09  A common sequence (biportal posterior route as the example). Blue-green is the endoscope, orange is the instrument, yellow is the exiting root, and the red dashed line is the area to be treated. Lateral schematic, cranial to the left, not to scale."
+  ]
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image12.png",
+    "fig": "9-10",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "Figure 9-10  Cage insertion under the endoscope: the gray-black object is the cage, packed with bone graft in the center."
+  ]
+ },
+ {
+  "k": "point",
+  "text": "The endplate is key｜The cartilage must be cleared so bone can grow across; the bony endplate must not be breached, or the cage is likely to subside. [R18]"
+ },
+ {
+  "k": "point",
+  "text": "Source of bone graft｜Autograft removed during decompression is commonly used, together with a bone substitute. [R21]"
+ },
+ {
+  "k": "point",
+  "text": "Role of the screws｜They maintain stability while the bone heals; screws themselves are not fusion. [R03]"
+ },
+ {
+  "k": "crumb",
+  "text": "Chapter 27 | Endoscopic Lumbar Interbody Fusion (Endo-LIF)"
+ },
+ {
+  "k": "p",
+  "text": "Outcomes and risks: faster recovery, similar long-term results"
+ },
+ {
+  "k": "p",
+  "text": "The benefits are mainly in the early postoperative period; whether fusion succeeds is shown only by time and imaging."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Comparison",
+    "Endo-LIF compared with minimally invasive or open fusion"
+   ],
+   [
+    "Blood loss, hospital stay",
+    "Less blood loss; hospital stay about 2–3 days shorter [R18]"
+   ],
+   [
+    "Early back pain",
+    "Milder, but the difference did not reach a clinically noticeable level [R18]"
+   ],
+   [
+    "Operative time",
+    "Longer: about 31 minutes more than minimally invasive fusion and about 68 minutes more than open fusion [R18]"
+   ],
+   [
+    "Fusion rate, complications",
+    "No significant difference so far [R18]"
+   ],
+   [
+    "Uniportal and biportal",
+    "Similar symptom improvement; biportal operative time is shorter [R22]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "What the evidence says",
+   "▸ In a meta-analysis of 27 studies, only 1 was a randomized trial and most of the rest were retrospective, so the conclusions should be read cautiously. [R18]",
+   "▸ Randomized trial (102 patients, single-level spondylolisthesis): at 18 months, fusion rates were similar for Endo-TLIF and MIS-TLIF. [R23]",
+   "▸ Fusion rates at 24 months were 93.3% for BE-TLIF and 91.2% for OLIF; BE-TLIF had less blood loss, while OLIF was faster and restored lordosis better. [R21]"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Watch especially for",
+    "Why, and how to assess"
+   ],
+   [
+    "Cage subsidence or migration",
+    "Be careful when the endplate is damaged or bone quality is poor; compare height and position on follow-up X-rays"
+   ],
+   [
+    "Exiting root irritation",
+    "Higher risk with the Kambin’s triangle route [R20]; presents as new burning or numb pain in the leg"
+   ],
+   [
+    "Dural tear",
+    "Can occur during decompression and during cage insertion; see Chapter 28 for management"
+   ],
+   [
+    "Nonunion",
+    "Consider it with persistent back pain or screw loosening; arrange CT when needed"
+   ]
+  ]
+ },
+ {
+  "k": "point",
+  "text": "A longer learning curve｜Proficiency takes about 19 to more than 40 cases; operative time improves first, and safety stabilizes later. [R19] Become proficient in endoscopic decompression before learning fusion."
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Key points of this chapter",
+   "1. Endo-LIF changes how you enter; the principles of fusion stay the same.",
+   "2. Confirm that fusion is needed before choosing the route.",
+   "3. Only with good endplate preparation and enough bone graft is there a chance of solid fusion."
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "Chapter 28  Safety, Care, and Learning Points"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objectives: Know where things can go wrong, and what to check after surgery."
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image13.png",
+    "fig": "9-11",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "Figure 9-11  Intraoperative AP X-ray during biportal surgery: the tips of the endoscope and instrument meet at the L4–5 target. Confirm the level on imaging before starting."
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Timing",
+    "What to confirm"
+   ],
+   [
+    "Before surgery",
+    "Patient, level, side, imaging, anticoagulants"
+   ],
+   [
+    "At localization",
+    "Confirm the level on X-ray, compare with preoperative imaging, and save the image"
+   ],
+   [
+    "During surgery",
+    "Clear view, identify the nerves, watch irrigation pressure and bleeding"
+   ],
+   [
+    "Before finishing",
+    "Adequate decompression, secure hemostasis, instruments intact"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Three complications to remember especially"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Dural tear",
+    "Epidural hematoma",
+    "Neurological symptoms related to NS irrigation"
+   ],
+   [
+    "• One of the common intraoperative complications. [R08]\n• Presentation: postural headache, clear fluid leaking from the wound.\n• If found during surgery, stop irrigation as soon as possible and decide how to repair it.",
+    "• Irrigation pressure can temporarily hide bleeding points. [R17]\n• Retrospective studies report that about 2–8% of patients need reoperation for evacuation after biportal decompression. [R12,R13]\n• Presentation: severe pain, new weakness or numbness.",
+    "• Neck pain, headache, agitation, and seizures in severe cases.\n• A single-hospital report found a seizure rate of 0.52%, about half with a dural tear. [R11]\n• Management: stop NS irrigation immediately and notify the anesthesiologist."
+   ]
+  ]
+ },
+ {
+  "k": "point",
+  "text": "Other complications｜Transient neurological symptoms, dysesthesia, infection, and residual or recurrent disc herniation. [R02,R08]"
+ },
+ {
+  "k": "point",
+  "text": "The most feared error｜Operating at the wrong level or on the wrong side. During the time-out, put the images on the screen as well."
+ },
+ {
+  "k": "box",
+  "paras": [
+   "RED FLAGS | Stop and think if these appear during or after surgery",
+   "▸ During irrigation: rising blood pressure, faster heart rate, neck stiffness, or seizure.",
+   "▸ After surgery: new weakness, perineal numbness, urinary retention, or incontinence: assess immediately and arrange emergency MRI. [R07,R15]"
+  ]
+ },
+ {
+  "k": "crumb",
+  "text": "Chapter 28 | Safety, Care, and Learning Points"
+ },
+ {
+  "k": "p",
+  "text": "A small wound still needs complete follow-up"
+ },
+ {
+  "k": "p",
+  "text": "Judge the result by symptoms and function, not by the length of the incision."
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image14.png",
+    "fig": "9-12",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "Figure 9-12  Wound after uniportal endoscopic discectomy, less than 1 cm long (each small mark on the ruler is 1 mm)."
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Postoperative check",
+    "What to ask and look for"
+   ],
+   [
+    "Leg pain",
+    "Better than before surgery? The same? Or moved to a different place?"
+   ],
+   [
+    "Strength and sensation",
+    "Compare item by item with the preoperative findings"
+   ],
+   [
+    "New burning or numb pain",
+    "May be nerve root irritation; record it and follow up [R05,R08]"
+   ],
+   [
+    "Headache, neck pain",
+    "Think of a dural tear or pressure changes related to irrigation [R11]"
+   ],
+   [
+    "Voiding and walking",
+    "Before going home, the patient should be able to void independently and walk safely"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "If symptoms do not improve, think in this order",
+   "1. Was decompression adequate? Is there a residual fragment?",
+   "2. Were the level and the diagnosis correct?",
+   "3. Is there a hematoma, infection, or recurrence?",
+   "4. Does the nerve simply need time to recover?"
+  ]
+ },
+ {
+  "k": "point",
+  "text": "Recovery plan｜After decompression alone, encourage walking and gradually increase activity; [R07] after fusion, the bone takes several months to heal, so restrictions are greater. [R03]"
+ },
+ {
+  "k": "point",
+  "text": "Same-day discharge｜The patient should be able to state the warning signs and how to get help before leaving."
+ },
+ {
+  "k": "crumb",
+  "text": "Chapter 28 | Safety, Care, and Learning Points"
+ },
+ {
+  "k": "p",
+  "text": "The resident’s learning ladder"
+ },
+ {
+  "k": "p",
+  "text": "Understand first, then operate; work under supervision first, then independently."
+ },
+ {
+  "k": "figgroup",
+  "figs": [
+   {
+    "src": "media/image15.png",
+    "fig": "9-13",
+    "keep": false
+   }
+  ],
+  "caps": [
+   "Figure 9-13  The surgeon operates while watching the monitor, so the hands and the line of sight point in different directions; this hand–eye coordination should first be practiced on a model."
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Stage",
+    "What to learn",
+    "How to confirm"
+   ],
+   [
+    "1 Understand the problem",
+    "State the symptoms, the lesion, and the surgical goal",
+    "Can present independently in the preoperative discussion"
+   ],
+   [
+    "2 Understand the view",
+    "Point out bony landmarks, nerves, and the lesion",
+    "Can state the orientation while watching a video"
+   ],
+   [
+    "3 Simulation practice",
+    "Holding the endoscope, triangulation, and instrument coordination",
+    "Model or cadaver training"
+   ],
+   [
+    "4 Operate under supervision",
+    "Start with simple steps",
+    "The supervising surgeon is present and gives feedback"
+   ],
+   [
+    "5 Follow the results",
+    "Compare function and complications before and after surgery",
+    "Review your own cases regularly"
+   ]
+  ]
+ },
+ {
+  "k": "point",
+  "text": "The learning curve is real｜A meta-analysis estimated that about 20 cases are needed to pass most of the learning curve, and about 60 cases to approach a stable level. [R14]"
+ },
+ {
+  "k": "point",
+  "text": "Also be able to do open surgery｜When bleeding, a dural tear, or a poor view occurs, you must be able to change the approach safely."
+ },
+ {
+  "k": "box",
+  "paras": [
+   "One sentence for presenting a case (fictional example)",
+   "▸ “Left paracentral herniation at L4–5 compressing the left L5 nerve root; IELD was performed. Leg pain improved after surgery, and great-toe dorsiflexion improved from grade 4 to grade 5.”"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Key points of this chapter",
+   "1. The lesion, the approach, and the procedure should match.",
+   "2. Headache, seizure, and new weakness all need immediate action.",
+   "3. Judge the result by symptoms and function, not by the length of the incision."
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Unit 9 | References"
+ },
+ {
+  "k": "refhead",
+  "text": "References"
+ },
+ {
+  "k": "p",
+  "text": "Superscript numbers in the text correspond to the sources below; accessed December 25–26, 2026."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "[R01]",
+    "AAOS OrthoInfo. Minimally Invasive Spine Surgery. orthoinfo.org"
+   ],
+   [
+    "[R02]",
+    "AAOS OrthoInfo. Endoscopic Diskectomy. orthoinfo.org"
+   ],
+   [
+    "[R03]",
+    "AAOS OrthoInfo. Spinal Fusion. orthoinfo.org"
+   ],
+   [
+    "[R04]",
+    "Hofstetter CP, et al. AOSpine Consensus Paper on Nomenclature for Working-Channel Endoscopic Spinal Procedures. Global Spine J. 2020;10(2 Suppl):111S–121S. doi:10.1177/2192568219887364"
+   ],
+   [
+    "[R05]",
+    "AO Surgery Reference. Transforaminal endoscopic lumbar discectomy. surgeryreference.aofoundation.org"
+   ],
+   [
+    "[R06]",
+    "Kim JS, Kotheeranurak V, Heo DH, Taha MM. Nomenclature: a call for consensus. AO Spine Blog, 2026-11-06 (advocacy article, not a finalized consensus)"
+   ],
+   [
+    "[R07]",
+    "Cambridge University Hospitals. Post-operative recovery following lumbar decompression surgery. cuh.nhs.uk"
+   ],
+   [
+    "[R08]",
+    "Compagnone D, et al. Complications in endoscopic spine surgery: a systematic review. Eur Spine J. 2024;33(2):401–408. doi:10.1007/s00586-023-07891-2"
+   ],
+   [
+    "[R09]",
+    "Gadjradj PS, et al. Full endoscopic versus open discectomy for sciatica: randomised controlled non-inferiority trial. BMJ. 2022;376:e065846. doi:10.1136/bmj-2021-065846"
+   ],
+   [
+    "[R10]",
+    "Choi KC, et al. Percutaneous endoscopic lumbar discectomy for L5-S1 disc herniation: transforaminal versus interlaminar approach. Pain Physician. 2013;16(6):547–556. PMID 24284840"
+   ],
+   [
+    "[R11]",
+    "Zhang Y, et al. Clinical features and management of seizure after percutaneous endoscopic spine surgery. World Neurosurg. 2022;167:e891–e903. doi:10.1016/j.wneu.2022.08.104"
+   ],
+   [
+    "[R12]",
+    "Ahn DK, et al. Postoperative spinal epidural hematoma in a biportal endoscopic spine surgery. Medicine. 2021;100(6):e24685. doi:10.1097/MD.0000000000024685"
+   ],
+   [
+    "[R13]",
+    "Kim JE, et al. Risk factors of postoperative spinal epidural hematoma after biportal endoscopic spinal surgery. World Neurosurg. 2019;129:e324–e329. doi:10.1016/j.wneu.2019.05.141"
+   ],
+   [
+    "[R14]",
+    "Koh CH, et al. Learning curve of endoscopic lumbar discectomy: a systematic review and meta-analysis. Global Spine J. 2025;15(2):1435–1444. doi:10.1177/21925682241289901"
+   ],
+   [
+    "[R15]",
+    "Vaishya S, et al. Cauda equina, conus medullaris and syndromes mimicking sciatic pain: WFNS spine committee recommendations. World Neurosurg X. 2024;22:100274. doi:10.1016/j.wnsx.2024.100274"
+   ],
+   [
+    "[R16]",
+    "Krzok G. Transpedicular endoscopic surgery for highly downmigrated L5-S1 disc herniation. Case Rep Med. 2019;2019:5724342. doi:10.1155/2019/5724342"
+   ],
+   [
+    "[R17]",
+    "Park DK, et al. Unilateral biportal endoscopy for lumbar spinal stenosis and lumbar disc herniation. JBJS Essent Surg Tech. 2023;13(2). doi:10.2106/JBJS.ST.22.00020"
+   ],
+   [
+    "[R18]",
+    "Relvas-Silva M, et al. Is endoscopic technique an effective and safe alternative for lumbar interbody fusion? A systematic review and meta-analysis. EFORT Open Rev. 2024;9(6):536–555. doi:10.1530/EOR-23-0167"
+   ],
+   [
+    "[R19]",
+    "Egu C, et al. How many cases to proficiency? A systematic review of the learning curve in endoscopic lumbar interbody fusion. Eur Spine J. 2026. doi:10.1007/s00586-026-10056-6"
+   ],
+   [
+    "[R20]",
+    "Nakajima Y, et al. Full-endoscopic posterior lumbar interbody fusion: a review and technical note. World Neurosurg. 2024;189:418–427.e3. doi:10.1016/j.wneu.2024.06.147"
+   ],
+   [
+    "[R21]",
+    "Kao FC, Hung SF, et al. Comparison of midterm outcomes between biportal endoscopic transforaminal lumbar interbody fusion and oblique lumbar interbody fusion with lateral vertebral body screw fixation for single level spondylolisthesis. BMC Musculoskelet Disord. 2025;26:1025. doi:10.1186/s12891-025-09251-1"
+   ],
+   [
+    "[R22]",
+    "Ding Y, et al. Comparison of efficacy and safety between unilateral biportal endoscopic transforaminal lumbar interbody fusion versus uniportal endoscopic transforaminal lumbar interbody fusion for the treatment of lumbar degenerative diseases: a systematic review and meta-analysis. BMC Musculoskelet Disord. 2024;25:1037. doi:10.1186/s12891-024-08146-x"
+   ],
+   [
+    "[R23]",
+    "Lv Y, et al. Endo-TLIF versus MIS-TLIF in 1-segment lumbar spondylolisthesis: a prospective randomized pilot study. Clin Neurol Neurosurg. 2022;212:107082. doi:10.1016/j.clineuro.2021.107082"
+   ]
+  ]
+ }
+]

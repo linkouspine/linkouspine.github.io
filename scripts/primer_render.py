@@ -1,0 +1,366 @@
+#!/usr/bin/env python3
+"""Render the Spine Primer pages (長庚脊椎入門圖解) for both languages."""
+from __future__ import annotations
+
+import html
+import json
+import re
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+DATA = HERE / "primer"
+
+FIG_FILE = {
+    "2-02": "u2-02.jpg", "2-03": "u2-03.jpg", "2-04": "u2-04.jpg", "2-07": "u2-07.jpg",
+    "2-09": "u2-09.jpg", "2-10": "u2-10.jpg", "2-11": "u2-11.jpg", "2-12": "u2-12.jpg",
+    "2-17": "u2-17.jpg",
+    "9-01": "u9-01.jpg", "9-04": "u9-04.jpg", "9-06": "u9-06.jpg", "9-08": "u9-08.jpg",
+    "9-09": "u9-09.jpg",
+}
+
+UNITS = [
+    {
+        "id": "u2", "slug": "primer/cervical/",
+        "zh_no": "第二單元", "en_no": "Unit 2",
+        "zh_title": "常見頸椎疾病", "en_title": "Common Cervical Spine Disorders",
+        "zh_ch": "第 4–6 章", "en_ch": "Chapters 4–6",
+        "zh_author": "邱炳燁 醫師", "en_author": "Ping-Yeh Chiu, MD",
+        "zh_desc": "頸部疼痛與退化、頸椎神經根病變、頸椎脊髓病變。",
+        "en_desc": "Neck pain and degeneration, cervical radiculopathy, and cervical myelopathy.",
+    },
+    {
+        "id": "u5", "slug": "primer/spinal-infection/",
+        "zh_no": "第五單元", "en_no": "Unit 5",
+        "zh_title": "脊椎感染", "en_title": "Spinal Infection",
+        "zh_ch": "第 13–15 章", "en_ch": "Chapters 13–15",
+        "zh_author": "高福成 醫師", "en_author": "Fu-Cheng Kao, MD",
+        "zh_desc": "何時懷疑脊椎感染、抽血與影像與病原檢查、治療與追蹤。",
+        "en_desc": "When to suspect spinal infection, blood tests, imaging and pathogen identification, treatment and follow-up.",
+    },
+    {
+        "id": "u9", "slug": "primer/minimally-invasive/",
+        "zh_no": "第九單元", "en_no": "Unit 9",
+        "zh_title": "脊椎微創手術與內視鏡", "en_title": "Minimally Invasive and Endoscopic Spine Surgery",
+        "zh_ch": "第 25–28 章", "en_ch": "Chapters 25–28",
+        "zh_author": "高福成 醫師", "en_author": "Fu-Cheng Kao, MD",
+        "zh_desc": "微創手術的原理與選擇、脊椎內視鏡入門、內視鏡脊椎融合、安全與學習重點。",
+        "en_desc": "Principles and selection of minimally invasive surgery, introduction to spinal endoscopy, endoscopic lumbar fusion, and safety and learning points.",
+    },
+]
+
+CITE = re.compile(r"\[(R\d+[a-z]?(?:\s*[,，、]\s*R\d+[a-z]?)*)\]")
+
+
+def e(text: str) -> str:
+    return html.escape(text, quote=True)
+
+
+def fmt(text: str) -> str:
+    out = e(text)
+    out = CITE.sub(lambda m: f'<sup class="cite">[{m.group(1)}]</sup>', out)
+    return out
+
+
+def paras_html(paras, cls=""):
+    return "".join(f"<p{cls}>{fmt(p)}</p>" for p in paras if p.strip())
+
+
+def split_label(text):
+    if "｜" in text:
+        a, b = text.split("｜", 1)
+        return a.strip(), b.strip()
+    return "", text.strip()
+
+
+def render_table(rows):
+    head = rows[0]
+    body = rows[1:]
+    th = "".join(f"<th>{fmt(c)}</th>" for c in head)
+    trs = []
+    for r in body:
+        tds = "".join(f"<td>{'<br>'.join(fmt(x) for x in c.split(chr(10)))}</td>" for c in r)
+        trs.append(f"<tr>{tds}</tr>")
+    return f'<div class="table-scroll"><table class="primer-table"><thead><tr>{th}</tr></thead><tbody>{"".join(trs)}</tbody></table></div>'
+
+
+def render_box(paras, lang):
+    title = paras[0].strip()
+    rest = [p.strip() for p in paras[1:]]
+    kind = "note"
+    if title.startswith("RED FLAGS"):
+        kind = "alert"
+    elif title.startswith("本章記住") or title.startswith("Key points") or title.lower().startswith("remember"):
+        kind = "remember"
+    items = []
+    plain = []
+    for p in rest:
+        if re.match(r"^(\d+\.|▸|•)", p):
+            items.append(re.sub(r"^(▸|•)\s*", "", p))
+        else:
+            plain.append(p)
+    inner = paras_html(plain)
+    if items:
+        inner += "<ul>" + "".join(f"<li>{fmt(x)}</li>" for x in items) + "</ul>"
+    return f'<aside class="primer-box {kind}"><p class="box-title">{fmt(title)}</p>{inner}</aside>'
+
+
+def render_cols(cells):
+    parts = []
+    for c in cells:
+        title = c[0].strip() if c else ""
+        rest = [p.strip() for p in c[1:]]
+        items = [re.sub(r"^(▸|•)\s*", "", p) for p in rest if re.match(r"^(\d+\.|▸|•)", p)]
+        plain = [p for p in rest if not re.match(r"^(\d+\.|▸|•)", p)]
+        inner = paras_html(plain)
+        if items:
+            numbered = all(re.match(r"^\d+\.", x) for x in items)
+            tag = "ol" if numbered else "ul"
+            inner += f"<{tag}>" + "".join(f"<li>{fmt(re.sub(r'^\d+\.\s*', '', x))}</li>" for x in items) + f"</{tag}>"
+        parts.append(f'<div class="primer-col"><p class="box-title">{fmt(title)}</p>{inner}</div>')
+    return f'<div class="primer-cols">{"".join(parts)}</div>'
+
+
+def fig_html(fig, cap, prefix, kept_caption_only=False):
+    if fig in FIG_FILE and not kept_caption_only:
+        src = f"{prefix}images/primer/{FIG_FILE[fig]}"
+        return f'<figure class="primer-fig"><img src="{src}" alt="{e(cap)}" loading="lazy"><figcaption>{fmt(cap)}</figcaption></figure>'
+    return f'<p class="primer-caption">{fmt(cap)}</p>'
+
+
+def render_blocks(blocks, lang, prefix):
+    out = []
+    toc = []
+    i = 0
+    n = len(blocks)
+    list_buf = []
+    list_kind = None
+
+    def flush():
+        nonlocal list_buf, list_kind
+        if list_buf:
+            tag = "ol" if list_kind == "ol" else "ul"
+            out.append(f'<{tag} class="primer-list">' + "".join(f"<li>{fmt(x)}</li>" for x in list_buf) + f"</{tag}>")
+        list_buf = []
+        list_kind = None
+
+    chap_no = 0
+    while i < n:
+        b = blocks[i]
+        k = b["k"]
+        if k == "item" and b["text"].count("→") >= 2:
+            flush()
+            steps = [x.strip() for x in re.split(r"\s*→\s*(?=\d+\.)", b["text"].strip())]
+            out.append('<ol class="primer-flow">' + "".join(f"<li>{fmt(re.sub(r'^\d+\.\s*', '', x))}</li>" for x in steps) + "</ol>")
+            i += 1
+            continue
+        if k in ("bullet", "item"):
+            text = b["text"].strip()
+            numbered = bool(re.match(r"^\d+\.", text))
+            kind = "ol" if numbered else "ul"
+            if list_kind and list_kind != kind:
+                flush()
+            list_kind = kind
+            list_buf.append(re.sub(r"^\d+\.\s*", "", text) if numbered else text)
+            i += 1
+            continue
+        flush()
+        if k == "chapter":
+            chap_no += 1
+            cid = f"ch{chap_no}"
+            toc.append((cid, b["text"].strip()))
+            out.append(f'<h2 class="primer-chapter" id="{cid}">{fmt(b["text"].strip())}</h2>')
+        elif k == "section":
+            text = b["text"].strip()
+            if " — " in text:
+                a, d = text.split(" — ", 1)
+                out.append(f'<h3 class="primer-section">{fmt(a)}</h3><p class="primer-deck">{fmt(d)}</p>')
+            else:
+                out.append(f'<h3 class="primer-section">{fmt(text)}</h3>')
+        elif k == "crumb":
+            # next paragraph is the subsection title, the one after may be a deck
+            title = blocks[i+1]["text"].strip() if i+1 < n and blocks[i+1]["k"] == "p" else ""
+            deck = ""
+            used = 1
+            if i+2 < n and blocks[i+2]["k"] == "p":
+                deck = blocks[i+2]["text"].strip()
+                used = 2
+            out.append(f'<p class="primer-crumb">{fmt(b["text"].strip())}</p><h3 class="primer-section">{fmt(title)}</h3>')
+            if deck:
+                out.append(f'<p class="primer-deck">{fmt(deck)}</p>')
+            i += used
+        elif k == "goal":
+            label, rest = split_label(b["text"])
+            out.append(f'<p class="primer-goal">{fmt(b["text"].strip())}</p>')
+        elif k == "point":
+            label, rest = split_label(b["text"])
+            if label:
+                out.append(f'<p class="primer-point"><strong>{fmt(label)}</strong>｜{fmt(rest)}</p>')
+            else:
+                out.append(f'<p class="primer-point">{fmt(rest)}</p>')
+        elif k == "callout" and b["text"].strip().startswith(("第二單元 ·", "Unit 2 ·")):
+            text = b["text"].strip()
+            out.append(f'<h2 class="primer-chapter" id="references">{fmt(text)}</h2>')
+            toc.append(("references", text))
+        elif k == "callout":
+            text = b["text"].strip()
+            m = re.match(r"^【(.+?)】(.*)$", text) or re.match(r"^\[(.+?)\](.*)$", text)
+            if m:
+                title, rest = m.group(1), m.group(2).strip()
+            else:
+                title, rest = text, ""
+            low = title.lower()
+            kind = "remember" if ("必記" in title or "key points" in low or "remember" in low) else "note"
+            if "紅旗" in title or "警訊" in title or "red flag" in low or "warning" in low:
+                kind = "alert"
+            body = f"<p>{fmt(rest)}</p>" if rest else ""
+            # following paragraph belongs to the callout if it is plain text and the callout had no inline body
+            if not rest and i+1 < n and blocks[i+1]["k"] == "p":
+                body = f'<p>{fmt(blocks[i+1]["text"].strip())}</p>'
+                i += 1
+            out.append(f'<aside class="primer-box {kind}"><p class="box-title">{fmt(title)}</p>{body}</aside>')
+        elif k == "flow" or (k == "p" and "→" in b.get("text", "") and b["text"].strip().startswith("1.")):
+            steps = [s.strip() for s in re.split(r"\s*→\s*", b["text"].strip())]
+            out.append('<ol class="primer-flow">' + "".join(f"<li>{fmt(re.sub(r'^\d+\.\s*', '', s))}</li>" for s in steps) + "</ol>")
+        elif k == "fig":
+            out.append(fig_html(b["fig"], b["cap"], prefix, kept_caption_only=not b["keep"]))
+        elif k == "figgroup":
+            figs = b["figs"]
+            caps = b["caps"]
+            kept = [f for f in figs if f["keep"]]
+            if kept and len(kept) == len(figs):
+                cells = []
+                for j, f in enumerate(figs):
+                    cap = caps[j] if len(caps) == len(figs) else (caps[0] if caps else "")
+                    cells.append(fig_html(f["fig"], cap, prefix))
+                cls = "primer-figs two" if len(cells) > 1 else "primer-figs"
+                # shared caption when one caption covers the group
+                if len(caps) == 1 and len(figs) > 1:
+                    cells = []
+                    for f in figs:
+                        src = f"{prefix}images/primer/{FIG_FILE[f['fig']]}"
+                        cells.append(f'<figure class="primer-fig"><img src="{src}" alt="{e(caps[0])}" loading="lazy"></figure>')
+                    out.append(f'<div class="{cls}">{"".join(cells)}</div><p class="primer-caption">{fmt(caps[0])}</p>')
+                else:
+                    out.append(f'<div class="{cls}">{"".join(cells)}</div>')
+            else:
+                for cap in caps:
+                    out.append(f'<p class="primer-caption">{fmt(cap)}</p>')
+        elif k == "table":
+            out.append(render_table(b["rows"]))
+        elif k == "box":
+            out.append(render_box(b["paras"], lang))
+        elif k == "cols":
+            if b["cells"] and b["cells"][0] and b["cells"][0][0].startswith("[R"):
+                left = b["cells"][0][0].strip()
+                right = b["cells"][1]
+                out.append(f'<p class="primer-ref"><strong>{fmt(left)}</strong> ' + "<br>".join(fmt(x) for x in right) + "</p>")
+            else:
+                out.append(render_cols(b["cells"]))
+        elif k == "tabcap":
+            out.append(f'<p class="primer-tabcap">{fmt(b["text"].strip())}</p>')
+        elif k == "refhead":
+            t = b["text"].strip()
+            if "參考文獻（" in t or t.startswith("References"):
+                out.append(f'<h2 class="primer-chapter" id="references">{fmt(t)}</h2>')
+                toc.append(("references", t))
+            else:
+                out.append(f'<p class="primer-crumb">{fmt(t)}</p>')
+        elif k == "ref":
+            out.append(f'<p class="primer-ref">{fmt(b["text"].strip())}</p>')
+        elif k == "p":
+            t = b["text"].strip()
+            if t.startswith("第二單元 ·") or t.startswith("Unit 2 ·"):
+                out.append(f'<h2 class="primer-chapter" id="references">{fmt(t)}</h2>')
+                toc.append(("references", t))
+            else:
+                out.append(f"<p>{fmt(t)}</p>")
+        else:
+            raise ValueError(k)
+        i += 1
+    flush()
+    return "\n".join(out), toc
+
+
+def load(unit, lang):
+    return json.loads((DATA / f"{unit}.{lang}.json").read_text(encoding="utf-8"))
+
+
+def unit_body(unit, lang, prefix):
+    blocks = load(unit["id"], lang)
+    content, toc = render_blocks(blocks, lang, prefix)
+    if lang == "zh":
+        eyebrow = f'長庚脊椎入門圖解　{unit["zh_no"]}'
+        h1 = unit["zh_title"]
+        meta = f'主責醫師：{unit["zh_author"]}　｜　{unit["zh_ch"]}　｜　醫學生與住院醫師入門教材'
+        back = "回脊椎入門圖解"
+        toc_label = "本頁章節"
+    else:
+        eyebrow = f'Chang Gung Spine Primer · {unit["en_no"]}'
+        h1 = unit["en_title"]
+        meta = f'Lead author: {unit["en_author"]}　|　{unit["en_ch"]}　|　Teaching material for medical students and residents'
+        back = "Back to the Spine Primer"
+        toc_label = "On this page"
+    toc_html = "".join(f'<li><a href="#{cid}">{e(t)}</a></li>' for cid, t in toc)
+    index = f"{prefix}primer/" if lang == "zh" else f"{prefix}en/primer/"
+    return f"""
+  <section class="page-hero"><div class="wrap">
+    <p class="eyebrow">{e(eyebrow)}</p>
+    <h1>{e(h1)}</h1>
+    <p>{e(meta)}</p>
+  </div></section>
+  <main id="content"><div class="wrap primer">
+    <nav class="primer-toc" aria-label="{e(toc_label)}"><p>{e(toc_label)}</p><ol>{toc_html}</ol></nav>
+    <article class="primer-body">
+{content}
+    </article>
+    <p class="primer-back"><a href="{index}">{e(back)}</a></p>
+  </div></main>
+"""
+
+
+def index_body(lang, prefix=""):
+    cards = []
+    for u in UNITS:
+        href = u["slug"].split("/")[-2] + "/"
+        if lang == "zh":
+            cards.append(f'<article class="feature primer-card"><p class="eyebrow">{e(u["zh_no"])}　{e(u["zh_ch"])}</p><h3>{e(u["zh_title"])}</h3><p>{e(u["zh_desc"])}</p><p class="primer-author">主責醫師：{e(u["zh_author"])}</p><a href="{href}">閱讀本單元</a></article>')
+        else:
+            cards.append(f'<article class="feature primer-card"><p class="eyebrow">{e(u["en_no"])} · {e(u["en_ch"])}</p><h3>{e(u["en_title"])}</h3><p>{e(u["en_desc"])}</p><p class="primer-author">Lead author: {e(u["en_author"])}</p><a href="{href}">Read this unit</a></article>')
+    if lang == "zh":
+        return f"""
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">教學</p><h1>長庚脊椎入門圖解</h1><p>林口長庚骨科部脊椎科為醫學生與住院醫師編寫的入門教材。</p></div></section>
+  <main id="content"><div class="wrap">
+    <section class="section">
+      <p class="lede">《長庚脊椎入門圖解》依單元編排。以下為目前收錄的單元，各單元由主責醫師編寫。</p>
+      <div class="feature-grid primer-index">{''.join(cards)}</div>
+    </section>
+  </div></main>
+"""
+    return f"""
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">Education</p><h1>Chang Gung Spine Primer</h1><p>Introductory teaching material written by the Spine Division, Department of Orthopaedic Surgery, Linkou Chang Gung Memorial Hospital, for medical students and residents.</p></div></section>
+  <main id="content"><div class="wrap">
+    <section class="section">
+      <p class="lede">The Chang Gung Spine Primer is arranged in units. The units below are the ones included here, each written by its lead author.</p>
+      <div class="feature-grid primer-index">{''.join(cards)}</div>
+    </section>
+  </div></main>
+"""
+
+
+def pages():
+    result = []
+    result.append(("primer/", "primer/", index_body,
+                   "長庚脊椎入門圖解｜林口長庚脊椎科",
+                   "Chang Gung Spine Primer | Linkou Spine Division",
+                   "林口長庚骨科部脊椎科為醫學生與住院醫師編寫的入門教材。",
+                   "Introductory spine teaching material for medical students and residents, from the Linkou Spine Division."))
+    for u in UNITS:
+        def builder(lang, unit=u):
+            prefix = "../../" if lang == "zh" else "../../../"
+            return unit_body(unit, lang, prefix)
+        result.append((u["slug"], "primer/", builder,
+                       f'{u["zh_title"]}｜長庚脊椎入門圖解',
+                       f'{u["en_title"]} | Chang Gung Spine Primer',
+                       f'{u["zh_no"]}：{u["zh_title"]}。主責醫師：{u["zh_author"]}。',
+                       f'{u["en_no"]}: {u["en_title"]}. Lead author: {u["en_author"]}.'))
+    return result
