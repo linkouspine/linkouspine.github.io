@@ -900,6 +900,14 @@ def research(lang: str) -> str:
       </ol>
     </section>
     <section class="section">
+      <h2>獎項</h2>
+      <p>2026 年 12 月 29 日，林口長庚紀念醫院團隊以「萬用脊椎骨釘拔除器」獲得第二十三屆國家新創獎臨床新創獎。團隊成員為蔡宗廷、陳韋誠、何怡蒨、黃芊瑄、王上元。</p>
+      <div class="gallery">
+        <figure><img src="../images/awards/national-innovation-award-2026-certificate.jpg" alt="第二十三屆國家新創獎證書，萬用脊椎骨釘拔除器獲臨床新創獎。" width="850" height="1202" loading="lazy"><figcaption>第二十三屆國家新創獎證書。</figcaption></figure>
+        <figure><img src="../images/awards/national-innovation-award-2026-plaque.jpg" alt="第二十三屆國家新創獎獎牌，萬用脊椎骨釘拔除器獲臨床新創獎。" width="792" height="1086" loading="lazy"><figcaption>第二十三屆國家新創獎獎牌。</figcaption></figure>
+      </div>
+    </section>
+    <section class="section">
       <h2>本科論文</h2>
       <p>本科共 {total} 篇論文，依研究主題分類。點選分類展開完整列表，各分類內由新到舊排列。本科成員以標示顯示。</p>
       <div id="pub-app" data-lang="zh">
@@ -934,6 +942,14 @@ def research(lang: str) -> str:
         <li><strong>2024</strong><span>Prone lateral minimally invasive spinal surgery using a rotatable Jackson table</span></li>
         <li><strong>2025</strong><span>Erector spinae plane block in lumbar fusion: blood pressure variability, blood loss and postoperative pain</span></li>
       </ol>
+    </section>
+    <section class="section">
+      <h2>Awards</h2>
+      <p>On 29 December 2026, a team from Linkou Chang Gung Memorial Hospital received the 23rd National Innovation Award in the Clinical Research Category for the Universal Pedicle Screw Removal Instrument. The team members are Tsung-Ting Tsai, Wei-Cheng Chen, Yi-Ju Ho, Amy Huang and Sam Wang.</p>
+      <div class="gallery">
+        <figure><img src="../../images/awards/national-innovation-award-2026-certificate.jpg" alt="Certificate of the 23rd National Innovation Award for the Universal Pedicle Screw Removal Instrument." width="850" height="1202" loading="lazy"><figcaption>Certificate of the 23rd National Innovation Award.</figcaption></figure>
+        <figure><img src="../../images/awards/national-innovation-award-2026-plaque.jpg" alt="Plaque of the 23rd National Innovation Award for the Universal Pedicle Screw Removal Instrument." width="792" height="1086" loading="lazy"><figcaption>Plaque of the 23rd National Innovation Award.</figcaption></figure>
+      </div>
     </section>
     <section class="section">
       <h2>Division publications</h2>
