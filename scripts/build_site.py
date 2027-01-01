@@ -341,6 +341,101 @@ CHIU_PUBS = [
 ]
 
 
+
+# Representative papers chosen from the division publication list.
+# 邱炳燁 keeps the papers he supplied (CHIU_PUBS).
+REPRESENTATIVE_IDS = {
+    "fu": [72, 69, 175],
+    "lai": [202, 9, 78],
+    "tsai": [177, 35, 221],
+    "chen-lh": [349, 18, 306],
+    "niu": [363, 178, 194],
+    "hsieh": [197, 39, 51],
+    "kao": [4, 143, 15],
+    "hu": [40, 106, 18],
+    "yeh": [41, 127, 217],
+    "luo": [99, 12, 91],
+    "yu": [271, 41, 186],
+    "chen-wc": [27, 123, 95],
+}
+
+
+def representative_papers(doc_id: str) -> list:
+    ids = REPRESENTATIVE_IDS.get(doc_id, [])
+    if not ids:
+        return []
+    data = json.loads((ROOT / "data" / "publications.json").read_text(encoding="utf-8"))
+    by_id = {paper["id"]: paper for paper in data["papers"]}
+    return [by_id[i] for i in ids if i in by_id]
+
+
+def representative_role(paper: dict, abbr: str, lang: str) -> str:
+    marked = [part.strip() for part in paper["authors_marked"].split(";") if part.strip()]
+    idxs = [i for i, part in enumerate(marked) if part.replace("*", "").strip() == abbr]
+    first = 0 in idxs
+    corr = any("*" in marked[i] for i in idxs)
+    if lang == "zh":
+        if first and corr:
+            return "第一作者、通訊作者"
+        if first:
+            return "第一作者"
+        if corr:
+            return "通訊作者"
+        return "共同作者"
+    if first and corr:
+        return "First and corresponding author"
+    if first:
+        return "First author"
+    if corr:
+        return "Corresponding author"
+    return "Co-author"
+
+
+AUTHOR_ABBR = {
+    "fu": "Fu TS",
+    "lai": "Lai PL",
+    "tsai": "Tsai TT",
+    "chen-lh": "Chen LH",
+    "niu": "Niu CC",
+    "hsieh": "Hsieh MK",
+    "kao": "Kao FC",
+    "chiu": "Chiu PY",
+    "hu": "Hu YH",
+    "yeh": "Yeh YC",
+    "luo": "Luo AJ",
+    "yu": "Yu CW",
+    "chen-wc": "Chen WC",
+}
+
+
+def representative_list_html(doc: dict, lang: str) -> str:
+    if doc.get("pubs"):
+        lis = []
+        for cite, doi, role_zh, role_en in CHIU_PUBS:
+            role = role_zh if lang == "zh" else role_en
+            lis.append(f'<li><p class="cite">{e(cite)}</p><p class="pub-meta">{e(role)} · <a href="https://doi.org/{e(doi)}">DOI: {e(doi)}</a></p></li>')
+        return f'<ul class="pub-list">{"".join(lis)}</ul>'
+    papers = representative_papers(doc["id"])
+    if not papers:
+        return ""
+    lis = []
+    abbr = AUTHOR_ABBR[doc["id"]]
+    for paper in papers:
+        authors = publication_authors_html(paper["authors_marked"])
+        cite = f'{authors}. {e(paper["title"])}. {e(publication_citation(paper))}'
+        role = representative_role(paper, abbr, lang)
+        links = []
+        if paper.get("doi"):
+            links.append(f'<a href="https://doi.org/{e(paper["doi"])}">DOI: {e(paper["doi"])}</a>')
+        if paper.get("pmid"):
+            links.append(f'<a href="https://pubmed.ncbi.nlm.nih.gov/{e(str(paper["pmid"]))}/">PMID: {e(str(paper["pmid"]))}</a>')
+        meta = e(role)
+        if links:
+            meta += " · " + " · ".join(links)
+        lis.append(f'<li><p class="cite">{cite}</p><p class="pub-meta">{meta}</p></li>')
+    return f'<ul class="pub-list">{"".join(lis)}</ul>'
+
+
 def e(text: str) -> str:
     return html.escape(text, quote=True)
 
@@ -581,13 +676,18 @@ def about(lang: str) -> str:
         return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">關於脊椎科</p><h1>團隊、醫院與照護範圍</h1><p>林口長庚脊椎科是台灣複雜脊椎疾病的轉診中心。我們同時進行臨床診療、研究與醫師訓練。</p></div></section>
   <main id="content"><div class="wrap">
+    <section class="section">
+      <h2>臨床特色</h2>
+      {feature_grid("zh", ABOUT_FEATURES, p)}
+    </section>
     <section class="section split">
       <div>
         <h2>我們的團隊</h2>
-        <p>從頸椎、胸椎到腰椎，團隊照護常見的椎間盤突出、椎管狹窄與骨質疏鬆性骨折，也處理需要畸形矯正、重建或再次手術的病例。醫師依症狀、神經受壓位置、脊椎穩定度及整體排列，評估適合每位病人的治療方式。</p>
-        <p>脊椎畸形矯正與微創手術是本科兩項重點。</p>
-        <p>本科也是國內困難脊椎病患的後送中心。除了臨床服務，基礎及臨床研究也持續發展。</p>
-        <p>臨床特色包括脊椎微創融合手術、脊椎矯正手術，以及腫瘤與感染手術，並使用 ROSA 機械手臂輔助脊椎手術。</p>
+        <ul class="feature-points">
+          <li>照護頸椎、胸椎與腰椎。</li>
+          <li>重點：脊椎畸形矯正與微創手術。</li>
+          <li>臨床特色：微創融合、脊椎內視鏡手術、ROSA 機械手臂、矯正，以及腫瘤與感染手術。</li>
+        </ul>
         <p><a href="../gallery/">查看活動剪影</a></p>
       </div>
       <figure class="figure">
@@ -597,7 +697,7 @@ def about(lang: str) -> str:
     </section>
     <section class="section">
       <h2>手術與處置登錄</h2>
-      <p>2016 至 2025 年，脊椎科共登錄 26,313 筆手術與處置，平均每年約 2,631 筆。下表列出常見診斷，以及脊椎腫瘤與感染的登錄筆數。</p>
+      <p>2016 至 2025 年，共登錄 26,313 筆手術與處置。</p>
       <div class="table-wrap"><table>
         <thead><tr><th>登錄診斷</th><th>十年登錄筆數</th></tr></thead>
         <tbody>
@@ -630,13 +730,18 @@ def about(lang: str) -> str:
     return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">About the Division</p><h1>Team, hospital and scope of care</h1><p>The Spine Division at Linkou Chang Gung Memorial Hospital is a referral center in Taiwan for complex spinal disorders. Our work combines clinical care, research and physician training.</p></div></section>
   <main id="content"><div class="wrap">
+    <section class="section">
+      <h2>Clinical strengths</h2>
+      {feature_grid("en", ABOUT_FEATURES, p)}
+    </section>
     <section class="section split">
       <div>
         <h2>Our team</h2>
-        <p>We treat disorders of the cervical, thoracic and lumbar spine, including disc herniation, spinal stenosis and osteoporotic fractures, as well as cases that need deformity correction, reconstruction or revision surgery. Treatment is planned from each patient’s symptoms, the site of nerve compression, spinal stability and overall alignment.</p>
-        <p>Two areas of particular focus are deformity correction and minimally invasive spine surgery.</p>
-        <p>The division is a referral center in Taiwan for complex spinal disorders. Alongside clinical care, it continues to develop basic and clinical research.</p>
-        <p>Clinical strengths include minimally invasive spinal fusion, deformity correction, and surgery for spinal tumours and infections, together with ROSA robotic assistance for spine surgery.</p>
+        <ul class="feature-points">
+          <li>Care for the cervical, thoracic and lumbar spine.</li>
+          <li>Focus: spinal deformity correction and minimally invasive surgery.</li>
+          <li>Clinical strengths: minimally invasive fusion, endoscopic spine surgery, ROSA robotic assistance, deformity correction, and surgery for tumours and infections.</li>
+        </ul>
         <p><a href="../../en/gallery/">See the photo gallery</a></p>
       </div>
       <figure class="figure">
@@ -646,7 +751,7 @@ def about(lang: str) -> str:
     </section>
     <section class="section">
       <h2>Surgical and procedural records</h2>
-      <p>From 2016 through 2025, the division recorded 26,313 surgical and procedural entries, an average of about 2,631 per year. The table lists common diagnoses and the entries for spinal tumours and infections.</p>
+      <p>From 2016 through 2025, the division recorded 26,313 surgical and procedural entries.</p>
       <div class="table-wrap"><table>
         <thead><tr><th>Recorded diagnosis</th><th>Entries over 10 years</th></tr></thead>
         <tbody>
@@ -694,10 +799,10 @@ def team(lang: str) -> str:
         extra = ""
         if doc.get("spec_tbd"):
             extra = f'<p><span class="tbd">{"詳細專長待補" if lang == "zh" else "Detailed specialties to be added"}</span></p>'
-        if doc.get("pubs"):
+        if doc.get("pubs") or representative_papers(doc["id"]):
             pubs = "代表論文：見研究與論文頁" if lang == "zh" else "Representative publications: see the Research page"
         else:
-            pubs = "代表論文：待補" if lang == "zh" else "Representative publications: to be added"
+            pubs = ""
         photo_note = ""
         if not photo:
             photo_note = f'<p class="muted">{"人像待補" if lang == "zh" else "Portrait to be added"}</p>'
@@ -712,7 +817,7 @@ def team(lang: str) -> str:
             <ul>{spec_html}</ul>
             {extra}
             <p class="bio">{e(bio)}</p>
-            <p class="pubs">{e(pubs)}</p>
+            {f'<p class="pubs">{e(pubs)}</p>' if pubs else ''}
           </div>
         </article>""")
     if lang == "zh":
@@ -730,60 +835,119 @@ def team(lang: str) -> str:
 
 
 def procedures(lang: str) -> str:
+    p = "../" if lang == "zh" else "../../"
     if lang == "zh":
-        return """
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">特色手術</p><h1>依病情選擇治療方式</h1><p>團隊會說明各種治療的目的、可能的風險與其他選擇，協助病人與家人共同決定。</p></div></section>
+        return f"""
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">特色手術</p><h1>依病情選擇治療方式</h1><p>說明治療目的、風險與其他選擇，與病人及家人共同決定。</p></div></section>
   <main id="content"><div class="wrap">
-    <section class="section"><h2>微創與椎間盤手術</h2>
-      <p>面對椎間盤突出、椎管狹窄或脊椎滑脫，首先評估單純減壓是否足夠，以及是否需要合併融合。減壓手術移除造成神經壓迫的組織；融合手術則讓相鄰脊椎固定，增加穩定度。</p>
-      <p>常見術式包括內視鏡減壓、微創經椎間孔腰椎椎體間融合術（MIS TLIF）與腰椎後外側融合術（PLF）。對適合的病人，人工椎間盤置換也是治療選項之一。微創方式也用於部分退化性腰椎疾病，以及經選擇的脊椎感染病例。</p>
+    <section class="section"><h2>脊椎微創融合手術</h2>
+      {feature_grid("zh", MIS_FEATURES, p)}
+      <ul class="feature-points">
+        <li>椎間盤突出、椎管狹窄或滑脫：先評估單純減壓是否足夠。</li>
+        <li>需要穩定時，合併融合。</li>
+        <li>術式包括微創經椎間孔腰椎椎體間融合術（MIS TLIF）與後外側融合術（PLF）。</li>
+        <li>適合者可考慮人工椎間盤置換。</li>
+      </ul>
+    </section>
+    <section class="section"><h2>脊椎內視鏡手術</h2>
+      {feature_grid("zh", ENDO_FEATURES, p)}
+      <ul class="feature-points">
+        <li>經小切口，以內視鏡進行減壓。</li>
+        <li>用於適合的椎間盤突出或椎管狹窄。</li>
+      </ul>
     </section>
     <section class="section"><h2>頸椎手術與椎板成形術</h2>
-      <p>頸椎脊髓病變的手術包括前路與後路減壓。多節段頸椎脊髓病變可考慮椎板成形術，這是以保留頸椎活動度為目標的後路減壓方式。頸椎人工椎間盤則用於適合保留活動的病例。</p>
+      <ul class="feature-points">
+        <li>頸椎脊髓病變：前路或後路減壓。</li>
+        <li>多節段病變可考慮椎板成形術，以保留活動度。</li>
+        <li>適合保留活動者，可考慮頸椎人工椎間盤。</li>
+      </ul>
     </section>
     <section class="section"><h2>脊椎側彎與駝背矯正</h2>
-      <p>青少年脊椎側彎、成人退化性側彎與駝背的手術規劃，從站立全脊椎 X 光開始。醫師同時評估正面與側面的排列，再決定矯正目標、固定範圍，以及再次手術時的重建方式。成人脊椎畸形矯正涵蓋退化性側彎、駝背與矢狀面失衡。</p>
+      <ul class="feature-points">
+        <li>規劃從站立全脊椎 X 光開始。</li>
+        <li>評估正面與側面排列，決定矯正目標與固定範圍。</li>
+        <li>涵蓋青少年側彎、成人退化性側彎、駝背與矢狀面失衡。</li>
+      </ul>
     </section>
     <section class="section"><h2>腫瘤、感染與骨折重建</h2>
-      <p>針對腫瘤、感染或骨折，團隊綜合神經受壓、骨質及脊椎穩定度，規劃減壓、清創、固定或重建。脊椎感染的治療包括清除感染組織，必要時以固定或融合穩定脊椎；部分病例可採微創清創與器械重建。對部分骨質疏鬆性椎體壓迫骨折，治療選項也包括椎體成形術。</p>
+      {feature_grid("zh", TUMOUR_FEATURES, p)}
+      <ul class="feature-points">
+        <li>依神經受壓、骨質與穩定度，規劃減壓、清創、固定或重建。</li>
+        <li>感染：清除感染組織，必要時固定或融合。</li>
+        <li>部分骨質疏鬆性壓迫骨折可考慮椎體成形術。</li>
+      </ul>
     </section>
     <section class="section"><h2>翻修手術</h2>
-      <p>若先前手術後仍有症狀，或出現新的脊椎問題，團隊會檢視症狀、既往手術與影像，再討論是否需要再次手術，以及適合的重建方式。</p>
+      <p>檢視症狀、既往手術與影像，再決定是否再次手術及重建方式。</p>
     </section>
     <section class="section"><h2>ROSA 機械手臂脊椎手術</h2>
-      <p>本科使用 ROSA 機械手臂輔助脊椎手術，協助器械依規劃位置定位。</p>
+      {feature_grid("zh", ROSA_FEATURES, p)}
+      <p>以機械手臂協助器械依規劃位置定位。</p>
     </section>
     <section class="section"><h2>神經阻斷術</h2>
-      <p>神經阻斷術用於脊椎相關疼痛的診斷與治療，包括椎間盤突出、椎管狹窄引起的神經根疼痛、慢性下背痛，以及部分術後持續疼痛。對於暫不適合或不需要立即手術的病人，可作為保守治療或手術前評估的一部分。</p>
-      <p>治療在影像導引下，將局部麻醉劑或抗發炎藥物注射到目標神經或其周圍。除了緩解症狀，也可協助確認疼痛來源。常見方式包括選擇性神經根阻斷、硬脊膜外注射與小面關節阻斷。</p>
+      <ul class="feature-points">
+        <li>用於脊椎相關疼痛的診斷與治療。</li>
+        <li>影像導引下，將藥物注射到目標神經周圍。</li>
+        <li>常見方式：選擇性神經根阻斷、硬脊膜外注射、小面關節阻斷。</li>
+      </ul>
     </section>
   </div></main>
 """
-    return """
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">Signature surgeries</p><h1>Treatment chosen for the condition</h1><p>The team explains the purpose of each treatment, its possible risks and the alternatives, so patients and families can decide together.</p></div></section>
+    return f"""
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">Signature surgeries</p><h1>Treatment chosen for the condition</h1><p>We explain the purpose, risks and alternatives, and decide together with patients and families.</p></div></section>
   <main id="content"><div class="wrap">
-    <section class="section"><h2>Minimally invasive and disc surgery</h2>
-      <p>For disc herniation, spinal stenosis or spondylolisthesis, the team first assesses whether decompression alone is enough or whether fusion is also needed. Decompression removes tissue that is pressing on the nerves. Fusion joins adjacent vertebrae to make the spine more stable.</p>
-      <p>Common procedures include endoscopic decompression, minimally invasive transforaminal lumbar interbody fusion (MIS TLIF) and posterolateral fusion (PLF). Artificial disc replacement is another option for suitable patients. Smaller-incision approaches are also used for degenerative lumbar disease and, in selected cases, spinal infection.</p>
+    <section class="section"><h2>Minimally invasive spinal fusion</h2>
+      {feature_grid("en", MIS_FEATURES, p)}
+      <ul class="feature-points">
+        <li>For disc herniation, spinal stenosis or spondylolisthesis, first assess whether decompression alone is enough.</li>
+        <li>Fusion is added when stability is needed.</li>
+        <li>Procedures include minimally invasive transforaminal lumbar interbody fusion (MIS TLIF) and posterolateral fusion (PLF).</li>
+        <li>Artificial disc replacement is an option for suitable patients.</li>
+      </ul>
+    </section>
+    <section class="section"><h2>Endoscopic spine surgery</h2>
+      {feature_grid("en", ENDO_FEATURES, p)}
+      <ul class="feature-points">
+        <li>Decompression through a small incision, using an endoscope.</li>
+        <li>Used for suitable disc herniation or spinal stenosis.</li>
+      </ul>
     </section>
     <section class="section"><h2>Cervical surgery and laminoplasty</h2>
-      <p>Surgery for cervical myelopathy includes anterior and posterior decompression. Open-door laminoplasty is a posterior decompression procedure for multilevel cervical myelopathy that aims to preserve cervical motion. Cervical disc arthroplasty is used when motion preservation is appropriate.</p>
+      <ul class="feature-points">
+        <li>Cervical myelopathy: anterior or posterior decompression.</li>
+        <li>Multilevel disease may be treated with laminoplasty, which aims to preserve motion.</li>
+        <li>Cervical disc arthroplasty is an option when motion preservation is appropriate.</li>
+      </ul>
     </section>
     <section class="section"><h2>Scoliosis and deformity correction</h2>
-      <p>Planning for adolescent scoliosis, adult degenerative scoliosis and kyphosis begins with standing whole-spine radiographs. Alignment is assessed from the front and the side before correction goals, fusion levels and, in revision cases, the reconstructive approach are decided. Adult deformity correction covers degenerative scoliosis, kyphosis and sagittal imbalance.</p>
+      <ul class="feature-points">
+        <li>Planning begins with standing whole-spine radiographs.</li>
+        <li>Front and side alignment guide the correction goals and fusion levels.</li>
+        <li>Includes adolescent scoliosis, adult degenerative scoliosis, kyphosis and sagittal imbalance.</li>
+      </ul>
     </section>
     <section class="section"><h2>Reconstruction for tumours, infection and fractures</h2>
-      <p>For a spinal tumour, infection or fracture, the condition of the nerves, bone and supporting structures guides decompression, debridement, fixation or reconstruction. Treatment of spinal infection may include removal of infected tissue and, when needed, fixation or fusion. Selected cases can be treated with minimally invasive debridement and instrumented reconstruction. Vertebroplasty is an option for selected osteoporotic compression fractures.</p>
+      {feature_grid("en", TUMOUR_FEATURES, p)}
+      <ul class="feature-points">
+        <li>Nerve compression, bone quality and stability guide decompression, debridement, fixation or reconstruction.</li>
+        <li>Infection: remove infected tissue, and fix or fuse the spine when needed.</li>
+        <li>Vertebroplasty is an option for selected osteoporotic compression fractures.</li>
+      </ul>
     </section>
     <section class="section"><h2>Revision surgery</h2>
-      <p>If symptoms persist after previous surgery or a new spinal problem develops, the team reviews the symptoms, earlier operations and imaging, then discusses whether further surgery is needed and which reconstruction is suitable.</p>
+      <p>Symptoms, earlier operations and imaging are reviewed before deciding on further surgery and reconstruction.</p>
     </section>
     <section class="section"><h2>ROSA robotic spine surgery</h2>
-      <p>The division uses ROSA robotic assistance in spine surgery to help position instruments according to the planned trajectory.</p>
+      {feature_grid("en", ROSA_FEATURES, p)}
+      <p>Robotic assistance helps position instruments along the planned trajectory.</p>
     </section>
     <section class="section"><h2>Nerve block therapy</h2>
-      <p>Nerve blocks are used to diagnose and treat spine-related pain, including radicular pain from disc herniation or spinal stenosis, chronic low back pain, and some cases of persistent pain after surgery. For patients who are not ready for surgery or do not need it immediately, a nerve block can be part of non-operative care or preoperative assessment.</p>
-      <p>Under image guidance, a local anaesthetic or anti-inflammatory medicine is injected near the target nerve. Besides relieving symptoms, the procedure can help identify the source of pain. Common techniques include selective nerve root block, epidural injection and facet joint block.</p>
+      <ul class="feature-points">
+        <li>Used to diagnose and treat spine-related pain.</li>
+        <li>Under image guidance, medicine is injected near the target nerve.</li>
+        <li>Common techniques: selective nerve root block, epidural injection and facet joint block.</li>
+      </ul>
     </section>
   </div></main>
 """
@@ -893,31 +1057,17 @@ def research(lang: str) -> str:
     cards = []
     for doc in DOCTORS:
         name = doc["zh"] if lang == "zh" else doc["en"]
-        if doc.get("pubs"):
-            lis = []
-            for cite, doi, role_zh, role_en in CHIU_PUBS:
-                role = role_zh if lang == "zh" else role_en
-                lis.append(f'<li><p class="cite">{e(cite)}</p><p class="pub-meta">{e(role)} · <a href="https://doi.org/{e(doi)}">DOI: {e(doi)}</a></p></li>')
-            cards.append(f'<article class="pub-block"><h3>{e(name)}</h3><ul class="pub-list">{"".join(lis)}</ul></article>')
-        else:
-            tbd = "代表論文待補" if lang == "zh" else "Representative publications to be added"
-            cards.append(f'<article class="panel"><h3>{e(name)}</h3><p><span class="tbd">{tbd}</span></p></article>')
+        listing = representative_list_html(doc, lang)
+        if listing:
+            cards.append(f'<article class="pub-block"><h3>{e(name)}</h3>{listing}</article>')
 
     if lang == "zh":
         return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">研究與論文</p><h1>從臨床問題到發表</h1><p>團隊研究涵蓋脊椎變形與影像分析、微創手術、脊椎固定、感染與腫瘤，以及手術前後照護。</p></div></section>
   <main id="content"><div class="wrap">
     <section class="section">
-      <h2>研究方向</h2>
-      <p>2019 至 2022 年，團隊發展以人工智慧分析全脊椎 X 光的方法，從測量矢狀垂直軸，進一步到辨識解剖標記及分析整體排列與曲度。近年研究也探討微創手術入路與腰椎融合術的周術期照護。</p>
-      <ol class="timeline">
-        <li><strong>2019</strong><span>自動測量矢狀垂直軸（SVA）</span></li>
-        <li><strong>2021</strong><span>辨識全脊椎側位 X 光的解剖標記並分析排列</span></li>
-        <li><strong>2022</strong><span>自動辨識全脊椎矢狀排列與曲度</span></li>
-        <li><strong>2024</strong><span>使用可旋轉 Jackson 手術台進行俯臥側方微創脊椎手術</span></li>
-        <li><strong>2025</strong><span>豎脊肌平面阻斷與腰椎融合術的血壓變異、失血及術後疼痛</span></li>
-      </ol>
-      <p>本科研究也涵蓋生物力學與相關發明專利、生物列印、硫酸鈣等人工骨醫材、紙張分析平台與骨科生物標記偵測，以及以人工智慧自動偵測脊椎角度。</p>
+      <h2>研究影像</h2>
+      {feature_grid("zh", RESEARCH_FEATURES, p)}
     </section>
     <section class="section">
       <h2>獎項</h2>
@@ -944,7 +1094,7 @@ def research(lang: str) -> str:
     </section>
     <section class="section">
       <h2>各醫師代表論文</h2>
-      <p>上傳規範要求每位醫師提供 3–5 篇附 DOI 的代表論文。尚未上傳者以「待補」標示，不另編論文。</p>
+      <p>每位醫師的代表論文。</p>
       <div class="cards-2">{''.join(cards)}</div>
     </section>
   </div></main>
@@ -953,16 +1103,8 @@ def research(lang: str) -> str:
   <section class="page-hero"><div class="wrap"><p class="eyebrow">Research and publications</p><h1>From clinical questions to publication</h1><p>The division’s research includes spinal deformity and imaging, minimally invasive surgery, spinal fixation, infection and tumours, and care before and after surgery.</p></div></section>
   <main id="content"><div class="wrap">
     <section class="section">
-      <h2>Research areas</h2>
-      <p>Between 2019 and 2022, the team developed artificial intelligence methods for analysing whole-spine radiographs, progressing from measurement of the sagittal vertical axis to landmark detection and analysis of overall alignment and curvature. Recent work also examines minimally invasive approaches and perioperative care in lumbar fusion.</p>
-      <ol class="timeline">
-        <li><strong>2019</strong><span>Automated measurement of the sagittal vertical axis</span></li>
-        <li><strong>2021</strong><span>Landmark detection and alignment analysis on whole-spine lateral radiographs</span></li>
-        <li><strong>2022</strong><span>Automated analysis of whole-spine sagittal alignment and curvature</span></li>
-        <li><strong>2024</strong><span>Prone lateral minimally invasive spinal surgery using a rotatable Jackson table</span></li>
-        <li><strong>2025</strong><span>Erector spinae plane block in lumbar fusion: blood pressure variability, blood loss and postoperative pain</span></li>
-      </ol>
-      <p>Division research also includes biomechanics and related patents, bioprinting, calcium sulfate and other bone-substitute materials, a paper-based platform for orthopaedic biomarker detection, and artificial intelligence for automated measurement of spinal angles.</p>
+      <h2>Research images</h2>
+      {feature_grid("en", RESEARCH_FEATURES, p)}
     </section>
     <section class="section">
       <h2>Awards</h2>
@@ -989,7 +1131,7 @@ def research(lang: str) -> str:
     </section>
     <section class="section">
       <h2>Representative publications by physician</h2>
-      <p>Each physician is asked to submit 3–5 representative papers with DOIs. Physicians who have not uploaded materials are marked as to be added. No papers have been invented for them.</p>
+      <p>Representative papers for each physician.</p>
       <div class="cards-2">{''.join(cards)}</div>
     </section>
   </div></main>
@@ -1482,6 +1624,66 @@ EVENT_PHOTOS = [
     ("event-20190111-twss-certificate-group.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營證書合影。", "11 January 2019 · Certificate group photograph at the spine symposium."),
     ("event-20190111-twss-certificates-group.jpg", "2019 年 1 月 11 日 · 脊椎醫學研習營證書合影。", "11 January 2019 · Certificate group photograph at the spine symposium."),
 ]
+
+
+
+
+ABOUT_FEATURES = [
+    ("mis-fusion-lateral.jpg", "微創融合術後側位 X 光。", "Lateral radiograph after minimally invasive fusion."),
+    ("endo-view.jpg", "脊椎內視鏡手術視野。", "Endoscopic view during spine surgery."),
+    ("rosa-or.jpg", "ROSA 機械手臂脊椎手術。", "ROSA robotic spine surgery."),
+    ("tumour-reconstruction.jpg", "脊椎腫瘤切除與重建。", "Spinal tumour excision and reconstruction."),
+    ("mis-scar.jpg", "微創手術後的背部傷口。", "Back incisions after minimally invasive surgery."),
+    ("endo-approach.jpg", "脊椎內視鏡手術入路示意。", "Approaches for endoscopic spine surgery."),
+]
+
+MIS_FEATURES = [
+    ("mis-lateral.jpg", "術前側位 X 光。", "Preoperative lateral radiograph."),
+    ("mis-fusion-lateral.jpg", "微創融合術後側位 X 光。", "Lateral radiograph after minimally invasive fusion."),
+    ("mis-mri-sagittal.jpg", "矢狀面磁振造影。", "Sagittal MRI."),
+    ("mis-mri-axial.jpg", "橫斷面磁振造影。", "Axial MRI."),
+    ("mis-implant-model.jpg", "椎間融合器與骨釘模型。", "Model of an interbody cage and pedicle screws."),
+    ("mis-scar.jpg", "微創手術後的背部傷口。", "Back incisions after minimally invasive surgery."),
+]
+
+ENDO_FEATURES = [
+    ("endo-approach.jpg", "內視鏡手術入路示意。", "Approaches for endoscopic spine surgery."),
+    ("endo-portal.jpg", "內視鏡工作通道。", "Endoscopic working portal."),
+    ("endo-view.jpg", "內視鏡手術視野。", "Endoscopic view."),
+    ("endo-disc.jpg", "椎間盤與神經位置示意。", "Diagram of the disc and nerve."),
+    ("endo-fluoro-1.jpg", "術中 X 光定位。", "Intraoperative fluoroscopic localization."),
+    ("endo-fluoro-2.jpg", "術中 X 光定位，器械位置。", "Intraoperative fluoroscopy, instrument position."),
+]
+
+ROSA_FEATURES = [
+    ("rosa-or.jpg", "ROSA 機械手臂手術室。", "ROSA robotic system in the operating room."),
+    ("rosa-illustration.jpg", "機械手臂輔助定位示意。", "Illustration of robotic positioning."),
+]
+
+TUMOUR_FEATURES = [
+    ("tumour-reconstruction.jpg", "脊椎腫瘤切除、標本與重建影像。", "Spinal tumour excision, specimen and reconstruction."),
+]
+
+RESEARCH_FEATURES = [
+    ("research-patent-implant.jpg", "生物力學與發明專利圖。", "Biomechanics and patent drawing."),
+    ("research-patent-screw.jpg", "脊椎固定相關專利圖。", "Patent drawing related to spinal fixation."),
+    ("research-bioprinter.jpg", "生物列印設備。", "Bioprinter."),
+    ("research-calcium-sulfate.jpg", "硫酸鈣等人工骨醫材。", "Calcium sulfate and other bone-substitute materials."),
+    ("research-biomarker.jpg", "紙張分析平台與骨科生物標記偵測。", "Paper-based platform for orthopaedic biomarker detection."),
+    ("research-ai-angles.jpg", "人工智慧脊椎角度偵測。", "Artificial intelligence measurement of spinal angles."),
+]
+
+
+def feature_grid(lang: str, photos: list, prefix: str) -> str:
+    figs = []
+    for src, zh, en in photos:
+        cap = zh if lang == "zh" else en
+        href = f"{prefix}images/features/{src}"
+        figs.append(
+            f'<figure><a href="{href}"><img src="{href}" alt="{e(cap)}" loading="lazy"></a>'
+            f"<figcaption>{e(cap)}</figcaption></figure>"
+        )
+    return f'<div class="photo-grid">{"".join(figs)}</div>'
 
 
 def photo_grid(lang: str, photos: list, prefix: str) -> str:
