@@ -523,9 +523,6 @@ def render_merged_sections(proc: dict, lang: str, p: str) -> str:
       <ul class="feature-points">
         {lis("risks")}
       </ul>
-      <div class="featured-warning">
-        <p>{e(proc["warning_" + L])}</p>
-      </div>
     </section>
 
     <section class="section">
@@ -626,11 +623,11 @@ def render_overview(lang: str) -> str:
     if lang == "zh":
         eyebrow = "特色手術"
         h1 = "林口長庚脊椎科特色手術"
-        lead = "本科會向病人及家人說明治療目的、風險與其他選擇，並共同決定治療方式。"
+        lead = "本科代表性的脊椎手術技術、臨床經驗與相關研究成果。"
     else:
         eyebrow = "Featured Procedures"
         h1 = "Featured Spine Procedures"
-        lead = "We explain the purpose and risks of treatment, as well as the alternatives, and decide on a course of treatment with patients and their families."
+        lead = "Representative spine surgical techniques, clinical experience and related research from our division."
 
     cards = []
     items, _ = overview_items(lang)
@@ -779,9 +776,6 @@ def render_detail(proc: dict, lang: str) -> str:
       <ul class="feature-points">
         {risks_lis}
       </ul>
-      <div class="featured-warning">
-        <p>{e(warning_text)}</p>
-      </div>
     </section>
 
     <section class="section">
@@ -1098,7 +1092,6 @@ def render_thoracic(lang: str) -> str:
     <section class="section">
       <h2>{h("限制與風險", "Limitations and Risks")}</h2>
       <ul class="feature-points">{lis("risks")}</ul>
-      <div class="featured-warning"><p>{e(t["warning_" + L])}</p></div>
     </section>
 
     <section class="section">
@@ -1356,7 +1349,6 @@ def render_mis_lumbar(lang: str) -> str:
     <section class="section">
       <h2>{h("限制與風險", "Limitations and Risks")}</h2>
       <ul class="feature-points">{lis("risks")}</ul>
-      <div class="featured-warning"><p>{e(t["warning_" + L])}</p></div>
     </section>
 
     <section class="section">
