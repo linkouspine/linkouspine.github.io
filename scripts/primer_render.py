@@ -54,7 +54,7 @@ UNITS = [
         "en_desc": "Initial evaluation of low back pain, lumbar disc herniation, and lumbar spinal stenosis and spondylolisthesis.",
     },
     {
-        "id": "u4", "slug": "primer/fractures/", "draft": True,
+        "id": "u4", "slug": "primer/fractures/",
         "zh_no": "第四單元", "en_no": "Unit 4",
         "zh_title": "脊椎骨折與骨質疏鬆", "en_title": "Spinal Fractures and Osteoporosis",
         "zh_ch": "第 10–12 章", "en_ch": "Chapters 10–12",
