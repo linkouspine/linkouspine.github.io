@@ -154,17 +154,6 @@ def _load_publications_by_pmid() -> dict:
     return {str(p.get("pmid", "")): p for p in items if isinstance(p, dict) and p.get("pmid")}
 
 
-def _pub_link_html(paper: dict) -> str:
-    links = []
-    doi = (paper.get("doi") or "").strip()
-    pmid = str(paper.get("pmid") or "").strip()
-    if doi:
-        links.append(f'<a href="https://doi.org/{e(doi)}" target="_blank" rel="noopener">DOI</a>')
-    if pmid:
-        links.append(f'<a href="https://pubmed.ncbi.nlm.nih.gov/{e(pmid)}/" target="_blank" rel="noopener">PubMed</a>')
-    return " · ".join(links)
-
-
 def _prefix(lang: str, slug: str) -> str:
     full = ("en/" if lang == "en" else "") + slug
     return "../" * full.count("/")
@@ -466,12 +455,11 @@ def render_merged_sections(proc: dict, lang: str, p: str) -> str:
         paper = pubs_by_pmid.get(str(pmid))
         if not paper:
             continue
-        links = _pub_link_html(paper)
         meta = " · ".join(x for x in [str(paper.get("year") or ""), paper.get("journal", "")] if x)
         pub_items.append(f"""        <li class="featured-pub">
           <div class="featured-pub-title">{e(paper.get("title", ""))}</div>
           <div class="featured-pub-authors">{e(zh_authors(paper.get("authors", "")) if zh else paper.get("authors", ""))}</div>
-          <div class="featured-pub-meta">{e(meta)}{(" · " + links) if links else ""}</div>
+          <div class="featured-pub-meta">{e(meta)}</div>
         </li>""")
     h = (lambda a, b: a if zh else b)
     pubs_html = ""
@@ -708,13 +696,12 @@ def render_detail(proc: dict, lang: str) -> str:
         authors = paper.get("authors", "")
         if zh:
             authors = zh_authors(authors)
-        links = _pub_link_html(paper)
         meta_parts = [x for x in [str(year) if year else "", journal] if x]
         meta = " · ".join(meta_parts)
         pub_items.append(f"""        <li class="featured-pub">
           <div class="featured-pub-title">{e(p_title)}</div>
           <div class="featured-pub-authors">{e(authors)}</div>
-          <div class="featured-pub-meta">{e(meta)}{(" · " + links) if links else ""}</div>
+          <div class="featured-pub-meta">{e(meta)}</div>
         </li>""")
 
     h_overview = "手術簡介" if zh else "Overview"

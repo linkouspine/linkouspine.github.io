@@ -93,7 +93,7 @@ UNITS = [
         "id": "u9", "slug": "primer/minimally-invasive/",
         "zh_no": "第八單元", "en_no": "Unit 8",
         "zh_title": "脊椎微創手術與內視鏡", "en_title": "Minimally Invasive and Endoscopic Spine Surgery",
-        "zh_ch": "第 25–28 章", "en_ch": "Chapters 25–28",
+        "zh_ch": "第 22–25 章", "en_ch": "Chapters 22–25",
         "zh_author": "高福成 醫師", "en_author": "Fu-Cheng Kao, MD, PhD",
         "zh_desc": "微創手術（minimally invasive surgery）的原理與選擇、脊椎內視鏡（spinal endoscopy）入門、內視鏡脊椎融合（endoscopic lumbar interbody fusion）、安全與學習重點。",
         "en_desc": "Principles and selection of minimally invasive surgery, introduction to spinal endoscopy, endoscopic lumbar fusion, and safety and learning points.",
