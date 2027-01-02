@@ -19,6 +19,7 @@ FIG_FILE = {
     "9-09": "u9-09.jpg",
     "3-flow1": "u3-flow1.png", "3-flow1-en": "u3-flow1-en.svg",
     "3-flow2": "u3-flow2.png", "3-flow2-en": "u3-flow2-en.svg",
+    "4-01": "u4-01.png", "4-05": "u4-05.png", "4-07": "u4-07.png", "4-09": "u4-09.png", "4-12": "u4-12.png", "4-trauma": "u4-trauma.png", "4-tlics": "u4-tlics.png", "4-dxa": "u4-dxa.png", "4-prevention": "u4-prevention.png",
     "4-flow1": "u4-flow1.png", "4-flow1-en": "u4-flow1-en.svg",
     "6-flow1": "u6-flow1.png", "6-flow1-en": "u6-flow1-en.svg",
     "7-flow1": "u7-flow1.png", "7-flow1-en": "u7-flow1-en.svg",
@@ -188,7 +189,11 @@ def render_cols(cells):
 def fig_html(fig, cap, prefix, kept_caption_only=False):
     if fig in FIG_FILE and not kept_caption_only:
         src = f"{prefix}images/primer/{FIG_FILE[fig]}"
-        return f'<figure class="primer-fig"><img src="{src}" alt="{e(cap)}" loading="lazy"><figcaption>{fmt(cap)}</figcaption></figure>'
+        img = f'<img src="{src}" alt="{e(cap)}" loading="lazy">'
+        if fig in ("4-01", "4-07", "4-09", "4-12"):
+            mobile = f"{prefix}images/primer/u4-{fig[2:]}-mobile.png"
+            img = f'<picture><source media="(max-width: 700px)" srcset="{mobile}">{img}</picture>'
+        return f'<figure class="primer-fig">{img}<figcaption>{fmt(cap)}</figcaption></figure>'
     return f'<p class="primer-caption">{fmt(cap)}</p>'
 
 
