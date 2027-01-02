@@ -29,12 +29,14 @@ FEATURED_PROCEDURES = [
             "The Linkou Chang Gung Spine Division emphasizes early diagnosis and timely surgical evaluation. While the patient's general condition remains stable, posterior transforaminal debridement, interbody bone grafting, and stabilization—using minimally invasive tubular access and percutaneous pedicle screws when appropriate—reduces the bacterial burden, secures accurate microbiology cultures, stabilizes the spine, and supports early ambulation.",
         ],
         "indications_zh": [
+            "凡是及早診斷出脊椎感染的病人，都可以及早接受手術治療。",
             "出現神經壓迫或神經功能障礙（如下肢無力、麻木或步態不穩）。",
             "椎體骨質破壞伴隨脊椎不穩定，或已出現矢狀面後凸（駝背）變形。",
             "影像顯示較大硬膜外膿瘍或明顯椎間盤炎。",
             "難治性劇烈背痛，或經抗生素等保守治療無效（例如治療後發炎指數 CRP 與紅血球沉降速率未見下降）。",
         ],
         "indications_en": [
+            "Any patient diagnosed with spinal infection at an early stage can receive early surgical treatment.",
             "Neurologic deficits or spinal cord/nerve root compression (such as leg weakness or numbness).",
             "Spinal instability secondary to vertebral body destruction or progressive sagittal kyphotic deformity.",
             "Large epidural abscess or prominent discitis on MRI/CT.",
