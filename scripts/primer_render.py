@@ -189,9 +189,17 @@ def render_cols(cells):
 def fig_html(fig, cap, prefix, kept_caption_only=False):
     if fig in FIG_FILE and not kept_caption_only:
         src = f"{prefix}images/primer/{FIG_FILE[fig]}"
+        bilingual = fig in ("4-01", "4-05", "4-07", "4-09", "4-12", "4-trauma", "4-tlics", "4-dxa", "4-prevention")
+        version = ""
+        if bilingual:
+            import hashlib
+            version = "?v=" + hashlib.sha256((ROOT / "images/primer" / FIG_FILE[fig]).read_bytes()).hexdigest()[:8]
+            src += version
         img = f'<img src="{src}" alt="{e(cap)}" loading="lazy">'
         if fig in ("4-01", "4-07", "4-09", "4-12"):
             mobile = f"{prefix}images/primer/u4-{fig[2:]}-mobile.png"
+            if bilingual:
+                mobile += "?v=" + hashlib.sha256((ROOT / "images/primer" / f"u4-{fig[2:]}-mobile.png").read_bytes()).hexdigest()[:8]
             img = f'<picture><source media="(max-width: 700px)" srcset="{mobile}">{img}</picture>'
         return f'<figure class="primer-fig">{img}<figcaption>{fmt(cap)}</figcaption></figure>'
     return f'<p class="primer-caption">{fmt(cap)}</p>'
