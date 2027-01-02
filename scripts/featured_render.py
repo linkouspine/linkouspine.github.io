@@ -197,10 +197,6 @@ LEGACY_PROCEDURES = [
      "翻修手術示意圖", "Illustration of revision surgery",
      "檢視症狀、既往手術與影像，決定是否再次手術。",
      "Review of symptoms, earlier operations and imaging to assess further surgery."),
-    ("nerve-blocks", "images/featured/nerve-blocks-illustration.svg",
-     "神經阻斷術示意圖", "Illustration of a nerve block",
-     "在影像導引下注射藥物，診斷與治療脊椎相關疼痛。",
-     "Image-guided injections to diagnose and treat spine-related pain."),
 ]
 
 

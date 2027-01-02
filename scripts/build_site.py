@@ -895,13 +895,6 @@ def procedures(lang: str) -> str:
     <section class="section"><h2>翻修手術</h2>
       <p>檢視症狀、既往手術與影像，再決定是否再次手術及重建方式。</p>
     </section>
-    <section class="section"><h2>神經阻斷術</h2>
-      <ul class="feature-points">
-        <li>用於脊椎相關疼痛的診斷與治療。</li>
-        <li>影像導引下，將藥物注射到目標神經周圍。</li>
-        <li>常見方式包括選擇性神經根阻斷、硬脊膜外注射及小面關節阻斷。</li>
-      </ul>
-    </section>
   </div></main>
 """
     return f"""
@@ -950,13 +943,6 @@ def procedures(lang: str) -> str:
     </section>
     <section class="section"><h2>Revision surgery</h2>
       <p>Symptoms, earlier operations and imaging are reviewed before deciding on further surgery and reconstruction.</p>
-    </section>
-    <section class="section"><h2>Nerve blocks</h2>
-      <ul class="feature-points">
-        <li>Used to diagnose and treat spine-related pain.</li>
-        <li>Under image guidance, medicine is injected near the target nerve.</li>
-        <li>Common techniques include selective nerve root blocks, epidural injections and facet joint blocks.</li>
-      </ul>
     </section>
   </div></main>
 """
