@@ -1016,7 +1016,8 @@ def publication_categories_html(lang: str) -> str:
         key = assign[str(paper["id"])]
         grouped[key].append(paper)
     blocks = []
-    for key, zh, en_name in PUB_CATEGORIES:
+    ordered = sorted(PUB_CATEGORIES, key=lambda c: -len(grouped[c[0]]))
+    for key, zh, en_name in ordered:
         items = grouped[key]
         items = sorted(items, key=lambda paper: (-int(paper["year"]), int(paper["id"])))
         lis = []
