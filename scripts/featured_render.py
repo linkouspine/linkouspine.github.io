@@ -581,6 +581,11 @@ def overview_items(lang: str) -> list:
             items.extend(featured_card(proc, lang) for proc in FEATURED_PROCEDURES)
     if LEGACY_SOURCE is None:
         items.extend(featured_card(proc, lang) for proc in FEATURED_PROCEDURES)
+    # Tim 2027-01-02: cervical, thoracic, lumbar first, then the rest.
+    order = ["cervical-surgery", "thoracic-interbody-debridement", "minimally-invasive-fusion",
+             "endoscopic-spine-surgery", "spinal-infection", "scoliosis-kyphosis-correction",
+             "reconstruction", "revision-surgery"]
+    items.sort(key=lambda it: order.index(it["slug"]) if it["slug"] in order else len(order))
     return items, details
 
 
