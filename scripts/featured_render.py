@@ -43,7 +43,7 @@ FEATURED_PROCEDURES = [
             "Intractable back pain or failure of conservative antibiotic therapy (such as persistently elevated CRP or ESR).",
         ],
         "procedure_zh": [
-            "依核磁共振、電腦斷層與臨床檢驗評估感染範圍與脊椎穩定度，規劃合適的手術入路；早期侷限性病灶多可採單階段後方經椎間孔路徑完成。",
+            "依磁振造影、電腦斷層與臨床檢驗評估感染範圍與脊椎穩定度，規劃合適的手術入路；早期侷限性病灶多可採單階段後方經椎間孔路徑完成。",
             "進入感染的椎間盤與椎體區域後，徹底清除壞死與感染組織（病灶清創），必要時同步進行神經減壓。",
             "術中直接採集深部組織檢體，送檢好氧與厭氧細菌培養、抗酸菌檢查與 PCR、真菌培養及病理檢驗，以提高病原菌確診率。",
             "依骨缺損範圍植入自體骨或異體骨促進椎體間融合，並以骨釘固定穩定脊柱；符合條件的病人可採用微創通道與經皮骨釘固定以減少肌肉破壞。",
@@ -115,7 +115,7 @@ FEATURED_PROCEDURES = [
             },
             {
                 "src": "images/featured/spinal-infection-early-preop.jpg",
-                "caption_zh": "早期轉介之腰椎感染病例術前核磁共振，病灶仍侷限且尚未演變為嚴重後凸變形。",
+                "caption_zh": "早期轉介之腰椎感染病例術前磁振造影，病灶仍侷限且尚未演變為嚴重後凸變形。",
                 "caption_en": "Preoperative lumbar MRI of an early-referred spinal infection case, showing localized involvement without severe kyphotic collapse.",
             },
             {

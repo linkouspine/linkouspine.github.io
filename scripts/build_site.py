@@ -1692,7 +1692,7 @@ def patients(lang: str) -> str:
     </section>
     <section class="section"><h2>來院就醫</h2>
       <ul>
-        <li>建議準備過去的病歷、X 光、電腦斷層或核磁共振影像，以及目前使用的藥物清單與過敏紀錄。</li>
+        <li>建議準備過去的病歷、X 光、電腦斷層或磁振造影影像，以及目前使用的藥物清單與過敏紀錄。</li>
         <li>請在就醫時詢問可能的費用，了解後再決定治療方式。</li>
         <li>門診掛號請使用長庚網路掛號，並選擇林口長庚紀念醫院。</li>
       </ul>
@@ -1850,8 +1850,8 @@ EVENT_PHOTOS = [
 
 MIS_FEATURES = [
     ("mis-lateral.jpg", "術前側位 X 光。", "Preoperative lateral radiograph."),
-    ("mis-mri-sagittal.jpg", "矢狀面核磁共振影像。", "Sagittal MRI."),
-    ("mis-mri-axial.jpg", "橫斷面核磁共振影像。", "Axial MRI."),
+    ("mis-mri-sagittal.jpg", "矢狀面磁振造影影像。", "Sagittal MRI."),
+    ("mis-mri-axial.jpg", "橫斷面磁振造影影像。", "Axial MRI."),
     ("mis-implant-model.jpg", "椎間融合器與骨釘模型。", "Model of an interbody cage and pedicle screws."),
     ("mis-scar.jpg", "微創手術後的背部傷口。", "Back incisions after minimally invasive surgery."),
 ]
