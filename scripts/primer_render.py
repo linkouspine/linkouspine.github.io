@@ -8,6 +8,7 @@ import re
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
 DATA = HERE / "primer"
 
 FIG_FILE = {
@@ -30,7 +31,7 @@ UNITS = [
         "zh_title": "脊椎構造與基本評估", "en_title": "Spinal Anatomy and Basic Assessment",
         "zh_ch": "第 1–3 章", "en_ch": "Chapters 1–3",
         "zh_author": "陳韋誠 醫師", "en_author": "Wei-Cheng Chen, MD",
-        "zh_desc": "脊椎與神經的基本構造、病史與神經學檢查、X 光、CT、MRI 入門。",
+        "zh_desc": "脊椎（spine）與神經的基本構造、病史與神經學檢查（neurological examination）、X 光、CT、MRI 入門。",
         "en_desc": "Basic spinal and neural anatomy, history and neurological examination, and introduction to X-ray, CT, and MRI.",
     },
     {
@@ -39,7 +40,7 @@ UNITS = [
         "zh_title": "常見頸椎疾病", "en_title": "Common Cervical Spine Disorders",
         "zh_ch": "第 4–6 章", "en_ch": "Chapters 4–6",
         "zh_author": "邱炳燁 醫師", "en_author": "Ping-Yeh Chiu, MD, PhD",
-        "zh_desc": "頸部疼痛與退化、頸椎神經根病變、頸椎脊髓病變。",
+        "zh_desc": "頸部疼痛與退化、頸椎神經根病變（cervical radiculopathy）、頸椎脊髓病變（cervical myelopathy）。",
         "en_desc": "Neck pain and degeneration, cervical radiculopathy, and cervical myelopathy.",
     },
     {
@@ -48,7 +49,7 @@ UNITS = [
         "zh_title": "常見胸腰椎疾病", "en_title": "Common Thoracic and Lumbar Spine Disorders",
         "zh_ch": "第 7–9 章", "en_ch": "Chapters 7–9",
         "zh_author": "陳韋誠 醫師", "en_author": "Wei-Cheng Chen, MD",
-        "zh_desc": "下背痛的初步評估、腰椎椎間盤突出、腰椎狹窄與脊椎滑脫。",
+        "zh_desc": "下背痛（low back pain）的初步評估、腰椎椎間盤突出（lumbar disc herniation）、腰椎狹窄（lumbar spinal stenosis）與脊椎滑脫（spondylolisthesis）。",
         "en_desc": "Initial evaluation of low back pain, lumbar disc herniation, and lumbar spinal stenosis and spondylolisthesis.",
     },
     {
@@ -57,7 +58,7 @@ UNITS = [
         "zh_title": "脊椎骨折與骨質疏鬆", "en_title": "Spinal Fractures and Osteoporosis",
         "zh_ch": "第 10–12 章", "en_ch": "Chapters 10–12",
         "zh_author": "蔡宗廷 醫師", "en_author": "Tsung-Ting Tsai, MD, PhD",
-        "zh_desc": "脊椎外傷與骨折初步評估、骨質疏鬆與椎體壓迫性骨折、脊椎骨折的治療與追蹤。",
+        "zh_desc": "脊椎外傷與骨折初步評估、骨質疏鬆（osteoporosis）與椎體壓迫性骨折（vertebral compression fracture）、脊椎骨折的治療與追蹤。",
         "en_desc": "Initial evaluation of spinal trauma and fractures, osteoporosis and vertebral compression fractures, and treatment and follow-up.",
     },
     {
@@ -66,7 +67,7 @@ UNITS = [
         "zh_title": "脊椎感染", "en_title": "Spinal Infection",
         "zh_ch": "第 13–15 章", "en_ch": "Chapters 13–15",
         "zh_author": "高福成 醫師", "en_author": "Fu-Cheng Kao, MD, PhD",
-        "zh_desc": "何時懷疑脊椎感染、抽血與影像與病原檢查、治療與追蹤。",
+        "zh_desc": "何時懷疑脊椎感染（spinal infection）、抽血與影像與病原檢查、治療與追蹤。",
         "en_desc": "When to suspect spinal infection, blood tests, imaging and pathogen identification, treatment and follow-up.",
     },
     {
@@ -75,7 +76,7 @@ UNITS = [
         "zh_title": "脊椎腫瘤", "en_title": "Spinal Tumors",
         "zh_ch": "第 16–18 章", "en_ch": "Chapters 16–18",
         "zh_author": "葉祐成 醫師", "en_author": "Yu-Cheng Yeh, MD",
-        "zh_desc": "認識脊椎腫瘤與轉移、腫瘤的影像與診斷、腫瘤治療目標與轉介時機。",
+        "zh_desc": "認識脊椎腫瘤（spinal tumor）與轉移（metastasis）、腫瘤的影像與診斷、腫瘤治療目標與轉介時機。",
         "en_desc": "Understanding spinal tumors and metastases, imaging and diagnosis, and treatment goals and referral timing.",
     },
     {
@@ -84,7 +85,7 @@ UNITS = [
         "zh_title": "側彎、後凸與脊椎平衡", "en_title": "Scoliosis, Kyphosis, and Spinal Balance",
         "zh_ch": "第 19–21 章", "en_ch": "Chapters 19–21",
         "zh_author": "葉祐成 醫師", "en_author": "Yu-Cheng Yeh, MD",
-        "zh_desc": "脊椎側彎入門、脊椎後凸與整體平衡、側彎評估與治療原則。",
+        "zh_desc": "脊椎側彎（scoliosis）入門、脊椎後凸（kyphosis）與整體平衡、側彎評估與治療原則。",
         "en_desc": "Introduction to scoliosis, kyphosis and global spinal balance, and evaluation and treatment principles.",
     },
     {
@@ -93,7 +94,7 @@ UNITS = [
         "zh_title": "脊椎微創手術與內視鏡", "en_title": "Minimally Invasive and Endoscopic Spine Surgery",
         "zh_ch": "第 25–28 章", "en_ch": "Chapters 25–28",
         "zh_author": "高福成 醫師", "en_author": "Fu-Cheng Kao, MD, PhD",
-        "zh_desc": "微創手術的原理與選擇、脊椎內視鏡入門、內視鏡脊椎融合、安全與學習重點。",
+        "zh_desc": "微創手術（minimally invasive surgery）的原理與選擇、脊椎內視鏡（spinal endoscopy）入門、內視鏡脊椎融合（endoscopic lumbar interbody fusion）、安全與學習重點。",
         "en_desc": "Principles and selection of minimally invasive surgery, introduction to spinal endoscopy, endoscopic lumbar fusion, and safety and learning points.",
     },
 ]
@@ -451,3 +452,28 @@ def pages():
                        f'{u["zh_no"]}：{u["zh_title"]}。主責醫師：{u["zh_author"]}。',
                        f'{u["en_no"]}: {u["en_title"]}. Lead author: {u["en_author"]}.'))
     return result
+
+
+def write_redirects() -> None:
+    """Redirect retired /en/primer/ and /en/primer/<unit>/ URLs to Chinese pages."""
+    targets = [("en/primer/", "/primer/", "長庚脊椎入門圖解｜林口長庚脊椎科")]
+    for u in UNITS:
+        targets.append((f'en/{u["slug"]}', f'/{u["slug"]}', f'{u["zh_title"]}｜長庚脊椎入門圖解'))
+    for folder, target, label in targets:
+        dest = ROOT / folder / "index.html"
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(f"""<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>{e(label)}</title>
+  <link rel="canonical" href="https://linkouspine.com{target}">
+  <meta http-equiv="refresh" content="0; url={target}">
+  <script>location.replace("{target}");</script>
+</head>
+<body>
+  <p><a href="{target}">{e(label)}</a></p>
+</body>
+</html>
+""", encoding="utf-8")

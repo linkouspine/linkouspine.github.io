@@ -25,7 +25,7 @@ NAV = [
     ("fellowship/past/", "歷年來訪", "Past Visitors"),
     ("gallery/", "活動剪影", "Gallery"),
     ("patients/", "病人專區", "For Patients"),
-    ("primer/", "脊椎專書", "Spine Primer"),
+    ("primer/", "脊椎專書", "Spine Primer (Chinese)"),
     ("contact/", "聯絡與掛號", "Contact"),
 ]
 
@@ -492,6 +492,8 @@ def page_href(prefix: str, lang: str, slug: str) -> str:
 
 def other_href(prefix: str, lang: str, slug: str) -> str:
     if lang == "zh":
+        if slug.startswith("primer/"):
+            return f"{prefix}en/"
         return f"{prefix}en/{slug}" if slug else f"{prefix}en/"
     return f"{prefix}{slug}" if slug else prefix or "./"
 
@@ -520,7 +522,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
     nav_items = []
     for item_slug, zh, en in NAV:
         label = zh if lang == "zh" else en
-        href = page_href(prefix, lang, item_slug)
+        href = page_href(prefix, "zh", item_slug) if (lang == "en" and item_slug == "primer/") else page_href(prefix, lang, item_slug)
         current_attr = ' aria-current="page"' if item_slug == current else ""
         nav_items.append(f'<a href="{href}"{current_attr}>{e(label)}</a>')
     zh_href = other_href(prefix, "en", slug) if lang == "en" else None
@@ -550,7 +552,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
     zh_home = prefix or "./"
     en_home = f"{prefix}en/"
     alt_zh = f"{prefix}{slug}" if slug else zh_home
-    alt_en = f"{prefix}en/{slug}" if slug else en_home
+    alt_en = en_home if (not slug or slug.startswith("primer/")) else f"{prefix}en/{slug}"
 
     footer_gallery = "\n"
     if slug.startswith("primer/") and slug != "primer/":
@@ -1967,10 +1969,13 @@ def build() -> None:
          "Address, directions and appointments at Linkou Chang Gung Memorial Hospital."),
     ]
     featured_render.configure_legacy(procedures)
-    pages.extend(primer_render.pages())
     for slug, current, builder, zh_title, en_title, zh_desc, en_desc in pages:
         write_page("zh", slug, zh_title, zh_desc, builder("zh"), current if slug else "")
         write_page("en", slug, en_title, en_desc, builder("en"), current if slug else "")
+
+    for slug, current, builder, zh_title, en_title, zh_desc, en_desc in primer_render.pages():
+        write_page("zh", slug, zh_title, zh_desc, builder("zh"), current)
+    primer_render.write_redirects()
 
     for slug, current, builder, zh_title, en_title, zh_desc, en_desc in featured_render.pages(DOCTORS):
         write_page("zh", slug, zh_title, zh_desc, builder("zh"), current)
