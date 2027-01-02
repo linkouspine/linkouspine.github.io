@@ -7,7 +7,7 @@
     "k": "fig",
     "fig": "4-trauma",
     "keep": true,
-    "cap": "脊椎外傷初步評估流程：救命優先，並持續記錄神經功能。電腦斷層（computed tomography, CT）；磁共振（magnetic resonance imaging, MRI）。[R01,R02,R09]"
+    "cap": "脊椎外傷初步評估流程：救命優先，並持續記錄神經功能。電腦斷層（computed tomography, CT）；磁振造影（magnetic resonance imaging, MRI）。[R01,R02,R09]"
   },
   {
     "k": "p",
@@ -68,7 +68,7 @@
       ],
       [
         "A：壓迫",
-        "A1 楔形骨折：後壁完整。\nA2 分裂骨折：上下終板（endplate）骨折，後壁完整。\nA3／A4 爆裂骨折：後壁受累，分別影響一個／兩個終板。須檢查椎管（spinal canal）。"
+        "A1 楔形骨折：後壁完整。\nA2 分裂骨折：上下終板（endplate）骨折，後壁完整。\nA3／A4 爆裂骨折：後壁受損，分別影響一個／兩個終板。須檢查椎管（spinal canal）。"
       ],
       [
         "B：張力帶損傷",
@@ -139,7 +139,7 @@
     "k": "fig",
     "fig": "4-07",
     "keep": true,
-    "cap": "圖 4-07｜磁共振（magnetic resonance imaging, MRI）骨髓訊號概念圖：T1 加權影像與短時反轉恢復序列（STIR）。[R07]"
+    "cap": "圖 4-07｜磁振造影（magnetic resonance imaging, MRI）骨髓訊號概念圖：T1 加權影像與短時反轉恢復序列（STIR）。[R07]"
   },
   {
     "k": "table",
@@ -164,7 +164,7 @@
   },
   {
     "k": "p",
-    "text": "骨髓水腫較支持新近或仍有活性的骨折，但不能精確判定時間。癌症史、發燒、非典型骨破壞，或椎旁／硬膜外（epidural）腫塊，須考慮腫瘤或感染；依需要加做影像、抽血或組織診斷，並核對疼痛位置。[R06,R07]"
+    "text": "骨髓水腫較可能代表近期或仍有活性的骨折，但不能精確判定時間。癌症史、發燒、非典型骨破壞，或椎旁／硬膜外（epidural）腫塊，須考慮腫瘤或感染；依需要加做影像、抽血或組織診斷，並核對疼痛位置。[R06,R07]"
   },
   {
     "k": "section",
@@ -199,7 +199,7 @@
     "k": "fig",
     "fig": "4-09",
     "keep": true,
-    "cap": "圖 4-09｜已確認骨折後的處置思路：保守治療（conservative treatment）或介入評估。[R03,R07,R08]"
+    "cap": "圖 4-09｜已確認骨折後的處置流程：保守治療（conservative treatment）或介入評估。[R03,R07,R08]"
   },
   {
     "k": "p",
@@ -217,7 +217,7 @@
   },
   {
     "k": "p",
-    "text": "NOGG 不建議常規進行；ACR 認為，部分有症狀、磁共振（magnetic resonance imaging, MRI）顯示水腫或椎體內裂隙（intravertebral cleft）的病人可考慮。須權衡替代治療與骨水泥（bone cement）外漏（cement leakage）等風險。[R07,R08]"
+    "text": "NOGG 不建議常規進行；ACR 認為，部分有症狀、磁振造影（magnetic resonance imaging, MRI）顯示水腫或椎體內裂隙（intravertebral cleft）的病人可考慮。須權衡替代治療與骨水泥（bone cement）外漏（cement leakage）等風險。[R07,R08]"
   },
   {
     "k": "section",
