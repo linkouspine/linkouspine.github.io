@@ -679,12 +679,16 @@ def home(lang: str) -> str:
         <h2>關於本科</h2>
         <p class="lede">本科以脊椎畸形矯正及微創脊椎手術為主要特色。團隊依症狀、神經受壓位置、脊椎穩定度及整體排列，評估保守治療與手術的適用時機。</p>
         <div class="feature-grid">
-          <article class="feature"><h3>醫師團隊</h3><p>認識本科十三位醫師的職稱、專長與經歷。</p></article>
-          <article class="feature"><h3>特色手術</h3><p>微創與椎間盤手術、脊椎畸形矯正、重建、感染及翻修手術。</p></article>
-          <article class="feature"><h3>研究與論文</h3><p>依主題整理本科發表的論文，涵蓋影像分析、微創手術、脊椎固定、感染與腫瘤，以及手術前後照護。</p></article>
-          <article class="feature"><h3>研修與訪問</h3><p>歡迎國外醫師申請短期觀察或臨床研修，並可查看歷年訪問醫師紀錄。</p></article>
-          <article class="feature"><h3>病人專區</h3><p>就醫準備、醫病共同決策、需要儘快就醫的警訊，以及長庚網路掛號。</p></article>
-          <article class="feature"><h3>聯絡與交通</h3><p>院區地址、機場捷運交通方式，以及骨科病房位置。</p></article>
+          <a class="feature feature-link" href="about/"><h3>關於脊椎科</h3><p>本科簡介、照護範圍與骨骼關節研究中心。</p></a>
+          <a class="feature feature-link" href="team/"><h3>醫師團隊</h3><p>本科十三位醫師的職稱、專長與經歷。</p></a>
+          <a class="feature feature-link" href="featured/"><h3>特色手術</h3><p>微創融合、內視鏡、胸椎清創減壓、脊椎感染、頸椎、側彎與駝背矯正、重建及翻修手術。</p></a>
+          <a class="feature feature-link" href="research/"><h3>研究與論文</h3><p>各醫師代表論文，以及依主題分類的本科論文。</p></a>
+          <a class="feature feature-link" href="en/fellowship/"><h3>研修與訪問</h3><p>國外醫師申請觀察學習與臨床研修（英文頁）。</p></a>
+          <a class="feature feature-link" href="fellowship/past/"><h3>歷年來訪</h3><p>歷年國外訪問醫師與學術交流紀錄。</p></a>
+          <a class="feature feature-link" href="gallery/"><h3>活動剪影</h3><p>國際交流與學術活動照片。</p></a>
+          <a class="feature feature-link" href="patients/"><h3>病人專區</h3><p>就醫準備、醫病共同決策、需要儘快就醫的警訊與網路掛號。</p></a>
+          <a class="feature feature-link" href="primer/"><h3>脊椎專書</h3><p>《長庚脊椎入門圖解》，給醫學生與住院醫師的脊椎入門專書。</p></a>
+          <a class="feature feature-link" href="contact/"><h3>聯絡與掛號</h3><p>院區地址、機場捷運交通、骨科病房位置與掛號。</p></a>
         </div>
       </section>
     </div>
@@ -715,12 +719,16 @@ def home(lang: str) -> str:
         <h2>About the division</h2>
         <p class="lede">The division’s main areas of focus are spinal deformity correction and minimally invasive spine surgery. We consider symptoms, the site of nerve compression, spinal stability and overall alignment when deciding between non-operative care and surgery.</p>
         <div class="feature-grid">
-          <article class="feature"><h3>Team</h3><p>Meet the division’s thirteen physicians, with their titles, specialties and experience.</p></article>
-          <article class="feature"><h3>Signature surgeries</h3><p>Minimally invasive and disc surgery, spinal deformity correction, reconstruction, infection and revision surgery.</p></article>
-          <article class="feature"><h3>Research</h3><p>The division’s publications by topic, including imaging analysis, minimally invasive surgery, spinal fixation, infection and tumors, and perioperative care.</p></article>
-          <article class="feature"><h3>Fellowship</h3><p>Physicians from other countries are welcome to apply for an observership or clinical fellowship, and to view past visiting physicians.</p></article>
-          <article class="feature"><h3>For patients</h3><p>Preparing for your visit, shared decision-making, warning signs that need prompt care, and Chang Gung online registration.</p></article>
-          <article class="feature"><h3>Contact</h3><p>Campus address, getting here by Airport MRT, and orthopaedic ward locations.</p></article>
+          <a class="feature feature-link" href="about/"><h3>About</h3><p>Overview of the division, scope of care and the Bone and Joint Research Center.</p></a>
+          <a class="feature feature-link" href="team/"><h3>Team</h3><p>Titles, specialties and experience of the division’s thirteen physicians.</p></a>
+          <a class="feature feature-link" href="featured/"><h3>Featured Procedures</h3><p>Minimally invasive fusion, endoscopy, thoracic debridement and decompression, spinal infection, cervical surgery, scoliosis and kyphosis correction, reconstruction and revision surgery.</p></a>
+          <a class="feature feature-link" href="research/"><h3>Research</h3><p>Representative papers of each physician and the division’s publications by topic.</p></a>
+          <a class="feature feature-link" href="fellowship/"><h3>Fellowship</h3><p>Observership and clinical fellowship applications for physicians from other countries.</p></a>
+          <a class="feature feature-link" href="fellowship/past/"><h3>Past Visitors</h3><p>Visiting physicians and academic exchanges over the years.</p></a>
+          <a class="feature feature-link" href="gallery/"><h3>Gallery</h3><p>Photographs of international exchange and academic events.</p></a>
+          <a class="feature feature-link" href="patients/"><h3>For Patients</h3><p>Preparing for your visit, shared decision-making, warning signs that need prompt care, and online registration.</p></a>
+          <a class="feature feature-link" href="../primer/"><h3>Spine Primer (Chinese)</h3><p>Chang Gung Spine Primer, an introductory textbook for medical students and residents, written in Chinese with English terms.</p></a>
+          <a class="feature feature-link" href="contact/"><h3>Contact</h3><p>Campus address, getting here by Airport MRT, orthopaedic ward locations and appointments.</p></a>
         </div>
       </section>
     </div>
