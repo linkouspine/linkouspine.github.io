@@ -568,7 +568,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
         if lang == "zh"
         else f"Email: {email_link()}"
     )
-    extra_scripts = f'  <script src="{prefix}js/publications.js"></script>\n' if slug == "research/" else ""
+    extra_scripts = f'  <script src="{prefix}js/publications.js?v=20270102-research-layout"></script>\n' if slug == "research/" else ""
     addr = (
         "桃園市龜山區復興街5號"
         if lang == "zh"
@@ -584,7 +584,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
         gallery_href = prefix + ("en/" if lang == "en" else "") + "gallery/"
         gallery_label = "活動剪影" if lang == "zh" else "Gallery"
         footer_gallery += f'        <p><a href="{gallery_href}">{gallery_label}</a></p>\n'
-    css_version = "?v=20270102-primer-cards"
+    css_version = "?v=20270102-research-layout"
     robots_meta = '\n  <meta name="robots" content="noindex">' if noindex else ""
     return f"""<!DOCTYPE html>
 <html lang="{html_lang}">
@@ -1118,8 +1118,8 @@ def research_base(lang: str) -> str:
 
     if lang == "zh":
         return f"""
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">研究與論文</p><h1>從臨床問題到發表</h1><p>團隊研究涵蓋脊椎畸形與影像分析、微創手術、脊椎固定、感染與腫瘤，以及手術前後照護。</p></div></section>
-  <main id="content"><div class="wrap">
+  <section class="page-hero research-hero"><div class="wrap research-wrap"><p class="eyebrow">研究與論文</p><h1>從臨床問題到發表</h1><p>團隊研究涵蓋脊椎畸形與影像分析、微創手術、脊椎固定、感染與腫瘤，以及手術前後照護。</p></div></section>
+  <main id="content" class="research-main"><div class="wrap research-wrap">
     <section class="section">
       <h2>本科論文</h2>
       <p>本科共 {total} 篇論文，依研究主題分類。點選分類可展開完整列表，各分類內由新到舊排列。深藍色標示者為本科成員。</p>
@@ -1154,8 +1154,8 @@ def research_base(lang: str) -> str:
   </div></main>
 """
     return f"""
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">Research and publications</p><h1>From clinical questions to publication</h1><p>The division’s research includes spinal deformity and imaging, minimally invasive surgery, spinal fixation, infection and tumors, and care before and after surgery.</p></div></section>
-  <main id="content"><div class="wrap">
+  <section class="page-hero research-hero"><div class="wrap research-wrap"><p class="eyebrow">Research and publications</p><h1>From clinical questions to publication</h1><p>The division’s research includes spinal deformity and imaging, minimally invasive surgery, spinal fixation, infection and tumors, and care before and after surgery.</p></div></section>
+  <main id="content" class="research-main"><div class="wrap research-wrap">
     <section class="section">
       <h2>Division publications</h2>
       <p>The Spine Division has {total} papers, grouped by research topic. Open a category to see the full list. Within each category, papers are arranged from newest to oldest. Division members are highlighted in dark blue.</p>
