@@ -470,7 +470,7 @@ def render_merged_sections(proc: dict, lang: str, p: str) -> str:
         meta = " · ".join(x for x in [str(paper.get("year") or ""), paper.get("journal", "")] if x)
         pub_items.append(f"""        <li class="featured-pub">
           <div class="featured-pub-title">{e(paper.get("title", ""))}</div>
-          <div class="featured-pub-authors">{e(paper.get("authors", ""))}</div>
+          <div class="featured-pub-authors">{e(zh_authors(paper.get("authors", "")) if zh else paper.get("authors", ""))}</div>
           <div class="featured-pub-meta">{e(meta)}{(" · " + links) if links else ""}</div>
         </li>""")
     h = (lambda a, b: a if zh else b)
@@ -596,6 +596,19 @@ def overview_items(lang: str) -> list:
     return items, details
 
 
+ZH_AUTHOR_NAMES = {
+    "Fu TS": "傅再生", "Lai PL": "賴伯亮", "Tsai TT": "蔡宗廷", "Chen LH": "陳力輝",
+    "Niu CC": "牛自健", "Hsieh MK": "謝明凱", "Yu CW": "游家偉", "Kao FC": "高福成",
+    "Chiu PY": "邱炳燁", "Yeh YC": "葉祐成", "Hu YH": "胡永學", "Luo AJ": "羅安志",
+    "Chen WJ": "陳文哲", "Li YD": "李昀達", "Liao JC": "廖仁宗",
+}
+
+
+def zh_authors(authors: str) -> str:
+    parts = [a.strip() for a in authors.split(";") if a.strip()]
+    return "、".join(ZH_AUTHOR_NAMES.get(a, a) for a in parts)
+
+
 def featured_card(proc: dict, lang: str) -> dict:
     return {
         "slug": proc["slug"],
@@ -695,6 +708,8 @@ def render_detail(proc: dict, lang: str) -> str:
         journal = paper.get("journal", "")
         p_title = paper.get("title", "")
         authors = paper.get("authors", "")
+        if zh:
+            authors = zh_authors(authors)
         links = _pub_link_html(paper)
         meta_parts = [x for x in [str(year) if year else "", journal] if x]
         meta = " · ".join(meta_parts)
@@ -1002,8 +1017,8 @@ THORACIC = {
     "refs_note_zh": "以下為本科發表的論文。",
     "refs_note_en": "Papers published by our division.",
     "refs_zh": [
-        "Kao FC, Thapa SB, Lu ML, 蔡宗廷（通訊作者）, Lai PL, Niu CC, Chen LH, Chen WJ. Costotransversectomy approach for treatment of thoracic spine infection. Formosan Journal of Musculoskeletal Disorders. 2014;5(2):59-67.",
-        "高福成（共同第一作者）、蔡宗廷（共同第一作者、通訊作者）, Niu CC, Lai PL, Chen LH, Chen WJ. One-stage posterior approaches for treatment of thoracic spinal infection: Transforaminal and costotransversectomy, compared with anterior approach with posterior instrumentation. Medicine. 2017;96(42):e8352.",
+        "高福成（第一作者）、Thapa SB、Lu ML、蔡宗廷（通訊作者）、賴伯亮、牛自健、陳力輝、陳文哲. Costotransversectomy approach for treatment of thoracic spine infection. Formosan Journal of Musculoskeletal Disorders. 2014;5(2):59-67.",
+        "高福成（共同第一作者）、蔡宗廷（共同第一作者、通訊作者）、牛自健、賴伯亮、陳力輝、陳文哲. One-stage posterior approaches for treatment of thoracic spinal infection: Transforaminal and costotransversectomy, compared with anterior approach with posterior instrumentation. Medicine. 2017;96(42):e8352.",
     ],
     "refs_en": [
         "Kao FC, Thapa SB, Lu ML, Tsai TT (corresponding author), Lai PL, Niu CC, Chen LH, Chen WJ. Costotransversectomy approach for treatment of thoracic spine infection. Formosan Journal of Musculoskeletal Disorders. 2014;5(2):59-67.",
