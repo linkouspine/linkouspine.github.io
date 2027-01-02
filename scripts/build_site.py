@@ -106,7 +106,7 @@ DOCTORS = [
         "id": "chen-lh",
         "zh": "陳力輝",
         "en": "Lih-Huei Chen, MD",
-        "title_zh": "主治醫師、教授；骨科部前部主任、脊椎科前科主任",
+        "title_zh": "主治醫師、教授；骨科部前任部主任、脊椎科前任科主任",
         "title_en": "Attending Physician; Professor; former Chief of the Department and former Chief of the Spine Division",
         "spec_zh": [
             "椎間盤突出、脊椎滑脫、脊椎側彎等退化性病變",
@@ -130,7 +130,7 @@ DOCTORS = [
         "id": "niu",
         "zh": "牛自健",
         "en": "Chi-Chien Niu, MD",
-        "title_zh": "主治醫師、教授；骨科部前副部主任、脊椎科前科主任",
+        "title_zh": "主治醫師、教授；骨科部前任副部主任、脊椎科前任科主任",
         "title_en": "Attending Physician; Professor; former Deputy Chief of the Department and former Chief of the Spine Division",
         "spec_zh": [
             "頸椎外科手術",
