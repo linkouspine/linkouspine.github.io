@@ -995,7 +995,7 @@ PUB_CATEGORIES = [
     ("surgery", "胸腰椎手術與融合技術", "Thoracolumbar Surgery & Fusion Techniques"),
     ("tumor", "脊椎腫瘤", "Spinal Tumors"),
     ("ai", "人工智慧與影像分析", "Artificial Intelligence & Imaging"),
-    ("comp", "手術併發症、疼痛與圍手術期照護", "Complications, Pain & Perioperative Care"),
+    ("comp", "手術併發症、疼痛與手術全期照護", "Complications, Pain & Perioperative Care"),
     ("bio", "生醫材料與組織工程", "Biomaterials & Tissue Engineering"),
     ("biosensing", "生物感測與檢測平臺", "Biosensing & Diagnostic Platforms"),
     ("other", "其他骨科研究", "Other Orthopaedic Research"),
