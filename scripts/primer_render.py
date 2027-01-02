@@ -424,9 +424,9 @@ def index_body(lang, prefix=""):
             status = "編寫中" if lang == "zh" else "In preparation"
             badge = f'<p class="primer-status"><span>{status}</span></p>'
         if lang == "zh":
-            cards.append(f'<article class="feature primer-card"><p class="eyebrow">{e(u["zh_no"])}　{e(u["zh_ch"])}</p><h3>{e(u["zh_title"])}</h3><p>{e(u["zh_desc"])}</p><p class="primer-author">主責醫師：{e(u["zh_author"])}</p>{badge}<a href="{href}">閱讀本單元</a></article>')
+            cards.append(f'<a class="feature primer-card feature-link" href="{href}"><p class="eyebrow">{e(u["zh_no"])}　{e(u["zh_ch"])}</p><h3>{e(u["zh_title"])}</h3><p>{e(u["zh_desc"])}</p><p class="primer-author">主責醫師：{e(u["zh_author"])}</p>{badge}</a>')
         else:
-            cards.append(f'<article class="feature primer-card"><p class="eyebrow">{e(u["en_no"])} · {e(u["en_ch"])}</p><h3>{e(u["en_title"])}</h3><p>{e(u["en_desc"])}</p><p class="primer-author">Lead author: {e(u["en_author"])}</p>{badge}<a href="{href}">Read this unit</a></article>')
+            cards.append(f'<a class="feature primer-card feature-link" href="{href}"><p class="eyebrow">{e(u["en_no"])} · {e(u["en_ch"])}</p><h3>{e(u["en_title"])}</h3><p>{e(u["en_desc"])}</p><p class="primer-author">Lead author: {e(u["en_author"])}</p>{badge}</a>')
     if lang == "zh":
         return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">教學</p><h1>長庚脊椎入門圖解</h1><p class="hero-audience">醫學生與住院醫師專書</p><p>林口長庚骨科部脊椎科編寫，以圖解與基本概念為主的脊椎入門教材。</p></div></section>

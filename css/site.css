@@ -1099,3 +1099,8 @@ a.feature-link h3 { color: #0F2A5B; }
 a.feature-link p { margin-bottom: 0; }
 a.feature-link:hover, a.feature-link:focus-visible { border-color: #F86000; box-shadow: 0 4px 14px rgba(15,42,91,.08); }
 a.feature-link:hover h3, a.feature-link:focus-visible h3 { color: #1D4280; }
+
+a.feature.primer-card.feature-link p { margin-bottom: 14px; }
+a.feature.primer-card.feature-link .eyebrow { margin: 0 0 6px; }
+a.feature.primer-card.feature-link .primer-status { margin-top: 18px; margin-bottom: 0; }
+a.feature.primer-card.feature-link > :last-child { margin-bottom: 0; }

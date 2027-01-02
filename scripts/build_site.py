@@ -40,7 +40,7 @@ DOCTORS = [
             "下背痛及坐骨神經痛",
             "椎間盤突出症、椎管狹窄症",
             "微創脊椎手術、脊椎微創內視鏡手術",
-            "骨質疏鬆症、骨水泥注射椎體成型手術",
+            "骨質疏鬆症、骨水泥注射椎體成形術",
             "脊椎側彎駝背變形矯正、脊椎骨折、感染、腫瘤治療",
             "脊椎椎間盤退化性病變及幹細胞骨再生基礎研究",
         ],
@@ -588,7 +588,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
         gallery_href = prefix + ("en/" if lang == "en" else "") + "gallery/"
         gallery_label = "活動剪影" if lang == "zh" else "Gallery"
         footer_gallery += f'        <p><a href="{gallery_href}">{gallery_label}</a></p>\n'
-    css_version = "?v=20270102-featured-merged"
+    css_version = "?v=20270102-primer-cards"
     robots_meta = '\n  <meta name="robots" content="noindex">' if noindex else ""
     return f"""<!DOCTYPE html>
 <html lang="{html_lang}">
@@ -1141,7 +1141,7 @@ def research_base(lang: str) -> str:
       <h2>獎項</h2>
       <p>2026 年 12 月 29 日，林口長庚紀念醫院團隊以「萬用脊椎骨釘拔除器」獲得第二十三屆國家新創獎臨床新創獎。團隊成員為蔡宗廷、陳韋誠、何怡蒨、黃芊瑄、王上元。</p>
       <div class="gallery">
-        <figure><img src="../images/awards/national-innovation-award-2026-plaque.jpg" alt="第二十三屆國家新創獎獎牌，萬用脊椎骨釘拔除器獲臨床新創獎。" width="792" height="1086" loading="lazy"><figcaption>第二十三屆國家新創獎獎牌。</figcaption></figure>
+        <figure><img src="../images/awards/national-innovation-award-2026-medal.jpg" alt="第二十三屆國家新創獎獎牌，萬用脊椎骨釘拔除器獲臨床新創獎。" width="498" height="573" loading="lazy"><figcaption>第二十三屆國家新創獎獎牌。</figcaption></figure>
       </div>
     </section>
   </div></main>
@@ -1177,7 +1177,7 @@ def research_base(lang: str) -> str:
       <h2>Awards</h2>
       <p>On 29 December 2026, a team from Linkou Chang Gung Memorial Hospital received the 23rd National Innovation Award in the Clinical Research Category for the Universal Pedicle Screw Removal Instrument. The team members are Tsung-Ting Tsai, Wei-Cheng Chen, Yi-Ju Ho, Amy Huang and Sam Wang.</p>
       <div class="gallery">
-        <figure><img src="../../images/awards/national-innovation-award-2026-plaque.jpg" alt="Plaque of the 23rd National Innovation Award for the Universal Pedicle Screw Removal Instrument." width="792" height="1086" loading="lazy"><figcaption>Plaque of the 23rd National Innovation Award.</figcaption></figure>
+        <figure><img src="../../images/awards/national-innovation-award-2026-medal.jpg" alt="Medal of the 23rd National Innovation Award for the Universal Pedicle Screw Removal Instrument." width="498" height="573" loading="lazy"><figcaption>Medal of the 23rd National Innovation Award.</figcaption></figure>
       </div>
     </section>
   </div></main>
