@@ -415,7 +415,7 @@ def index_body(lang, prefix=""):
             cards.append(f'<article class="feature primer-card"><p class="eyebrow">{e(u["en_no"])} · {e(u["en_ch"])}</p><h3>{e(u["en_title"])}</h3><p>{e(u["en_desc"])}</p><p class="primer-author">Lead author: {e(u["en_author"])}</p>{badge}<a href="{href}">Read this unit</a></article>')
     if lang == "zh":
         return f"""
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">教學</p><h1>長庚脊椎入門圖解</h1><p>林口長庚骨科部脊椎科為醫學生與住院醫師編寫的入門教材。</p></div></section>
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">教學</p><h1>長庚脊椎入門圖解</h1><p class="hero-audience">醫學生與住院醫師專書</p><p>林口長庚骨科部脊椎科編寫，以圖解與基本概念為主的脊椎入門教材。</p></div></section>
   <main id="content"><div class="wrap">
     <section class="section">
       <p class="lede">《長庚脊椎入門圖解》依單元編排，各單元由主責醫師編寫。</p>
@@ -424,7 +424,7 @@ def index_body(lang, prefix=""):
   </div></main>
 """
     return f"""
-  <section class="page-hero"><div class="wrap"><p class="eyebrow">Education</p><h1>Chang Gung Spine Primer</h1><p>Introductory teaching material written by the Spine Division, Department of Orthopaedic Surgery, Linkou Chang Gung Memorial Hospital, for medical students and residents.</p></div></section>
+  <section class="page-hero"><div class="wrap"><p class="eyebrow">Education</p><h1>Chang Gung Spine Primer</h1><p class="hero-audience">A textbook for medical students and residents</p><p>Written by the Spine Division, Department of Orthopaedic Surgery, Linkou Chang Gung Memorial Hospital, focusing on illustrations and basic concepts.</p></div></section>
   <main id="content"><div class="wrap">
     <section class="section">
       <p class="lede">The Chang Gung Spine Primer is arranged in units, each written by its lead author.</p>
