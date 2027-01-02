@@ -681,7 +681,7 @@ def home(lang: str) -> str:
         <div class="feature-grid">
           <a class="feature feature-link" href="about/"><h3>關於脊椎科</h3><p>本科簡介、照護範圍與骨骼關節研究中心。</p></a>
           <a class="feature feature-link" href="team/"><h3>醫師團隊</h3><p>本科十三位醫師的職稱、專長與經歷。</p></a>
-          <a class="feature feature-link" href="featured/"><h3>特色手術</h3><p>微創融合、內視鏡、胸椎清創減壓、脊椎感染、頸椎、側彎與駝背矯正、重建及翻修手術。</p></a>
+          <a class="feature feature-link" href="featured/"><h3>特色手術</h3><p>本科常規執行的特色手術、臨床經驗與研究成果，供國內外醫師參考與交流。</p></a>
           <a class="feature feature-link" href="research/"><h3>研究與論文</h3><p>各醫師代表論文，以及依主題分類的本科論文。</p></a>
           <a class="feature feature-link" href="en/fellowship/"><h3>研修與訪問</h3><p>國外醫師申請觀察學習與臨床研修（英文頁）。</p></a>
           <a class="feature feature-link" href="fellowship/past/"><h3>歷年來訪</h3><p>歷年國外訪問醫師與學術交流紀錄。</p></a>
@@ -721,7 +721,7 @@ def home(lang: str) -> str:
         <div class="feature-grid">
           <a class="feature feature-link" href="about/"><h3>About</h3><p>Overview of the division, scope of care and the Bone and Joint Research Center.</p></a>
           <a class="feature feature-link" href="team/"><h3>Team</h3><p>Titles, specialties and experience of the division’s thirteen physicians.</p></a>
-          <a class="feature feature-link" href="featured/"><h3>Featured Procedures</h3><p>Minimally invasive fusion, endoscopy, thoracic debridement and decompression, spinal infection, cervical surgery, scoliosis and kyphosis correction, reconstruction and revision surgery.</p></a>
+          <a class="feature feature-link" href="featured/"><h3>Featured Procedures</h3><p>Specialized procedures we routinely perform, with our clinical experience and research, for physicians in Taiwan and abroad.</p></a>
           <a class="feature feature-link" href="research/"><h3>Research</h3><p>Representative papers of each physician and the division’s publications by topic.</p></a>
           <a class="feature feature-link" href="fellowship/"><h3>Fellowship</h3><p>Observership and clinical fellowship applications for physicians from other countries.</p></a>
           <a class="feature feature-link" href="fellowship/past/"><h3>Past Visitors</h3><p>Visiting physicians and academic exchanges over the years.</p></a>
