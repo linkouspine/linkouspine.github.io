@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Render Featured Procedures overview and detail pages for linkouspine.com."""
 
-from html import escape as e
+from html import escape as e, unescape
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -165,26 +166,119 @@ def _prefix(lang: str, slug: str) -> str:
     return "../" * full.count("/")
 
 
+# Former /procedures/ sections. Content is extracted from the original generator
+# so that approved text, images and captions remain verbatim.
+LEGACY_PROCEDURES = [
+    ("minimally-invasive-fusion", "images/features/mis-implant-model.jpg",
+     "椎間融合器與骨釘模型。", "Model of an interbody cage and pedicle screws.",
+     "依病情評估單純減壓、融合手術或人工椎間盤置換。",
+     "Assessment for decompression, spinal fusion or artificial disc replacement."),
+    ("thoracic-interbody-debridement", "images/features/endo-approach.jpg",
+     "胸椎椎體間清創減壓路徑示意。", "Approach for thoracic interbody debridement and decompression.",
+     "胸椎椎體間的清創與減壓。",
+     "Interbody debridement and decompression of the thoracic spine."),
+    ("endoscopic-spine-surgery", "images/features/endo-view.jpg",
+     "內視鏡手術視野。", "Endoscopic view.",
+     "經由小切口，以內視鏡進行神經減壓。",
+     "Endoscopic nerve decompression through a small incision."),
+    ("cervical-surgery", "images/featured/cervical-surgery-illustration.svg",
+     "頸椎手術示意圖", "Illustration of cervical spine surgery",
+     "以前路或後路減壓，並依病情考慮椎板成形術。",
+     "Anterior or posterior decompression, with laminoplasty for suitable patients."),
+    ("scoliosis-kyphosis-correction", "images/featured/scoliosis-kyphosis-correction-illustration.svg",
+     "脊椎側彎示意圖", "Illustration of scoliosis",
+     "依全脊椎排列，規劃矯正目標與固定範圍。",
+     "Correction goals and fusion levels based on whole-spine alignment."),
+    ("reconstruction", "images/features/tumour-reconstruction.jpg",
+     "脊椎腫瘤切除、標本與重建影像。", "Spinal tumor excision, specimen and reconstruction.",
+     "依神經受壓、骨質與脊椎穩定度規劃手術。",
+     "Surgery planned around nerve compression, bone quality and spinal stability."),
+    ("revision-surgery", "images/featured/revision-surgery-illustration.svg",
+     "翻修手術示意圖", "Illustration of revision surgery",
+     "檢視症狀、既往手術與影像，決定是否再次手術。",
+     "Review of symptoms, earlier operations and imaging to assess further surgery."),
+    ("nerve-blocks", "images/featured/nerve-blocks-illustration.svg",
+     "神經阻斷術示意圖", "Illustration of a nerve block",
+     "在影像導引下注射藥物，診斷與治療脊椎相關疼痛。",
+     "Image-guided injections to diagnose and treat spine-related pain."),
+]
+
+
+def configure_legacy(source) -> None:
+    global LEGACY_SOURCE
+    LEGACY_SOURCE = source
+
+
+LEGACY_SOURCE = None
+
+
+def legacy_sections(lang: str) -> list:
+    if LEGACY_SOURCE is None:
+        return []
+    html = LEGACY_SOURCE(lang)
+    sections = re.findall(r'<section class="section"><h2>(.*?)</h2>(.*?)</section>', html, flags=re.S)
+    if len(sections) != len(LEGACY_PROCEDURES):
+        raise ValueError("Unexpected number of original procedure sections")
+    return sections
+
+
+def overview_items(lang: str) -> list:
+    items = []
+    zh = lang == "zh"
+    old_prefix = "../" if zh else "../../"
+    new_prefix = _prefix(lang, "featured/item/")
+    details = {}
+    for meta, (title, content) in zip(LEGACY_PROCEDURES, legacy_sections(lang)):
+        slug, image, alt_zh, alt_en, sum_zh, sum_en = meta
+        items.append({
+            "slug": slug,
+            "title": unescape(title),
+            "summary": sum_zh if zh else sum_en,
+            "image": image,
+            "alt": alt_zh if zh else alt_en,
+        })
+        content = content.replace(f'"{old_prefix}images/', f'"{new_prefix}images/')
+        details[slug] = (title, content)
+        if slug == "thoracic-interbody-debridement":
+            items.extend(featured_card(proc, lang) for proc in FEATURED_PROCEDURES)
+    if LEGACY_SOURCE is None:
+        items.extend(featured_card(proc, lang) for proc in FEATURED_PROCEDURES)
+    return items, details
+
+
+def featured_card(proc: dict, lang: str) -> dict:
+    return {
+        "slug": proc["slug"],
+        "title": proc["title_" + lang],
+        "summary": proc["summary_" + lang],
+        "image": proc["card_image"],
+        "alt": proc["card_alt_" + lang],
+    }
+
+
+
+
 def render_overview(lang: str) -> str:
     p = _prefix(lang, "featured/")
     if lang == "zh":
         eyebrow = "特色手術"
         h1 = "林口長庚脊椎科特色手術"
-        lead = "彙整本科各類微創、清創固定與重建手術的適應症、進行方式、術後恢復與臨床實證，點選任一項目即可閱讀完整說明。"
+        lead = "本科會向病人及家人說明治療目的、風險與其他選擇，並共同決定治療方式。"
     else:
         eyebrow = "Featured Procedures"
         h1 = "Featured Spine Procedures"
-        lead = "Explore our division's surgical techniques—including indications, operative workflow, recovery expectations, clinical images, and published outcomes. Select any card for full details."
+        lead = "We explain the purpose and risks of treatment, as well as the alternatives, and decide on a course of treatment with patients and their families."
 
     cards = []
-    for proc in FEATURED_PROCEDURES:
-        title = proc["title_zh"] if lang == "zh" else proc["title_en"]
-        summary = proc["summary_zh"] if lang == "zh" else proc["summary_en"]
-        alt = proc["card_alt_zh"] if lang == "zh" else proc["card_alt_en"]
+    items, _ = overview_items(lang)
+    for proc in items:
+        title = proc["title"]
+        summary = proc["summary"]
+        alt = proc["alt"]
         href = f'{proc["slug"]}/'
         cards.append(f"""      <a class="featured-card" href="{e(href)}">
         <div class="featured-card-media">
-          <img src="{p}{e(proc['card_image'])}" alt="{e(alt)}">
+          <img src="{p}{e(proc['image'])}" alt="{e(alt)}">
         </div>
         <div class="featured-card-body">
           <h2>{e(title)}</h2>
@@ -367,4 +461,65 @@ def pages(doctors: list) -> list:
                 proc["summary_en"],
             )
         )
+    out[1:1] = legacy_pages()
     return out
+
+
+def render_legacy_detail(index: int, lang: str) -> str:
+    slug = LEGACY_PROCEDURES[index][0]
+    _, details = overview_items(lang)
+    title, content = details[slug]
+    eyebrow = "特色手術" if lang == "zh" else "Featured Procedures"
+    # The page heading carries the original section title.
+    only_images = "<img " in content and "<li>" not in content and "<p>" not in content
+    cls = "section featured-legacy featured-legacy-single" if only_images else "section featured-legacy"
+    return f"""
+  <section class="page-hero"><div class="wrap">
+    <p class="eyebrow">{e(eyebrow)}</p>
+    <h1>{title}</h1>
+  </div></section>
+  <main id="content"><div class="wrap">
+    <section class="{cls}">{content}</section>
+  </div></main>
+"""
+
+
+def legacy_pages() -> list:
+    out = []
+    zh_sections = legacy_sections("zh")
+    en_sections = legacy_sections("en")
+    for i, meta in enumerate(LEGACY_PROCEDURES if LEGACY_SOURCE is not None else []):
+        out.append((
+            f"featured/{meta[0]}/",
+            "featured/",
+            lambda lang, _i=i: render_legacy_detail(_i, lang),
+            f"{unescape(zh_sections[i][0])}｜特色手術｜林口長庚脊椎科",
+            f"{unescape(en_sections[i][0])} | Featured Procedures | Linkou Spine Division",
+            meta[4],
+            meta[5],
+        ))
+    return out
+
+
+def write_redirects() -> None:
+    for lang in ("zh", "en"):
+        folder = "procedures/" if lang == "zh" else "en/procedures/"
+        target = "/featured/" if lang == "zh" else "/en/featured/"
+        label = "特色手術" if lang == "zh" else "Featured Procedures"
+        html_lang = "zh-Hant" if lang == "zh" else "en"
+        dest = ROOT / folder / "index.html"
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(f"""<!DOCTYPE html>
+<html lang="{html_lang}">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>{label}</title>
+  <link rel="canonical" href="https://linkouspine.com{target}">
+  <meta http-equiv="refresh" content="0; url={target}">
+  <script>location.replace("{target}");</script>
+</head>
+<body>
+</body>
+</html>
+""", encoding="utf-8")

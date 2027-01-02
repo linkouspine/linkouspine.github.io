@@ -863,7 +863,7 @@ tr:last-child td { border-bottom: 0; }
 /* Featured procedures (/featured/ and /featured/<slug>/) */
 .featured-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(310px, 100%), 1fr));
   gap: 24px;
 }
 .featured-card {
@@ -1058,4 +1058,32 @@ tr:last-child td { border-bottom: 0; }
 .featured-pub-meta a {
   color: var(--orange-ink);
   font-weight: 600;
+}
+
+.featured-legacy .photo-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 0;
+}
+.featured-legacy .photo-grid img {
+  width: 100%;
+  height: auto;
+}
+.featured-legacy .photo-grid figure:only-child {
+  grid-column: 1 / -1;
+}
+.featured-legacy .photo-grid figure:only-child img {
+  height: auto;
+  max-height: 680px;
+  aspect-ratio: auto;
+}
+.featured-legacy .photo-grid figcaption {
+  font-size: 15px;
+  line-height: 1.6;
+}
+.featured-legacy .photo-grid + .feature-points {
+  margin-top: 28px;
+}
+@media (max-width: 560px) {
+  .featured-legacy .photo-grid { grid-template-columns: minmax(0, 1fr); }
 }

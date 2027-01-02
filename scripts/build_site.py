@@ -19,7 +19,6 @@ NAV = [
     ("", "首頁", "Home"),
     ("about/", "關於脊椎科", "About"),
     ("team/", "醫師團隊", "Team"),
-    ("procedures/", "特色手術", "Signature Surgeries"),
     ("featured/", "特色手術", "Featured Procedures"),
     ("research/", "研究與論文", "Research"),
     ("fellowship/", "研修與訪問", "Fellowship"),
@@ -558,7 +557,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
         gallery_href = prefix + ("en/" if lang == "en" else "") + "gallery/"
         gallery_label = "活動剪影" if lang == "zh" else "Gallery"
         footer_gallery += f'        <p><a href="{gallery_href}">{gallery_label}</a></p>\n'
-    css_version = "?v=20270102-featured"
+    css_version = "?v=20270102-featured-merged"
     robots_meta = '\n  <meta name="robots" content="noindex">' if noindex else ""
     return f"""<!DOCTYPE html>
 <html lang="{html_lang}">
@@ -1950,11 +1949,6 @@ def build() -> None:
          "Team | Linkou Spine Division",
          "林口長庚脊椎科十三位醫師。",
          "The thirteen physicians of the Linkou Spine Division."),
-        ("procedures/", "procedures/", procedures,
-         "特色手術｜林口長庚脊椎科",
-         "Signature Surgeries | Linkou Spine Division",
-         "微創手術、畸形矯正、重建、感染與翻修手術。",
-         "Minimally invasive surgery, deformity correction, reconstruction, infection and revision surgery."),
         ("research/", "research/", research,
          "研究與論文｜林口長庚脊椎科",
          "Research and Publications | Linkou Spine Division",
@@ -1986,6 +1980,7 @@ def build() -> None:
          "林口長庚院區地址、交通與掛號。",
          "Address, directions and appointments at Linkou Chang Gung Memorial Hospital."),
     ]
+    featured_render.configure_legacy(procedures)
     pages.extend(primer_render.pages())
     for slug, current, builder, zh_title, en_title, zh_desc, en_desc in pages:
         write_page("zh", slug, zh_title, zh_desc, builder("zh"), current if slug else "")
@@ -1994,6 +1989,8 @@ def build() -> None:
     for slug, current, builder, zh_title, en_title, zh_desc, en_desc in featured_render.pages(DOCTORS):
         write_page("zh", slug, zh_title, zh_desc, builder("zh"), current)
         write_page("en", slug, en_title, en_desc, builder("en"), current)
+
+    featured_render.write_redirects()
 
     (ROOT / "404.html").write_text("""<!DOCTYPE html>
 <html lang="en">
