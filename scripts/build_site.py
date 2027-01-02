@@ -988,6 +988,7 @@ PUB_CATEGORIES = [
     ("comp", "手術併發症、疼痛與手術全期照護", "Complications, Pain & Perioperative Care"),
     ("bio", "生醫材料與組織工程", "Biomaterials & Tissue Engineering"),
     ("biosensing", "生物感測與檢測平臺", "Biosensing & Diagnostic Platforms"),
+    ("piezo", "壓電與奈米發電機", "Piezoelectric Materials & Nanogenerators"),
     ("other", "其他骨科研究", "Other Orthopaedic Research"),
 ]
 
