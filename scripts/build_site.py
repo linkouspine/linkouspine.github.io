@@ -584,7 +584,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
         gallery_href = prefix + ("en/" if lang == "en" else "") + "gallery/"
         gallery_label = "活動剪影" if lang == "zh" else "Gallery"
         footer_gallery += f'        <p><a href="{gallery_href}">{gallery_label}</a></p>\n'
-    css_version = "?v=20270102-research-layout"
+    css_version = "?v=20270102-research-layout-2"
     robots_meta = '\n  <meta name="robots" content="noindex">' if noindex else ""
     return f"""<!DOCTYPE html>
 <html lang="{html_lang}">
