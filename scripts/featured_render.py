@@ -623,11 +623,11 @@ def render_overview(lang: str) -> str:
     if lang == "zh":
         eyebrow = "特色手術"
         h1 = "林口長庚脊椎科特色手術"
-        lead = "本科代表性的脊椎手術技術、臨床經驗與相關研究成果。"
+        lead = "林口長庚脊椎科是全台灣最大的脊椎專科團隊。這裡介紹本科常規執行的特色手術，包括手術方式、臨床經驗與本科發表的研究成果，供國內外醫師參考與交流。"
     else:
         eyebrow = "Featured Procedures"
         h1 = "Featured Spine Procedures"
-        lead = "Representative spine surgical techniques, clinical experience and related research from our division."
+        lead = "The Spine Division of Linkou Chang Gung Memorial Hospital is the largest dedicated spine team in Taiwan. These pages present the specialized procedures we routinely perform, with surgical techniques, clinical experience and our published research, for physicians in Taiwan and abroad."
 
     cards = []
     items, _ = overview_items(lang)
