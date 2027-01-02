@@ -6,6 +6,8 @@ import json
 import re
 from pathlib import Path
 
+import featured_kao
+
 ROOT = Path(__file__).resolve().parent.parent
 
 FEATURED_PROCEDURES = [
@@ -586,8 +588,9 @@ def overview_items(lang: str) -> list:
     if LEGACY_SOURCE is None:
         items.extend(featured_card(proc, lang) for proc in FEATURED_PROCEDURES)
     # Tim 2027-01-02: cervical, thoracic, lumbar first, then the rest.
-    order = ["cervical-surgery", "thoracic-interbody-debridement", "minimally-invasive-fusion",
-             "endoscopic-spine-surgery", "spinal-infection", "scoliosis-kyphosis-correction",
+    items.extend(featured_kao.card(proc, lang) for proc in featured_kao.PAGES)
+    order = ["cervical-surgery", "thoracic-interbody-debridement", "minimally-invasive-fusion", "olif",
+             "endoscopic-spine-surgery", "endoscopic-decompression", "spinal-infection", "scoliosis-kyphosis-correction",
              "reconstruction", "revision-surgery"]
     items.sort(key=lambda it: order.index(it["slug"]) if it["slug"] in order else len(order))
     return items, details
@@ -818,6 +821,18 @@ def pages(doctors: list) -> list:
                 f'{proc["title_en"]} | Featured Procedures | Linkou Spine Division',
                 proc["summary_zh"],
                 proc["summary_en"],
+            )
+        )
+    for proc in featured_kao.PAGES:
+        out.append(
+            (
+                f'featured/{proc["slug"]}/',
+                "featured/",
+                lambda lang, _p=proc: featured_kao.render(_p, lang),
+                f'{proc["title"][0]}｜特色手術｜林口長庚脊椎科',
+                f'{proc["title"][1]} | Featured Procedures | Linkou Spine Division',
+                proc["summary"][0],
+                proc["summary"][1],
             )
         )
     out[1:1] = legacy_pages()
