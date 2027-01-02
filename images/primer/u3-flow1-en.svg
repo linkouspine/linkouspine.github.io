@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3B5B78"/>
+    </marker>
+    <style>
+      .box { fill: #EDF4F7; stroke: #0F2A5B; stroke-width: 2; rx: 18; }
+      .alert { fill: #FCECEC; stroke: #0F2A5B; stroke-width: 2; rx: 18; }
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; fill: #0F172A; text-anchor: middle; }
+      .tb { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 17px; font-weight: 700; fill: #0F2A5B; text-anchor: middle; }
+      .lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 600; fill: #334155; }
+      .line { stroke: #3B5B78; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <rect class="box" x="210" y="16" width="340" height="72"/>
+  <text class="tb" x="380" y="45">Initial Low Back Pain Evaluation</text>
+  <text class="t" x="380" y="70">History + Neurological Exam</text>
+
+  <line class="line" x1="300" y1="88" x2="200" y2="150"/>
+  <text class="lbl" x="260" y="128">Red flags</text>
+  <line class="line" x1="460" y1="88" x2="555" y2="150"/>
+  <text class="lbl" x="515" y="128">No red flags</text>
+
+  <rect class="alert" x="24" y="154" width="320" height="106"/>
+  <text class="tb" x="184" y="186">Suspected Dangerous Cause</text>
+  <text class="t" x="184" y="212">Emergency: Immediate care</text>
+  <text class="t" x="184" y="236">Non-emergency: Expedited workup</text>
+
+  <rect class="box" x="380" y="154" width="356" height="106"/>
+  <text class="tb" x="558" y="186">No Red Flags, No Intervention Needed</text>
+  <text class="t" x="558" y="212">Initial management &amp; follow-up</text>
+  <text class="t" x="558" y="236">No routine imaging</text>
+
+  <line class="line" x1="558" y1="260" x2="558" y2="314"/>
+  <text class="lbl" x="568" y="292">No improvement / plan may change</text>
+
+  <rect class="box" x="380" y="318" width="356" height="104"/>
+  <text class="tb" x="558" y="350">Persistent Symptoms, Consider Intervention</text>
+  <text class="t" x="558" y="376">When imaging will change management,</text>
+  <text class="t" x="558" y="400">order targeted MRI or other study</text>
+</svg>

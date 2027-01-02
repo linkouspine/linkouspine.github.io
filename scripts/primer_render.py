@@ -16,9 +16,23 @@ FIG_FILE = {
     "2-17": "u2-17.jpg",
     "9-01": "u9-01.jpg", "9-04": "u9-04.jpg", "9-06": "u9-06.jpg", "9-08": "u9-08.jpg",
     "9-09": "u9-09.jpg",
+    "3-flow1": "u3-flow1.png", "3-flow1-en": "u3-flow1-en.svg",
+    "3-flow2": "u3-flow2.png", "3-flow2-en": "u3-flow2-en.svg",
+    "4-flow1": "u4-flow1.png", "4-flow1-en": "u4-flow1-en.svg",
+    "6-flow1": "u6-flow1.png", "6-flow1-en": "u6-flow1-en.svg",
+    "7-flow1": "u7-flow1.png", "7-flow1-en": "u7-flow1-en.svg",
 }
 
 UNITS = [
+    {
+        "id": "u1", "slug": "primer/anatomy/", "draft": True,
+        "zh_no": "第一單元", "en_no": "Unit 1",
+        "zh_title": "脊椎構造與基本評估", "en_title": "Spinal Anatomy and Basic Assessment",
+        "zh_ch": "第 1–3 章", "en_ch": "Chapters 1–3",
+        "zh_author": "陳韋誠 醫師", "en_author": "Wei-Cheng Chen, MD",
+        "zh_desc": "脊椎與神經的基本構造、病史與神經學檢查、X 光、CT、MRI 入門。",
+        "en_desc": "Basic spinal and neural anatomy, history and neurological examination, and introduction to X-ray, CT, and MRI.",
+    },
     {
         "id": "u2", "slug": "primer/cervical/",
         "zh_no": "第二單元", "en_no": "Unit 2",
@@ -29,6 +43,24 @@ UNITS = [
         "en_desc": "Neck pain and degeneration, cervical radiculopathy, and cervical myelopathy.",
     },
     {
+        "id": "u3", "slug": "primer/thoracolumbar/", "draft": True,
+        "zh_no": "第三單元", "en_no": "Unit 3",
+        "zh_title": "常見胸腰椎疾病", "en_title": "Common Thoracic and Lumbar Spine Disorders",
+        "zh_ch": "第 7–9 章", "en_ch": "Chapters 7–9",
+        "zh_author": "陳韋誠 醫師", "en_author": "Wei-Cheng Chen, MD",
+        "zh_desc": "下背痛的初步評估、腰椎椎間盤突出、腰椎狹窄與脊椎滑脫。",
+        "en_desc": "Initial evaluation of low back pain, lumbar disc herniation, and lumbar spinal stenosis and spondylolisthesis.",
+    },
+    {
+        "id": "u4", "slug": "primer/fractures/", "draft": True,
+        "zh_no": "第四單元", "en_no": "Unit 4",
+        "zh_title": "脊椎骨折與骨質疏鬆", "en_title": "Spinal Fractures and Osteoporosis",
+        "zh_ch": "第 10–12 章", "en_ch": "Chapters 10–12",
+        "zh_author": "蔡宗廷 醫師", "en_author": "Tsung-Ting Tsai, MD, PhD",
+        "zh_desc": "脊椎外傷與骨折初步評估、骨質疏鬆與椎體壓迫性骨折、脊椎骨折的治療與追蹤。",
+        "en_desc": "Initial evaluation of spinal trauma and fractures, osteoporosis and vertebral compression fractures, and treatment and follow-up.",
+    },
+    {
         "id": "u5", "slug": "primer/spinal-infection/",
         "zh_no": "第五單元", "en_no": "Unit 5",
         "zh_title": "脊椎感染", "en_title": "Spinal Infection",
@@ -36,6 +68,24 @@ UNITS = [
         "zh_author": "高福成 醫師", "en_author": "Fu-Cheng Kao, MD, PhD",
         "zh_desc": "何時懷疑脊椎感染、抽血與影像與病原檢查、治療與追蹤。",
         "en_desc": "When to suspect spinal infection, blood tests, imaging and pathogen identification, treatment and follow-up.",
+    },
+    {
+        "id": "u6", "slug": "primer/tumors/", "draft": True,
+        "zh_no": "第六單元", "en_no": "Unit 6",
+        "zh_title": "脊椎腫瘤", "en_title": "Spinal Tumors",
+        "zh_ch": "第 16–18 章", "en_ch": "Chapters 16–18",
+        "zh_author": "葉祐成 醫師", "en_author": "Yu-Cheng Yeh, MD",
+        "zh_desc": "認識脊椎腫瘤與轉移、腫瘤的影像與診斷、腫瘤治療目標與轉介時機。",
+        "en_desc": "Understanding spinal tumors and metastases, imaging and diagnosis, and treatment goals and referral timing.",
+    },
+    {
+        "id": "u7", "slug": "primer/scoliosis/", "draft": True,
+        "zh_no": "第七單元", "en_no": "Unit 7",
+        "zh_title": "側彎、後凸與脊椎平衡", "en_title": "Scoliosis, Kyphosis, and Spinal Balance",
+        "zh_ch": "第 19–21 章", "en_ch": "Chapters 19–21",
+        "zh_author": "葉祐成 醫師", "en_author": "Yu-Cheng Yeh, MD",
+        "zh_desc": "脊椎側彎入門、脊椎後凸與整體平衡、側彎評估與治療原則。",
+        "en_desc": "Introduction to scoliosis, kyphosis and global spinal balance, and evaluation and treatment principles.",
     },
     {
         "id": "u9", "slug": "primer/minimally-invasive/",
@@ -49,63 +99,7 @@ UNITS = [
 ]
 
 # Landing-page entries only; these units have no published pages.
-PENDING_UNITS = [
-    {
-        "id": "u1",
-        "zh_no": "第一單元",
-        "en_no": "Unit 1",
-        "zh_title": "脊椎構造與基本評估",
-        "en_title": "Spinal Anatomy and Basic Assessment",
-        "zh_ch": "第 1–3 章",
-        "en_ch": "Chapters 1–3",
-        "zh_author": "陳韋誠 醫師",
-        "en_author": "Wei-Cheng Chen, MD",
-    },
-    {
-        "id": "u3",
-        "zh_no": "第三單元",
-        "en_no": "Unit 3",
-        "zh_title": "常見胸腰椎疾病",
-        "en_title": "Common Thoracic and Lumbar Spine Disorders",
-        "zh_ch": "第 7–9 章",
-        "en_ch": "Chapters 7–9",
-        "zh_author": "陳韋誠 醫師",
-        "en_author": "Wei-Cheng Chen, MD",
-    },
-    {
-        "id": "u4",
-        "zh_no": "第四單元",
-        "en_no": "Unit 4",
-        "zh_title": "脊椎骨折與骨質疏鬆",
-        "en_title": "Spinal Fractures and Osteoporosis",
-        "zh_ch": "第 10–12 章",
-        "en_ch": "Chapters 10–12",
-        "zh_author": "蔡宗廷 醫師",
-        "en_author": "Tsung-Ting Tsai, MD, PhD",
-    },
-    {
-        "id": "u6",
-        "zh_no": "第六單元",
-        "en_no": "Unit 6",
-        "zh_title": "脊椎腫瘤",
-        "en_title": "Spinal Tumors",
-        "zh_ch": "第 16–18 章",
-        "en_ch": "Chapters 16–18",
-        "zh_author": "葉祐成 醫師",
-        "en_author": "Yu-Cheng Yeh, MD",
-    },
-    {
-        "id": "u7",
-        "zh_no": "第七單元",
-        "en_no": "Unit 7",
-        "zh_title": "側彎、後凸與脊椎平衡",
-        "en_title": "Scoliosis, Kyphosis, and Spinal Balance",
-        "zh_ch": "第 19–21 章",
-        "en_ch": "Chapters 19–21",
-        "zh_author": "葉祐成 醫師",
-        "en_author": "Yu-Cheng Yeh, MD",
-    },
-]
+PENDING_UNITS = []
 
 
 CITE = re.compile(r"\[(R\d+[a-z]?(?:\s*[,，、]\s*R\d+[a-z]?)*)\]")
@@ -129,6 +123,9 @@ def split_label(text):
     if "｜" in text:
         a, b = text.split("｜", 1)
         return a.strip(), b.strip()
+    if " | " in text:
+        a, b = text.split(" | ", 1)
+        return a.strip(), b.strip()
     return "", text.strip()
 
 
@@ -147,14 +144,20 @@ def render_box(paras, lang):
     title = paras[0].strip()
     rest = [p.strip() for p in paras[1:]]
     kind = "note"
-    if title.startswith("RED FLAGS"):
+    low = title.lower()
+    if (title.startswith("RED FLAGS") or "警訊" in title or "急症" in title or "立即通知" in title
+            or "立即升級" in title or "疑似馬尾" in title or "不能等" in title or "重新分流" in title
+            or "red flag" in low or "notify the spine team" in low or "escalate evaluation" in low
+            or "suspected cauda equina" in low or "never delay" in low or "changes that cannot wait" in low
+            or "re-triage immediately" in low or "initiate emergency" in low):
         kind = "alert"
-    elif title.startswith("本章記住") or title.startswith("Key points") or title.lower().startswith("remember"):
+    elif (title.startswith(("本章記住", "本章帶走", "本章三件事", "本頁記住", "Key points", "Three takeaways"))
+            or low.startswith("remember")):
         kind = "remember"
     items = []
     plain = []
     for p in rest:
-        if re.match(r"^(\d+\.|▸|•)", p):
+        if re.match(r"^(\d+\.|▸|•|□)", p):
             items.append(re.sub(r"^(▸|•)\s*", "", p))
         else:
             plain.append(p)
@@ -177,7 +180,8 @@ def render_cols(cells):
             tag = "ol" if numbered else "ul"
             inner += f"<{tag}>" + "".join(f"<li>{fmt(re.sub(r'^\d+\.\s*', '', x))}</li>" for x in items) + f"</{tag}>"
         parts.append(f'<div class="primer-col"><p class="box-title">{fmt(title)}</p>{inner}</div>')
-    return f'<div class="primer-cols">{"".join(parts)}</div>'
+    cls = "primer-cols three" if len(parts) == 3 else "primer-cols"
+    return f'<div class="{cls}">{"".join(parts)}</div>'
 
 
 def fig_html(fig, cap, prefix, kept_caption_only=False):
@@ -253,8 +257,9 @@ def render_blocks(blocks, lang, prefix):
             out.append(f'<p class="primer-goal">{fmt(b["text"].strip())}</p>')
         elif k == "point":
             label, rest = split_label(b["text"])
+            sep = "｜" if "｜" in b["text"] else " | "
             if label:
-                out.append(f'<p class="primer-point"><strong>{fmt(label)}</strong>｜{fmt(rest)}</p>')
+                out.append(f'<p class="primer-point"><strong>{fmt(label)}</strong>{sep}{fmt(rest)}</p>')
             else:
                 out.append(f'<p class="primer-point">{fmt(rest)}</p>')
         elif k == "callout" and b["text"].strip().startswith(("第二單元 ·", "Unit 2 ·")):
@@ -320,7 +325,7 @@ def render_blocks(blocks, lang, prefix):
             out.append(f'<p class="primer-tabcap">{fmt(b["text"].strip())}</p>')
         elif k == "refhead":
             t = b["text"].strip()
-            if "參考文獻（" in t or t.startswith("References"):
+            if t.startswith(("參考文獻", "資料來源", "參考來源", "References")):
                 out.append(f'<h2 class="primer-chapter" id="references">{fmt(t)}</h2>')
                 toc.append(("references", t))
             else:
@@ -362,13 +367,22 @@ def unit_body(unit, lang, prefix):
         toc_label = "On this page"
     toc_html = "".join(f'<li><a href="#{cid}">{e(t)}</a></li>' for cid, t in toc)
     index = f"{prefix}primer/" if lang == "zh" else f"{prefix}en/primer/"
+    draft_badge = ""
+    draft_note = ""
+    if unit.get("draft"):
+        if lang == "zh":
+            draft_badge = ' <span class="primer-badge">編寫中</span>'
+            draft_note = '\n    <aside class="primer-box alert primer-draft-note"><p class="box-title">編寫中</p><p>本單元為初稿，內容仍在審閱中，主責醫師可隨時修改。</p></aside>'
+        else:
+            draft_badge = ' <span class="primer-badge">In preparation</span>'
+            draft_note = '\n    <aside class="primer-box alert primer-draft-note"><p class="box-title">In preparation</p><p>This unit is a draft under review; the lead author may revise it at any time.</p></aside>'
     return f"""
   <section class="page-hero"><div class="wrap">
-    <p class="eyebrow">{e(eyebrow)}</p>
+    <p class="eyebrow">{e(eyebrow)}{draft_badge}</p>
     <h1>{e(h1)}</h1>
     <p>{e(meta)}</p>
   </div></section>
-  <main id="content"><div class="wrap primer">
+  <main id="content"><div class="wrap primer">{draft_note}
     <nav class="primer-toc" aria-label="{e(toc_label)}"><p>{e(toc_label)}</p><ol>{toc_html}</ol></nav>
     <article class="primer-body">
 {content}
@@ -391,10 +405,14 @@ def index_body(lang, prefix=""):
             cards.append(f'<article class="feature primer-card primer-pending"><p class="eyebrow">{e(u[f"{lang}_no"])}{sep}{e(u[f"{lang}_ch"])}</p><h3>{e(u[f"{lang}_title"])}</h3>{author}<p class="primer-status"><span>{status}</span></p></article>')
             continue
         href = u["slug"].split("/")[-2] + "/"
+        badge = ""
+        if u.get("draft"):
+            status = "編寫中" if lang == "zh" else "In preparation"
+            badge = f'<p class="primer-status"><span>{status}</span></p>'
         if lang == "zh":
-            cards.append(f'<article class="feature primer-card"><p class="eyebrow">{e(u["zh_no"])}　{e(u["zh_ch"])}</p><h3>{e(u["zh_title"])}</h3><p>{e(u["zh_desc"])}</p><p class="primer-author">主責醫師：{e(u["zh_author"])}</p><a href="{href}">閱讀本單元</a></article>')
+            cards.append(f'<article class="feature primer-card"><p class="eyebrow">{e(u["zh_no"])}　{e(u["zh_ch"])}</p><h3>{e(u["zh_title"])}</h3><p>{e(u["zh_desc"])}</p><p class="primer-author">主責醫師：{e(u["zh_author"])}</p>{badge}<a href="{href}">閱讀本單元</a></article>')
         else:
-            cards.append(f'<article class="feature primer-card"><p class="eyebrow">{e(u["en_no"])} · {e(u["en_ch"])}</p><h3>{e(u["en_title"])}</h3><p>{e(u["en_desc"])}</p><p class="primer-author">Lead author: {e(u["en_author"])}</p><a href="{href}">Read this unit</a></article>')
+            cards.append(f'<article class="feature primer-card"><p class="eyebrow">{e(u["en_no"])} · {e(u["en_ch"])}</p><h3>{e(u["en_title"])}</h3><p>{e(u["en_desc"])}</p><p class="primer-author">Lead author: {e(u["en_author"])}</p>{badge}<a href="{href}">Read this unit</a></article>')
     if lang == "zh":
         return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">教學</p><h1>長庚脊椎入門圖解</h1><p>林口長庚骨科部脊椎科為醫學生與住院醫師編寫的入門教材。</p></div></section>

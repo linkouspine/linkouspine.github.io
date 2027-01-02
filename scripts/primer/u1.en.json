@@ -1,0 +1,537 @@
+[
+ {
+  "k": "chapter",
+  "text": "Chapter 1 | Basic Anatomy of the Spine and Nervous System"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objective | Identify spinal regions and physiological curves, and distinguish the spinal cord, nerve roots, and cauda equina."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Region / Code",
+    "Number of Vertebrae",
+    "Sagittal Physiological Curve"
+   ],
+   [
+    "Cervical (C)",
+    "7 vertebrae",
+    "Lordosis"
+   ],
+   [
+    "Thoracic (T)",
+    "12 vertebrae",
+    "Kyphosis"
+   ],
+   [
+    "Lumbar (L)",
+    "5 vertebrae",
+    "Lordosis"
+   ],
+   [
+    "Sacrum and coccyx",
+    "Sacral vertebrae fuse into the sacrum; coccygeal count varies",
+    "Sacral kyphosis"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Establish general anatomy first, then watch for individual variations such as transitional vertebrae.[R01]"
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "State the location first",
+    "Identify cervical, thoracic, lumbar, or sacral first, then name the vertebral level or disc level; C5–6 refers to the motion level between those two vertebral bodies."
+   ],
+   [
+    "Then state the plane",
+    "Sagittal shows a lateral view; coronal shows a frontal view; axial shows a cross-section. Always check image markers for left and right rather than guessing from the display."
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Master this sentence first",
+   "\"This is a sagittal image of the lumbar spine; I will first confirm vertebral counting, orientation, and alignment, then locate the symptom-related area.\" Limited-field images may not allow reliable counting—always note when citing levels from another source."
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Reading sequence for this unit",
+   "Anatomy → history and neurological examination → select imaging that answers the clinical question. Know the patient's primary symptoms and pace of change before reading the images."
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Load-Bearing and Stability"
+ },
+ {
+  "k": "section",
+  "text": "One Motion Segment, Four Jobs"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Structure",
+    "Primary Function",
+    "Clinical Correlation"
+   ],
+   [
+    "Vertebral body and endplates",
+    "Load-bearing and load transfer",
+    "Collapse or destruction alters height and alignment"
+   ],
+   [
+    "Intervertebral disc",
+    "Distributes load and allows motion",
+    "Degeneration or herniation may affect adjacent nerves"
+   ],
+   [
+    "Bilateral facet joints",
+    "Guide and limit motion",
+    "Degenerative hypertrophy can narrow neural passages"
+   ],
+   [
+    "Ligaments and muscles",
+    "Passive restraint and active control",
+    "Work together to maintain stability and posture"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "A typical motion segment is understood as two adjacent vertebrae, the intervening disc, and the posterior joints; the upper cervical spine has specialized anatomy.[R01,R08]"
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Inside and outside the disc",
+    "The outer annulus fibrosus encloses the central nucleus pulposus; it is not a loose cushion that can simply be \"pushed back in.\""
+   ],
+   [
+    "Spinal canal and neural foramen",
+    "The spinal canal houses the spinal cord or cauda equina; the neural foramen is a key passage for nerves exiting to the periphery."
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Always correlate imaging with symptoms",
+   "The same osteophyte or disc change may not mean the same thing in different patients. Localize the symptoms first, then judge whether imaging explains them; do not assume degeneration is the pain source simply because it is visible.[R07,R09]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Neural Passages"
+ },
+ {
+  "k": "section",
+  "text": "Spinal Cord, Nerve Roots, and Cauda Equina: Three Distinct Structures"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Structure",
+    "Introductory Key Points"
+   ],
+   [
+    "Spinal cord",
+    "In adults, the conus typically terminates near the L1–L2 vertebral bodies; exact position varies."
+   ],
+   [
+    "Nerve roots",
+    "Branch from the spinal cord to supply sensation and strength to specific regions; distributions overlap."
+   ],
+   [
+    "Cauda equina",
+    "A bundle of nerve roots descending within the spinal canal below the end of the spinal cord."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Vertebral level does not equal spinal cord segment; lesions near the conus may produce both spinal cord and nerve root findings—always review the actual MRI.[R01,R03]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Three takeaways from this chapter",
+   "1. State the region, level, and viewing plane before describing a lesion.",
+   "2. A motion segment works through combined anterior load-bearing and posterior stabilizing structures.",
+   "3. Do not treat L1–L2 as a rigid boundary for every patient; localization requires combining exam findings with complete imaging."
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "Chapter 2 | History and Neurological Examination"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objective | Use symptom timeline and functional change to guide the examination and achieve reproducible initial neurological localization."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "What to Ask",
+    "Direct Questions You Can Use"
+   ],
+   [
+    "Timeline / mechanism",
+    "When did it start? Sudden or gradual? Any fall, infection, or recent procedure?"
+   ],
+   [
+    "Distribution and triggers",
+    "Where is the pain or numbness? Does it radiate down an arm or leg? How do standing, walking, sitting, or bending affect it?"
+   ],
+   [
+    "Functional change",
+    "How do walking distance, climbing stairs, buttoning clothes, or using chopsticks compare with baseline?"
+   ],
+   [
+    "Systemic background",
+    "History of cancer, fever, weight loss, osteoporosis, steroid use, or immunosuppression?"
+   ],
+   [
+    "Autonomic symptoms",
+    "New change in urinary stream sensation or voiding initiation? Perineal numbness? Bowel or sexual dysfunction?"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Document onset time, rate of progression, laterality, and baseline function; evaluate red flags by their combination and clinical course.[R03,R04,R09]"
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Observe the patient first",
+    "Observe standing posture and gait first; compare bilateral movements as pain allows. Document new weakness objectively with motor strength grading."
+   ],
+   [
+    "Establish a baseline",
+    "Record reproducible function, strength, sensation, and reflexes clearly so later exams can detect improvement or progression."
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Escalate evaluation immediately",
+   "Rapidly progressive neurological deficits or suspected spinal cord or cauda equina compression should not wait for routine outpatient follow-up; follow institutional emergency pathways to notify the team and arrange necessary imaging promptly.[R04]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Motor Strength and Sensation"
+ },
+ {
+  "k": "section",
+  "text": "Use Key Movements to Establish a Motor Baseline"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Upper-Extremity Key Movements",
+    "Lower-Extremity Key Movements"
+   ],
+   [
+    "C5: Elbow flexion",
+    "L2: Hip flexion"
+   ],
+   [
+    "C6: Wrist extension",
+    "L3: Knee extension"
+   ],
+   [
+    "C7: Elbow extension",
+    "L4: Ankle dorsiflexion"
+   ],
+   [
+    "C8: Middle finger DIP flexion",
+    "L5: Great toe extension"
+   ],
+   [
+    "T1: Little finger abduction",
+    "S1: Ankle plantarflexion"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Original quick-reference table based on ASIA/ISCoS key muscles; this is not a full spinal cord injury classification, nor is each muscle an absolute one-to-one map to a single root.[R02]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Motor strength 0–5 grading",
+   "0: No contraction; 1: Visible or palpable contraction; 2: Full range of motion with gravity eliminated; 3: Full range of motion against gravity; 4: Against gravity and moderate resistance; 5: Against full resistance (normal). Grades 2–5 must be tested through full range of motion in the standard test position; if not reliably testable, record NT and state the reason.[R02]"
+  ]
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Compare sensation side to side",
+    "Test light touch and pinprick on both sides separately; ask the patient to outline the border of altered sensation, then compare with likely neural distributions.[R03]"
+   ],
+   [
+    "Document limitations",
+    "Record pain inhibition, joint restriction, and cooperation. A single normal movement or sensory point cannot exclude all neurological pathology."
+   ]
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Reflexes and Emergencies"
+ },
+ {
+  "k": "section",
+  "text": "Reflexes Give Clues; Red Flags Set the Pace"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Finding",
+    "Common Localization Clue",
+    "Do Not Overlook"
+   ],
+   [
+    "Hyperreflexia, increased tone, pathologic reflexes",
+    "Consider upper motor neuron / spinal cord pathway",
+    "Interpret together with gait and other neurological findings"
+   ],
+   [
+    "Diminished reflexes with matching motor or sensory deficit",
+    "Consider nerve root or peripheral nerve",
+    "May also be affected by other conditions"
+   ],
+   [
+    "Diminished or absent reflexes after acute spinal cord injury",
+    "May reflect spinal shock phase",
+    "Does not rule out spinal cord injury"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Bilateral comparison: biceps C5, brachioradialis C6, triceps C7, patellar mainly L4, Achilles mainly S1.[R03]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Suspected cauda equina syndrome",
+   "Back/leg symptoms combined with new difficulty initiating urination or altered urinary sensation, saddle sensory change, or severe/progressive bilateral weakness require urgent evaluation and MRI. A single normal exam finding or low post-void residual cannot safely exclude it.[R04]"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Three takeaways from this chapter",
+   "1. Document timeline, distribution, and function in the history; record left and right exam findings separately.",
+   "2. Strength, sensation, and reflexes should corroborate one another—do not rely on a single test.",
+   "3. When new neurological red flags appear, re-triage immediately; do not keep an old \"chronic degeneration\" label."
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "Chapter 3 | Introduction to X-Ray, CT, and MRI"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objective | Select imaging based on the clinical question, follow a consistent reading sequence every time, and recognize the limits of each modality."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Reading Sequence",
+    "Questions to Ask"
+   ],
+   [
+    "A | Alignment",
+    "Are the anterior and posterior vertebral body lines continuous? Is there obvious displacement or curve change?"
+   ],
+   [
+    "B | Bone",
+    "How do vertebral height, cortex, and bone appearance look?"
+   ],
+   [
+    "C | Cartilage / Spaces",
+    "Are disc spaces and visible joints narrowed or asymmetric?"
+   ],
+   [
+    "S | Soft tissue",
+    "Are there abnormal paraspinal soft-tissue contours?"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "ABCS is this book's consistent observation checklist and does not replace a formal radiology report. Confirm coverage, orientation, and image quality first."
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Every modality has strengths and blind spots",
+   "X-rays quickly assess bony alignment and some degenerative changes, but cannot directly visualize the spinal cord or nerve roots; a normal radiograph does not rule out all fractures or neural compression. Base the decision to image on the clinical question and red flags.[R05,R06,R07]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Cortex, Posterior Wall, and Alignment"
+ },
+ {
+  "k": "section",
+  "text": "CT: Seeing the Bone Clearly"
+ },
+ {
+  "k": "point",
+  "text": "Sagittal plane | Follow the anterior and posterior vertebral margins to assess alignment, height, and focal deformity."
+ },
+ {
+  "k": "point",
+  "text": "Axial plane | Inspect cortical bone, posterior wall, pedicles, and bony canal slice by slice."
+ },
+ {
+  "k": "point",
+  "text": "Coronal / 3D | Supplements left–right relationships and overall morphology, but does not replace source slices."
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Well-suited questions",
+    "Post-traumatic fracture morphology, bony spinal canal, and postoperative bony structures are common CT tasks.[R05]"
+   ],
+   [
+    "What CT cannot answer",
+    "Spinal cord, nerve root, ligament, and many soft-tissue questions often require MRI; no obvious abnormality on CT does not rule out neural injury.[R05,R06]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Confirm before ordering",
+   "CT uses ionizing radiation; state clearly what needs to be ruled out, check for possible pregnancy and prior studies, and avoid purposeless repeat scans. Contrast use depends on the clinical question and radiology judgment, not a blanket rule.[R05]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Sequences and Safety"
+ },
+ {
+  "k": "section",
+  "text": "MRI: Seeing Nerves and Soft Tissues"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Common Sequence",
+    "Introductory Observation"
+   ],
+   [
+    "T1",
+    "Fat is bright without fat suppression; start here for anatomy and bone marrow distribution."
+   ],
+   [
+    "T2",
+    "Water and CSF are typically bright; assess space around neural structures and fluid changes."
+   ],
+   [
+    "STIR",
+    "Suppresses fat to highlight increased water content; high signal still requires determining the underlying cause."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Brightness or darkness alone cannot make a diagnosis; cross-check the same lesion across planes and sequences.[R08]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Pre-MRI safety check",
+   "Screen for implants, metallic foreign bodies, and possible pregnancy; verify MRI safety conditions by exact device model. MRI uses no ionizing radiation, yet magnetic-field safety rules still apply; contrast is not needed for every study.[R06]"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Three takeaways from this chapter",
+   "1. Ask how imaging will change management before choosing a study.[R07]",
+   "2. X-ray shows alignment; CT shows bone; MRI adds nerve and soft-tissue detail.",
+   "3. Interpret full sequences together with symptoms and neurological findings; a single image cannot establish a diagnosis."
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "References and Lead-Author Review"
+ },
+ {
+  "k": "p",
+  "text": "Verification date: 2027-01-02. Full citations, verification scope, and limitations appear in the accompanying Literature and Figure-Source Verification Master Table; the lead author should check off the items below after confirmation."
+ },
+ {
+  "k": "ref",
+  "text": "[R01] AAOS. Spine Basics. Official full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R02] ASIA / ISCoS. ISNCSCI worksheet, 2019. Official full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R03] AO Surgery Reference. Neurological evaluation of thoracolumbar trauma. Official full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R04] NHS England / GIRFT. Suspected Cauda Equina Syndrome Pathway. March 2026. Official full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R05] ACR / RSNA. Spine CT. Reviewed June 2026. Official full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R06] ACR / RSNA. Spine MRI. Reviewed July 2026. Official full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R07] ACR Appropriateness Criteria®. Low Back Pain. 2021. Official full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R08] Winegar BA, Kay MD, Taljanovic MS. MRI of the spine. Pol J Radiol. 2020;85:e550–e574. Publisher full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R09] NICE NG59. Low back pain and sciatica. Updated July 2026. Official full text."
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Lead-Author Review Checklist",
+   "□ Emergency referral and MRI pathways confirmed by institutional lead author.",
+   "□ Motor strength, reflex localization, and all captions checked item by item.",
+   "□ Case sources, de-identification, and publication clearance of clinical figures confirmed.",
+   "□ Source imaging levels, resolution, and cross-unit CT figure sources verified."
+  ]
+ }
+]

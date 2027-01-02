@@ -1,0 +1,487 @@
+[
+ {
+  "k": "chapter",
+  "text": "Chapter 7 | Initial Evaluation of Low Back Pain"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objective | Identify situations requiring urgent management first, then complete initial localization and a follow-up plan for low back pain."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Condition to Identify First",
+    "Clues and Action"
+   ],
+   [
+    "Cauda equina / severe neural compression",
+    "New voiding or saddle sensory change, severe/progressive bilateral neurological deficit: urgent evaluation and MRI."
+   ],
+   [
+    "Infection or tumor",
+    "Fever, immunosuppression, recent infection, cancer history, or systemic symptoms: expedite targeted workup."
+   ],
+   [
+    "Fracture",
+    "Trauma, osteoporosis, or long-term steroid use: select imaging based on mechanism and exam."
+   ],
+   [
+    "No clear red flags",
+    "Document functional and neurological baseline, provide management, and give clear follow-up and return precautions."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "A single red flag is not a diagnosis; integrate background, exam findings, and clinical course. Prioritize emergency care for new neurological deficits or systemic instability.[R01–R03]"
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Ask about the course first",
+    "When did it start and how has it changed? Is there leg radiation, numbness, or weakness? Compare current walking ability with baseline."
+   ],
+   [
+    "Do not look only at the lumbar spine",
+    "If gait disturbance, hyperreflexia, or a higher sensory level is present, consider higher spinal cord pathology rather than attributing everything to lumbar degeneration."
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Changes that cannot wait",
+   "A patient previously diagnosed with degenerative low back pain can still develop a new dangerous condition. Re-check for new weakness, perineal sensation, and bladder symptoms at every follow-up visit.[R01,R03]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Timing of Imaging"
+ },
+ {
+  "k": "section",
+  "text": "Imaging Should Answer a Clinical Question"
+ },
+ {
+  "k": "fig",
+  "fig": "3-flow1-en",
+  "keep": true,
+  "cap": "Three branches of imaging evaluation"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Six weeks is neither a free pass nor a mandatory waiting period",
+   "For persistent/progressive symptoms in patients considered for surgery or intervention, ACR references MRI after roughly six weeks of appropriate therapy; new weakness or suspected cauda equina compression requires immediate re-triage without waiting six weeks.[R02,R03]"
+  ]
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Write one sentence before reading",
+    "\"What do I need to rule out, and which decision will the result change?\" For example, whether neural compression matches the right-leg symptoms."
+   ],
+   [
+    "Cross-check after reading",
+    "Degeneration on imaging does not automatically mean the pain source; confirm that level and side match symptoms and exam findings.[R01,R09]"
+   ]
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Initial Management and Follow-Up"
+ },
+ {
+  "k": "section",
+  "text": "Start by Restoring Activity"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Management Focus",
+    "How to Put It into Practice"
+   ],
+   [
+    "Education and activity",
+    "Maintain daily activities as tolerated and gradually restore function; avoid prolonged bed rest."
+   ],
+   [
+    "Exercise and rehabilitation",
+    "Tailor to function, preferences, and tolerance rather than prescribing the same routine for everyone."
+   ],
+   [
+    "Medication review",
+    "If using an NSAID, evaluate GI, cardiovascular, and renal risks and interactions first; use the lowest effective dose for the shortest necessary duration."
+   ],
+   [
+    "Reassessment",
+    "Track sleep, walking, work capacity, and neurological changes—not pain scores alone."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Treatment is grounded in individual risk and shared goals; this chapter does not provide fixed medication dosages.[R01]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Safety net before leaving clinic",
+   "Explain when to return and which changes warrant immediate care: new or worsening weakness, saddle numbness, altered urination, or fever/systemic deterioration. Document both the counseling and the baseline exam.[R01,R03]"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Three takeaways from this chapter",
+   "1. Rule out dangerous causes before labeling nonspecific low back pain.",
+   "2. Without red flags, start management and follow-up; order imaging when a specific question will change care.",
+   "3. Follow activity function and new neurological symptoms, and re-triage whenever needed."
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "Chapter 8 | Lumbar Disc Herniation"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objective | Distinguish common herniation morphologies and use symptoms and neurological exam to identify the likely affected nerve root."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Term",
+    "Introductory Definition"
+   ],
+   [
+    "Bulge",
+    "Generalized extension of the outer disc margin; not equivalent to focal disc herniation."
+   ],
+   [
+    "Protrusion",
+    "Focal displacement whose maximum displaced width is smaller than the base width in the same plane; confirm across planes."
+   ],
+   [
+    "Extrusion",
+    "In at least one plane, the displaced portion is wider than its base in the same plane, or continuity with the parent disc is lost."
+   ],
+   [
+    "Sequestration",
+    "An extruded fragment completely separated from the parent disc."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Morphology must be read across planes; a fragment still connected to the parent disc can still be an extrusion, and the term alone does not determine symptom severity or surgery.[R05,R10]"
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Where the pain comes from",
+    "Disc material may compress and irritate a nerve root; patients may have radiating leg pain, sensory change, or motor weakness.[R09]"
+   ],
+   [
+    "Straight leg raise (SLR)",
+    "The key is reproducing concordant radicular leg pain; back pain alone, hamstring tightness, or an angle alone cannot establish the diagnosis.[R04,R09]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "An imaging label is not a patient diagnosis",
+   "State which side, which level, and which nerve is affected, then compare with the exam. Imaging changes without matching symptoms should not be treated directly as surgical targets."
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Level and Localization"
+ },
+ {
+  "k": "section",
+  "text": "Locate the Herniation First, Then Identify the Nerve Root"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Nerve Root",
+    "Common Motor / Sensory Clues",
+    "Reflex Clue"
+   ],
+   [
+    "L4",
+    "Knee extension, ankle dorsiflexion; medial calf",
+    "Patellar reflex may be diminished"
+   ],
+   [
+    "L5",
+    "Great toe extension, hip abduction; dorsum of foot",
+    "No reliable routine single deep tendon reflex"
+   ],
+   [
+    "S1",
+    "Ankle plantarflexion; lateral foot",
+    "Achilles reflex may be diminished"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "These are common clinical clues, as myotomes and dermatomes overlap; cross-check using multiple movements, bilateral comparison, and clinical course.[R04,R09]"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Using the L4–5 Disc as an Example",
+    "More Likely Affected"
+   ],
+   [
+    "Paracentral / lateral recess herniation",
+    "Traversing L5 nerve root descending past this level"
+   ],
+   [
+    "Foraminal / extraforaminal herniation",
+    "Exiting L4 nerve root leaving at this level"
+   ],
+   [
+    "Large or multi-zone herniation",
+    "May affect multiple nerve roots simultaneously"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Reading the anatomical location is more reliable than memorizing \"which disc compresses which nerve.\"[R05]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Document so another clinician can re-check",
+   "Writing \"right great toe extension 4/5, decreased sensation on dorsal foot vs. left, symmetric ankle reflexes\" tracks change far better than writing only \"sciatica.\" Match imaging level and laterality item by item."
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Imaging and Management"
+ },
+ {
+  "k": "section",
+  "text": "Manage Stable Patients First; Triage Red Flags Immediately"
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Neurologically stable",
+    "Start with individualized nonoperative care and follow function and neurological exam; there is no single recovery rate that applies to every patient.[R01,R09]"
+   ],
+   [
+    "Considering surgical evaluation",
+    "When pain/function remains limited despite nonoperative care and imaging matches symptoms, decompression can be discussed. Suspected cauda equina syndrome requires immediate urgent evaluation and MRI; progressive weakness requires immediate re-triage.[R01,R03]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Do not apply medications automatically",
+   "NICE does not recommend gabapentinoids or other antiepileptics, oral corticosteroids, or benzodiazepines for sciatica; patients already taking them should review benefits, risks, and safe tapering with their physician rather than stopping abruptly.[R01]"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Three takeaways from this chapter",
+   "1. A morphological term is not a surgical indication.",
+   "2. Location, radicular symptoms, exam findings, and imaging must align.",
+   "3. Progressive weakness or cauda equina red flags do not follow routine conservative observation timelines."
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "Chapter 9 | Lumbar Spinal Stenosis and Spondylolisthesis"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objective | Recognize neurogenic claudication and distinguish stenosis, vertebral slip, and dynamic instability."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Comparison Clue",
+    "Neurogenic Claudication",
+    "Vascular Claudication"
+   ],
+   [
+    "Provocation",
+    "Often worsened by standing or walking",
+    "Provoked by physical exertion"
+   ],
+   [
+    "Relief",
+    "Sitting or leaning forward often helps",
+    "Stopping activity typically relieves symptoms"
+   ],
+   [
+    "Exam focus",
+    "Ask about posture, walking function, and neurological symptoms",
+    "Also assess pedal pulses and vascular risk factors"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Interpret classic features together; no single symptom reliably separates the two, and both conditions may coexist.[R06,R08]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Normal at rest does not mean no problem",
+   "Neurogenic claudication is often dynamic. Record walking distance, time until stopping, and what relieves it; ask the patient to describe real-life scenarios rather than relying on a brief clinic walk.[R06]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Three Questions for Imaging"
+ },
+ {
+  "k": "section",
+  "text": "Stenosis Looks at Space; Slip Looks at Alignment"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Question",
+    "What to Look For"
+   ],
+   [
+    "Is the neural space narrowed?",
+    "MRI evaluates the central canal, lateral recess, and neural foramen, matching the compressed side and level."
+   ],
+   [
+    "Is there vertebral slip?",
+    "Standing X-rays add weight-bearing bony alignment; spondylolisthesis can have different etiologies."
+   ],
+   [
+    "Is there dynamic instability?",
+    "Assess motion-related translation in appropriate settings; flexion–extension radiographs may be ordered by specialists when needed."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Stenosis, slip, and instability are distinct questions; a single supine MRI cannot answer all of them.[R06,R07]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Do not look at imaging severity alone",
+   "Severe-looking stenosis or spondylolisthesis does not automatically require surgery. Match walking distance, weakness, daily limitation, and exam findings before deciding the next step.[R06,R07]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Shared Decision-Making"
+ },
+ {
+  "k": "section",
+  "text": "The Goal of Treatment Is Walking and Daily Function"
+ },
+ {
+  "k": "fig",
+  "fig": "3-flow2-en",
+  "keep": true,
+  "cap": "Choosing the next step based on function and neurological status"
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "The decompression question",
+    "The goal is improving concordant neurological symptoms and walking function; outcomes cannot be judged solely by a wider canal on imaging.[R06]"
+   ],
+   [
+    "Whether fusion is needed",
+    "Further evaluate instability, alignment, symptoms, and planned decompression extent; not every slip requires fusion—this is an individualized specialist decision.[R07]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Three takeaways from this chapter",
+   "1. For claudication, ask about provocation, relief, and walking capacity—and do not miss vascular disease.",
+   "2. Evaluate stenosis, slip, and instability separately.",
+   "3. Set treatment goals around activities that matter to the patient, then weigh benefits, risks, and alternatives."
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "References and Lead-Author Review"
+ },
+ {
+  "k": "p",
+  "text": "Verification date: 2027-01-02. Full citations, verification scope, and limitations appear in the accompanying Literature and Figure-Source Verification Master Table; the lead author should check off the items below after confirmation."
+ },
+ {
+  "k": "ref",
+  "text": "[R01] NICE NG59. Low back pain and sciatica. Updated July 2026. Official full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R02] ACR Appropriateness Criteria®. Low Back Pain. 2021. Official full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R03] NHS England / GIRFT. Suspected Cauda Equina Syndrome Pathway. March 2026. Official full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R04] NASS. Diagnosis and Treatment of Lumbar Disc Herniation with Radiculopathy. 2012. Official full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R05] AO Surgery Reference. Lumbar disc herniation: central/posterolateral and foraminal/extraforaminal. Official full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R06] AAOS. Lumbar Spinal Stenosis. Official full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R07] AAOS. Adult Spondylolisthesis in the Low Back. Official full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R08] Nadeau M, et al. Differentiating neurogenic from vascular claudication. Can J Surg. 2013;56:372–377. Full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R09] AAOS. Herniated Disk in the Lower Back. Official full text."
+ },
+ {
+  "k": "ref",
+  "text": "[R10] Fardon DF, et al. Lumbar disc nomenclature: version 2.0. Spine J. 2014;14:2525–2545. doi:10.1016/j.spinee.2014.04.022. Multi-society consensus; verified against indexed excerpts in this cycle."
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Lead-Author Review Checklist",
+   "□ Red-flag triage, progressive neurological deficit, and urgent MRI pathways verified.",
+   "□ Nerve root localization, herniation morphology, and stenosis/instability descriptions verified.",
+   "□ Captions, de-identification, and publication clearance of each clinical image confirmed.",
+   "□ Medication and surgical principles reviewed by the lead author according to institutional practice."
+  ]
+ }
+]

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" width="820" height="480" role="img">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3B5B78"/>
+    </marker>
+    <style>
+      .box { fill: #EDF4F7; stroke: #0F2A5B; stroke-width: 2; rx: 18; }
+      .alert { fill: #FCECEC; stroke: #0F2A5B; stroke-width: 2; rx: 18; }
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; fill: #0F172A; text-anchor: middle; }
+      .tb { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 17px; font-weight: 700; fill: #0F2A5B; text-anchor: middle; }
+      .lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 600; fill: #334155; }
+      .line { stroke: #3B5B78; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <rect class="box" x="110" y="16" width="330" height="72"/>
+  <text class="tb" x="275" y="45">Neurological Deficit or Instability?</text>
+  <text class="t" x="275" y="70">Integrate morphology, ligaments &amp; exam</text>
+
+  <line class="line" x1="210" y1="88" x2="175" y2="144"/>
+  <text class="lbl" x="160" y="122">Yes</text>
+  <line class="line" x1="340" y1="88" x2="540" y2="144"/>
+  <text class="lbl" x="445" y="118">No</text>
+
+  <rect class="alert" x="18" y="148" width="314" height="86"/>
+  <text class="tb" x="175" y="180">Prompt Spine Specialist Evaluation</text>
+  <text class="t" x="175" y="208">Discuss stabilization, decompression &amp; risk</text>
+
+  <rect class="box" x="380" y="148" width="380" height="86"/>
+  <text class="tb" x="570" y="180">Pain Control &amp; Safe Mobilization</text>
+  <text class="t" x="570" y="208">Guide activity and bracing by stability</text>
+
+  <line class="line" x1="570" y1="234" x2="570" y2="274"/>
+
+  <rect class="box" x="380" y="278" width="380" height="74"/>
+  <text class="tb" x="570" y="308">Still Too Painful to Mobilize?</text>
+  <text class="t" x="570" y="334">Re-verify pain source and imaging</text>
+
+  <line class="line" x1="485" y1="352" x2="365" y2="394"/>
+  <text class="lbl" x="395" y="378">Yes</text>
+  <line class="line" x1="655" y1="352" x2="680" y2="394"/>
+  <text class="lbl" x="676" y="378">No</text>
+
+  <rect class="box" x="145" y="398" width="340" height="72"/>
+  <text class="tb" x="315" y="424">Discuss Selected Intervention</text>
+  <text class="t" x="315" y="450">Match level, edema/cleft; evaluate augmentation</text>
+
+  <rect class="box" x="505" y="398" width="298" height="72"/>
+  <text class="tb" x="654" y="424">Continue Rehab &amp; Follow-Up</text>
+  <text class="t" x="654" y="450">Start osteoporosis therapy &amp; fall prevention</text>
+</svg>

@@ -1,0 +1,480 @@
+[
+ {
+  "k": "chapter",
+  "text": "Chapter 19 | Introduction to Scoliosis"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objective | Explain the endpoints of the Cobb angle and evaluate curve magnitude, 3D rotation, and growth risk separately."
+ },
+ {
+  "k": "point",
+  "text": "Start with the definition | Scoliosis is commonly defined by a standing PA Cobb angle ≥10° with vertebral rotation; visual asymmetry does not equal a radiographic diagnosis.[R01,R09]"
+ },
+ {
+  "k": "point",
+  "text": "Locate the measurement endpoints | Identify the most tilted vertebrae at the upper and lower ends of the curve; draw lines along the superior endplate of the upper end vertebra and inferior endplate of the lower end vertebra, and measure the angle or the angle between their perpendiculars.[R09]"
+ },
+ {
+  "k": "point",
+  "text": "Confirm before comparing | Record the end vertebrae, standing posture, and whether a brace was worn; compare the same curve under matching technical conditions during follow-up to avoid mistaking measurement variation for progression."
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Risser sign is a clue",
+    "Assesses skeletal maturity from iliac apophysis ossification/fusion; stage alone cannot calculate remaining growth."
+   ],
+   [
+    "Integrate growth indicators",
+    "Combine age, height velocity, menarchal history, and hand bone age (such as Sanders) when indicated.[R03]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Remember from this page",
+   "The Cobb angle describes coronal-plane curvature; rotation and growth potential are two separate questions. Never decide treatment from a single angle alone."
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Forward Bend for Rotation; Standing for Overall Alignment"
+ },
+ {
+  "k": "section",
+  "text": "Scoliosis Is a Three-Dimensional Deformity"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Why does one side of the back protrude?",
+   "Structural scoliosis is usually accompanied by vertebral rotation, which alters the rib cage and trunk contour. A coronal Cobb angle describes only one plane and cannot fully capture rib prominence, waist asymmetry, or the patient's concerns.[R01,R02]"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Examination",
+    "How to Perform",
+    "What to Document"
+   ],
+   [
+    "Standing and gait",
+    "Observe from front, back, and side",
+    "Shoulder level, scapulae, waist crease, pelvis, and head-over-pelvis alignment; gait and leg-length discrepancy."
+   ],
+   [
+    "Adams forward bend test",
+    "Feet together, knees straight, bend forward at the waist",
+    "Observe from behind for unilateral thoracic or lumbar prominence."
+   ],
+   [
+    "Angle of trunk rotation",
+    "Measure at the prominence with a scoliometer",
+    "The reading is surface trunk rotation, not a radiographic Cobb angle."
+   ],
+   [
+    "Neurological and other exams",
+    "Strength, sensation, reflexes, and skin",
+    "Abnormal neurological signs, cutaneous stigmata, or atypical pain require further workup."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Imaging needs are guided by examination and risk; screening tools do not replace diagnosis.[R01,R02]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "When atypical features appear",
+   "Significant persistent pain, rapid change, or abnormal neurological findings should not be attributed automatically to idiopathic scoliosis. New or rapidly worsening weakness, or back/leg pain with perineal sensory or voiding abnormalities, requires immediate urgent evaluation.[R02,R08]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Similar Curves May Follow Different Evaluation Pathways"
+ },
+ {
+  "k": "section",
+  "text": "Identify Scoliosis Types by Etiology"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Type",
+    "Introductory Recognition",
+    "Evaluation Direction"
+   ],
+   [
+    "Idiopathic",
+    "No clear known cause; often identified in adolescence",
+    "Rule out other causes first, then evaluate curve and growth."
+   ],
+   [
+    "Congenital",
+    "Failure of vertebral formation or segmentation",
+    "Identify anomalous levels and refer to specialists for associated anomalies."
+   ],
+   [
+    "Neuromuscular",
+    "Associated with neurological or muscular disorders",
+    "Evaluate together with sitting balance, function, and care needs."
+   ],
+   [
+    "Adult degenerative",
+    "Degeneration-related curve in adulthood",
+    "Assess symptoms, neural compression, and global balance together."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "This is an etiologic classification; a single X-ray cannot establish every diagnosis.[R02]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Three takeaways from this chapter",
+   "Confirm scoliosis and rotation first, then evaluate etiology and growth potential before discussing management. Adult deformity and growing adolescents do not share the same angle thresholds."
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "Chapter 20 | Kyphosis and Global Spinal Balance"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objective | Distinguish clues of postural vs. structural kyphosis, and explain how pelvic parameters relate to global balance."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Question",
+    "More Suggestive of Postural",
+    "More Suggestive of Structural"
+   ],
+   [
+    "Can the patient actively straighten?",
+    "Curve improves markedly with extension",
+    "Fixed curve persists despite extension."
+   ],
+   [
+    "How do the vertebral bodies look?",
+    "Not characterized by fixed vertebral wedging",
+    "Vertebral wedging, endplate, or other structural changes may be seen."
+   ],
+   [
+    "How to confirm?",
+    "Still requires history and examination",
+    "Order imaging based on symptoms to confirm etiology and extent."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Flexibility is a clue; \"whether the patient can stand up straight\" alone cannot establish a diagnosis.[R04]"
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Scheuermann kyphosis",
+    "Typically a relatively rigid adolescent kyphosis with contiguous anterior vertebral wedging and endplate irregularity; confirm on lateral imaging.[R04]"
+   ],
+   [
+    "Specify levels when measuring angles",
+    "Always record upper and lower end vertebrae for sagittal Cobb angles; values are not directly interchangeable across different ages, level spans, or postures.[R09]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "When is specialist evaluation needed?",
+   "Persistent pain, curve progression, marked functional limitation, or neurological abnormalities warrant further evaluation. Kyphosis management integrates symptoms, maturity, flexibility, and global alignment rather than deciding surgery from a single angle.[R04]"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Remember from this page",
+   "Distinguish postural from structural kyphosis first, then assess global spinal balance. Interpret thoracic kyphosis values together with measured levels, age, and clinical context."
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "One Set of Landmarks, Three Questions Answered"
+ },
+ {
+  "k": "section",
+  "text": "PI, PT, and SS: Understanding Pelvic Parameters"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Identify the landmarks accurately first",
+   "On a standardized standing lateral radiograph, locate the midpoint of the S1 superior endplate and the hip axis (midpoint between the centers of both femoral heads). When the femoral heads do not fully overlap, do not arbitrarily pick just one center.[R05]"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Parameter",
+    "Two Lines Forming the Angle",
+    "What It Represents"
+   ],
+   [
+    "PI (Pelvic Incidence)",
+    "Perpendicular to the S1 superior endplate; line from S1 midpoint to the hip axis",
+    "Pelvic morphology; generally stable in adults."
+   ],
+   [
+    "PT (Pelvic Tilt)",
+    "Vertical line; line from the hip axis to the S1 midpoint",
+    "Pelvic posture and retroversion compensation."
+   ],
+   [
+    "SS (Sacral Slope)",
+    "S1 superior endplate line; horizontal line",
+    "Inclination of the sacral endplate relative to horizontal."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "All three use consistent landmarks and angle conventions.[R05]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "One formula: PI = PT + SS",
+   "When the same adult retroverts the pelvis, PT typically increases while SS decreases; PI does not increase proportionally with posture change alone. This is the geometric relationship between pelvic morphology and posture.[R05]"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Connect the numbers back to the patient",
+   "Pelvic retroversion may be compensation to stay upright. Also evaluate lumbar lordosis, hip/knee posture, and symptoms; never prescribe a correction angle solely because PT is elevated.[R05,R06]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Coronal, Sagittal, and Compensation All Matter"
+ },
+ {
+  "k": "section",
+  "text": "Adult Deformity: Evaluate Alignment and Function Together"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Parameter",
+    "Definition / How to Read"
+   ],
+   [
+    "SVA",
+    "Horizontal distance from the C7 plumb line to the posterosuperior corner of S1; state positive or negative direction."
+   ],
+   [
+    "PI − LL",
+    "Pelvic incidence minus lumbar lordosis; record the end vertebrae used for LL (commonly L1–S1)."
+   ],
+   [
+    "PT and compensation",
+    "Combine pelvic retroversion, hip/knee posture, and weight-bearing symptoms; reading SVA alone can miss compensation."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Confirm standing posture and measurement definitions before comparing follow-up studies.[R05,R09]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "No one-size-fits-all correction target",
+   "Interpret PI−LL, SVA, and PT according to age, pelvic morphology, symptoms, and overall status. \"PI−LL ≤10°\" is neither a universal normal value nor a standalone surgical indication; adult correction requires individualized planning.[R06]"
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "Chapter 21 | Evaluation and Treatment Principles for Scoliosis"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objective | Integrate etiology, growth, curve progression, and function to distinguish the roles of observation, bracing, and surgical evaluation."
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "How is the patient doing?",
+    "Record pain, neurological symptoms, walking or sitting function, and cosmetic concerns. Address new neurological red flags first."
+   ],
+   [
+    "How much growth remains?",
+    "Integrate maturity, height velocity, and bone age when needed; Risser alone cannot answer this.[R03]"
+   ],
+   [
+    "How is the curve changing?",
+    "Review standing PA/lateral films, angles, balance, and prior imaging; assess flexibility when needed.[R01,R02]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Order studies with a clear question",
+   "PA views show coronal curves and lateral views show kyphosis/lordosis; bending views mainly help specialists assess flexibility and do not replace standing angles. Whether MRI is needed depends on neurological abnormalities, atypical features, and specialist planning."
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Angle Is a Starting Point—Progression Risk Still Matters"
+ },
+ {
+  "k": "section",
+  "text": "Growing AIS: Observation, Bracing, or Surgical Evaluation"
+ },
+ {
+  "k": "fig",
+  "fig": "7-flow1-en",
+  "keep": true,
+  "cap": "Confirm first: adolescent idiopathic scoliosis (AIS) and growth status"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "State the scope clearly",
+   "The ranges above are common discussion brackets for AIS and cannot be applied directly to congenital, neuromuscular, or adult degenerative deformities. Curve pattern, remaining growth, and rate of progression all influence choices.[R02]"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Management",
+    "What Really Matters in Follow-Up"
+   ],
+   [
+    "Observation",
+    "Compare angles and growth; rapidly growing or already progressing curves need closer follow-up rather than a fixed 6–12 month interval for all."
+   ],
+   [
+    "Bracing",
+    "Arrange fitting, wear hours, and imaging per physician order; ask about skin, comfort, and practical barriers to wear."
+   ],
+   [
+    "Surgical evaluation",
+    "Discuss progression risk, function, fusion extent, and trade-offs jointly with the patient and family."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Bracing studies show that brace wear is associated with lower risk of progression; it does not guarantee straightening of every curve and does not replace follow-up.[R02,R07]"
+ },
+ {
+  "k": "refhead",
+  "text": "Patient Function and Neurological Safety Matter Equally"
+ },
+ {
+  "k": "section",
+  "text": "Treatment Goals and Follow-Up"
+ },
+ {
+  "k": "point",
+  "text": "Inspect fixation and alignment | Confirm instrumented levels, global curves, and adjacent segments; compare against follow-up images of the same patient taken with matching technique."
+ },
+ {
+  "k": "point",
+  "text": "Follow patient function | Pain, neurological exam, walking or sitting tolerance, activity, and appearance concerns must be followed alongside imaging."
+ },
+ {
+  "k": "point",
+  "text": "Understand treatment trade-offs | Motion decreases across fused segments; correction extent is planned by specialists according to the curve and patient factors.[R02]"
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Adolescents",
+    "Control progression while balancing alignment, appearance, and preservation of motion segments; surgical timing integrates maturity and curve.[R02]"
+   ],
+   [
+    "Adults and kyphosis",
+    "Set goals around symptoms, neurological function, balance, and individual risk—do not use adolescent angle brackets for decisions.[R04,R06]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Re-triage immediately if neurological changes occur",
+   "During follow-up, any new or rapidly worsening weakness, or back/leg pain with perineal sensory, urinary, or bowel dysfunction, requires immediate urgent evaluation without waiting for the scheduled clinic visit.[R08]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "References and Lead-Author Review"
+ },
+ {
+  "k": "p",
+  "text": "Official educational materials/guidelines and original studies; abstract and excerpt verifications are explicitly noted."
+ },
+ {
+  "k": "ref",
+  "text": "[R01] SRS. Diagnosing Scoliosis; standing full-spine imaging, clinical appearance, and forward bend test."
+ },
+ {
+  "k": "ref",
+  "text": "[R02] AAOS OrthoInfo. Idiopathic Scoliosis; choosing observation, bracing, or surgery by growth, curve, and progression."
+ },
+ {
+  "k": "ref",
+  "text": "[R03] Cheung JPY, Cheung KMC. Assessment of Maturation. SRS educational lecture, 2019; Risser limitations and bone-age assessment."
+ },
+ {
+  "k": "ref",
+  "text": "[R04] POSNA Study Guide. Scheuermann’s Kyphosis; rigidity, vertebral wedging, and individualized management."
+ },
+ {
+  "k": "ref",
+  "text": "[R05] AO Surgery Reference. Clinical evaluation; definitions of SVA and PI, PT, SS."
+ },
+ {
+  "k": "ref",
+  "text": "[R06] Protopsaltis TS, et al. Age- and PI-adjusted adult alignment targets. Spine. 2020;45:250–257. PMID:31513118; abstract verified only."
+ },
+ {
+  "k": "ref",
+  "text": "[R07] Weinstein SL, et al. Effects of Bracing in AIS. N Engl J Med. 2013;369:1512–1521. PMID:24047455; abstract verified only."
+ },
+ {
+  "k": "ref",
+  "text": "[R08] NHS England GIRFT. National Suspected Cauda Equina Syndrome Pathway. Updated 2026-03; urgent referral."
+ },
+ {
+  "k": "ref",
+  "text": "[R09] ACR–SPR–SSR. Scoliosis radiography practice parameter. 2024; verified against indexed measurement appendix only."
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Lead-Author Review Checklist",
+   "□ Dr. Yu-Cheng Yeh to verify case diagnoses, captions, paired-image relationships, and treatment wording.",
+   "□ Confirm head/face masking, patient-image clearance procedures, and external publication permissions for each figure.",
+   "□ References [R06,R07] verified from abstracts only; [R09] verified from indexed appendix excerpt—verify full sources before finalization."
+  ]
+ }
+]

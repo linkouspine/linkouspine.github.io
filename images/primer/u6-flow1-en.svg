@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 440" width="780" height="440" role="img">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3B5B78"/>
+    </marker>
+    <style>
+      .box { fill: #EDF4F7; stroke: #0F2A5B; stroke-width: 2; rx: 18; }
+      .alert { fill: #FCECEC; stroke: #0F2A5B; stroke-width: 2; rx: 18; }
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 16px; fill: #0F172A; text-anchor: middle; }
+      .tb { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 17px; font-weight: 700; fill: #0F2A5B; text-anchor: middle; }
+      .lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 600; fill: #334155; }
+      .line { stroke: #3B5B78; stroke-width: 2; fill: none; marker-end: url(#arr); }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <rect class="box" x="210" y="16" width="360" height="72"/>
+  <text class="tb" x="390" y="45">Spinal Lesion Requiring Characterization</text>
+  <text class="t" x="390" y="70">Integrate Imaging &amp; Neurological Exam First</text>
+
+  <line class="line" x1="305" y1="88" x2="205" y2="150"/>
+  <text class="lbl" x="260" y="128">Emergency</text>
+  <line class="line" x1="475" y1="88" x2="575" y2="150"/>
+  <text class="lbl" x="530" y="128">No emergency</text>
+
+  <rect class="alert" x="20" y="154" width="335" height="106"/>
+  <text class="tb" x="188" y="186">Neurological Decline / Suspected MSCC</text>
+  <text class="t" x="188" y="212">Immediate emergency &amp; specialist care</text>
+  <text class="t" x="188" y="236">Coordinate biopsy timing with urgent plan</text>
+
+  <rect class="box" x="385" y="154" width="375" height="106"/>
+  <text class="tb" x="572" y="186">No Immediate Treatment Needed</text>
+  <text class="t" x="572" y="212">Complete necessary staging</text>
+  <text class="t" x="572" y="236">Multidisciplinary plan for biopsy need &amp; route</text>
+
+  <line class="line" x1="572" y1="260" x2="572" y2="314"/>
+  <text class="lbl" x="582" y="292">Will change management</text>
+
+  <rect class="box" x="385" y="318" width="375" height="104"/>
+  <text class="tb" x="572" y="350">Tissue Diagnosis Required</text>
+  <text class="t" x="572" y="376">Plan a safe, resectable biopsy tract</text>
+  <text class="t" x="572" y="400">Confirm specimen purpose &amp; handling</text>
+</svg>

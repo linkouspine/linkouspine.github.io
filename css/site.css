@@ -644,6 +644,9 @@ tr:last-child td { border-bottom: 0; }
 .primer-table th, .primer-table td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
 .primer-table th { background: var(--navy-soft); color: var(--navy); font-weight: 700; }
 .primer-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+.primer-cols.three { grid-template-columns: repeat(3, 1fr); }
+.primer-badge { display: inline-block; margin-left: 8px; padding: 2px 10px; border-radius: 999px; background: var(--orange-soft); color: var(--orange-ink); font-size: 13px; font-weight: 700; vertical-align: middle; }
+.primer-draft-note { margin-top: 0; margin-bottom: 20px; }
 .primer-col { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
 .primer-ref { font-size: 15px; line-height: 1.6; }
 .primer-back { margin-top: 36px; }

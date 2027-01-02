@@ -1,0 +1,523 @@
+[
+ {
+  "k": "chapter",
+  "text": "Chapter 16 | Understanding Spinal Tumors and Metastases"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objective | Describe the anatomical compartment of a tumor and recognize red flags for neural compression and instability."
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Answer three questions first when reading images",
+   "Spinal tumors can arise in bone, around the dura, or within the spinal cord. State \"which compartment\" first, then ask primary vs. metastatic and benign vs. malignant; none of the three questions replaces the others. Location shapes symptoms as well as subsequent imaging, pathology, and surgical planning.[R01]"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Relation to Dura and Spinal Cord",
+    "Representative Lesions",
+    "What to Check First"
+   ],
+   [
+    "Extradural",
+    "Vertebral metastases, etc.",
+    "Bone destruction, collapse, and spinal canal invasion"
+   ],
+   [
+    "Intradural extramedullary",
+    "Meningioma, schwannoma, etc.",
+    "Where neural structures are displaced"
+   ],
+   [
+    "Intramedullary",
+    "Ependymoma, astrocytoma, etc.",
+    "The spinal cord itself and its signal changes"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "This table is an introductory anatomical classification; representative entities are not diagnoses from a single image.[R01]"
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Origin",
+    "Primary: arises from the spine or its neural tissues. Metastatic: spreads from a tumor elsewhere in the body."
+   ],
+   [
+    "Behavior",
+    "Benign vs. malignant requires integrating clinical, imaging, and pathology data; even a \"benign\" lesion can cause severe disability through compression."
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "One bedside handoff sentence",
+   "Describe as \"lesion location + current neurological function + stability concern,\" and clearly distinguish known facts from pending diagnoses."
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "A Diagnosis Cannot Rest on Imaging Appearance Alone"
+ },
+ {
+  "k": "section",
+  "text": "Primary vs. Metastatic: Separate the Questions First"
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Ask about origin",
+    "Correlate cancer history, prior pathology, treatment course, and new symptoms. Patients with cancer can also have non-oncologic causes of back pain."
+   ],
+   [
+    "Ask about extent",
+    "Assess single vs. multiple lesions and bone/soft-tissue involvement, and complete local and systemic staging per team plan."
+   ],
+   [
+    "Ask about nature",
+    "Imaging narrows the differential; whether tissue diagnosis is needed and where to sample is decided by the specialist team.[R01,R04]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "When a primary bone tumor is suspected",
+   "Refer first to a team experienced in spinal oncology so staging, biopsy tract, and any subsequent resection plan align. An unplanned incision or upfront excision can compromise later treatment.[R04]"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Self-check when reading images",
+   "CT can show the location and extent of bone destruction; primary organ, histologic type, and radiation sensitivity still require source records and pathology."
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "MSCC Is an Emergency Requiring Immediate Action"
+ },
+ {
+  "k": "section",
+  "text": "Cancer History Plus New Back Pain: Triage First"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Recognize neurological red flags immediately",
+   "New limb weakness, walking difficulty, sensory change, bowel/bladder dysfunction, or radicular pain—especially with a cancer history and back pain—should raise suspicion for metastatic spinal cord or cauda equina compression (MSCC). Immediately activate institutional emergency and spine/oncology team assessment.[R03]"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Clinical Scenario",
+    "Imaging Timeline and Action"
+   ],
+   [
+    "Suspected MSCC",
+    "Arrange whole-spine MRI as soon as possible, completed within 24 hours; concurrently address neurological deterioration and potential instability."
+   ],
+   [
+    "Suspected spinal metastasis without MSCC signs",
+    "In patients with a cancer history and suspected spinal metastasis, contact the team within 24 hours; per NICE pathway, complete MRI within 1 week."
+   ],
+   [
+    "New neurological symptoms while waiting",
+    "Re-classify into the emergency pathway rather than keeping the original routine imaging schedule."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Twenty-four hours is the latest acceptable limit, not a target waiting time.[R02,R03]"
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Document concurrently",
+    "Motor strength, sensation, ambulation, and bowel/bladder function; note when changes started and when they worsened."
+   ],
+   [
+    "Protection and referral",
+    "When MSCC is suspected and neurological symptoms or signs suggest instability, immediately restrict activity and protect transfers; also consider spinal protection for moderate-to-severe movement-related pain, and do not have the patient get out of bed to test gait.[R02,R03]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Initiate emergency care in parallel",
+   "When neurological symptoms or signs of MSCC are present, start corticosteroids promptly per institutional emergency protocols; other scenarios are decided individually by the team.[R02]"
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "Chapter 17 | Imaging and Diagnosis of Spinal Tumors"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objective | Explain the roles of X-ray, CT, and MRI, and recognize when tissue diagnosis is required."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Modality",
+    "Primary Question",
+    "Limitations"
+   ],
+   [
+    "X-ray",
+    "Alignment, vertebral height, and overt bone destruction",
+    "A normal radiograph does not exclude early lesions."
+   ],
+   [
+    "CT",
+    "Cortical bone, extent of destruction, fractures, and fixation planning",
+    "Neural and marrow assessment still requires MRI."
+   ],
+   [
+    "MRI",
+    "Bone marrow, epidural disease, and neural compression",
+    "Must be interpreted across sequences alongside clinical and other studies."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Imaging modalities are complementary; no single test rules out every tumor.[R01,R02,R05]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Sequence for reading CT",
+   "Confirm level and plane first, then inspect the vertebral body, posterior elements, and paraspinal soft tissues; finally correlate the extent of destruction with pain and neurological exam. A single slice is insufficient for a complete stability score."
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Do not detour in emergencies",
+   "When MSCC is suspected, plain X-rays must not be used as a reason to delay MRI; if MRI is contraindicated, specialists should arrange alternative imaging.[R02,R03]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Selected Slices Cannot Replace a Complete Study"
+ },
+ {
+  "k": "section",
+  "text": "MRI: Evaluate Marrow, Canal, and Nerves Together"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Reading Step",
+    "Purpose of This Step"
+   ],
+   [
+    "Start with sagittal views",
+    "Confirm levels, vertebral height, marrow signal, and lesion extent."
+   ],
+   [
+    "Then review axial views",
+    "Localize the lesion relative to the thecal sac, spinal cord, or cauda equina."
+   ],
+   [
+    "Integrate sequences",
+    "Compare T1 and T2/STIR; whether contrast sequences are needed depends on the clinical question."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Signal changes are not specific to tumors; integrate history, complete studies, and formal reports.[R01,R02]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Why image the whole spine in suspected MSCC?",
+   "Lesions may occur at more than one level. NICE recommends whole-spine sagittal T1 or STIR, sagittal T2, and axial views at abnormal levels; localized lumbar views serve only as reading practice.[R02]"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Connect the report to the patient",
+   "Beyond imaging descriptions, check concurrently whether neurological function is changing; the team must interpret imaging compression together with clinical symptoms."
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "The Biopsy Tract Is Part of the Treatment Plan"
+ },
+ {
+  "k": "section",
+  "text": "Imaging Localizes; Pathology Defines the Nature"
+ },
+ {
+  "k": "fig",
+  "fig": "6-flow1-en",
+  "keep": true,
+  "cap": "Two pathways before tissue sampling"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Primary bone tumors: contact the treating team first",
+   "Plan the biopsy together with any potential definitive surgery to avoid contaminating unnecessary tissue planes. The tract must be amenable to future excision with the tumor and is usually arranged as image-guided sampling by an experienced team.[R04]"
+  ]
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Unknown primary",
+    "If identifying the source will change management and immediate treatment is not required, image-guided biopsy may be arranged.[R02]"
+   ],
+   [
+    "Specimens and diagnosis",
+    "Verify first whether existing pathology is sufficient; when new sampling is needed, communicate pathology and any necessary microbiology requirements in advance."
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Never delay neurological emergencies",
+   "With progressive neurological deficits, management must not be delayed to wait for a routine biopsy slot. The spine and oncology teams coordinate the sequence of emergency care, diagnosis, and sampling.[R02,R03]"
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "Chapter 18 | Treatment Goals and Referral Timing for Spinal Tumors"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objective | Organize problems separately using NOMS and identify situations requiring immediate or priority referral."
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Ask first: can the spine tolerate movement?",
+   "When tumor compromises bony and ligamentous support, loading or movement can trigger mechanical pain, deformity, or neural injury. Pain history and CT/MRI must be read together; the absence of a neurological deficit does not prove spinal stability.[R05]"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Six SINS Domains",
+    "What to Check"
+   ],
+   [
+    "Location",
+    "Junctional or differently mobile segments"
+   ],
+   [
+    "Pain",
+    "Whether related to loading or movement"
+   ],
+   [
+    "Bone lesion",
+    "Lytic, blastic, or mixed"
+   ],
+   [
+    "Alignment",
+    "Normal, deformity, or translation/subluxation"
+   ],
+   [
+    "Vertebral body collapse",
+    "Degree of collapse and extent of vertebral body involvement"
+   ],
+   [
+    "Posterolateral involvement",
+    "Involvement of pedicles, facet joints, and posterior elements"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "SINS ranges from 0 to 18; this table lists only the domains—formal scoring requires full history and imaging.[R05,R06]"
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "0–6 points",
+    "Stable category; still evaluate neural compression and oncologic issues."
+   ],
+   [
+    "7–12 points",
+    "Indeterminate stability; request spine team evaluation."
+   ],
+   [
+    "13–18 points",
+    "Unstable category; evaluate protection, fixation, and other treatments.[R05]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "A score is not a standalone prescription",
+   "SINS facilitates communication about tumor-related stability; it does not replace neurological exam, overall patient status, or treatment goals, nor does it dictate every tumor surgery."
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Weighing Function, Tumor Biology, and Systemic Tolerance Together"
+ },
+ {
+  "k": "section",
+  "text": "NOMS: Four Questions for Joint Decision-Making"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Domain",
+    "Question to Answer"
+   ],
+   [
+    "N | Neurologic",
+    "Is there spinal cord/cauda equina compression, myelopathy, or radiculopathy?"
+   ],
+   [
+    "O | Oncologic",
+    "What is the histology, and how responsive is it to radiation and systemic therapy?"
+   ],
+   [
+    "M | Mechanical",
+    "Is the spine unstable? Does it need protection, cement augmentation, or surgical fixation?"
+   ],
+   [
+    "S | Systemic",
+    "What treatments are permitted by disease burden, comorbidities, performance status, and patient goals?"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "NOMS was developed as a decision framework for spinal metastases and requires multidisciplinary integration.[R07]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Two distinct treatment tasks",
+   "Radiation and systemic therapy treat the tumor; overt mechanical instability still requires separate assessment. Surgery, radiotherapy, medications, and supportive care complement one another—never choose a single plan from the diagnosis name alone.[R05,R07]"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Establish shared goals first",
+   "Discuss pain relief, preservation of ambulation and neurological function, and acceptable treatment burden with the patient before selecting a specific plan.[R07]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Re-Check Function and Red Flags at Every Visit"
+ },
+ {
+  "k": "section",
+  "text": "Follow Both the Patient and the Images"
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Symptoms and function",
+    "Document pain, daily activities, walking, and bowel/bladder function; compare the patient against their own baseline."
+   ],
+   [
+    "Neurology and stability",
+    "Re-check strength, sensation, and gait; new mechanical pain or deformity calls for re-evaluating structural support."
+   ],
+   [
+    "Oncology and supportive care",
+    "Review radiotherapy and systemic therapy progress, imaging results, rehabilitation, and supportive needs.[R02,R07]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Red flags that trigger evaluation before the next scheduled visit",
+   "New weakness, marked gait decline, sensory or bowel/bladder changes, and new radicular pain warrant immediate reassessment for MSCC—do not wait for the scheduled follow-up date.[R03]"
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Three takeaways from this chapter",
+   "Triage emergencies first, evaluate neurology and stability separately, and set treatment goals jointly among the multidisciplinary team and patient. Hardware appearance, lesion size, and patient function are distinct follow-up questions."
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "References and Lead-Author Review"
+ },
+ {
+  "k": "p",
+  "text": "Verification date: 2027-01-02. Official sources verified for relevant content; R06 verified from abstract only—see the evidence table for full verification levels."
+ },
+ {
+  "k": "ref",
+  "text": "[R01] AANS. Spinal Tumors. 2024; localization, classification, and imaging roles."
+ },
+ {
+  "k": "ref",
+  "text": "[R02] NICE NG234. Spinal metastases and metastatic spinal cord compression. 2023; relevant recommendations."
+ },
+ {
+  "k": "ref",
+  "text": "[R03] NICE NG234. MSCC: initial assessment and management; official pathway summary."
+ },
+ {
+  "k": "ref",
+  "text": "[R04] AO Surgery Reference. Primary tumors: Essential initial assessment; staging and biopsy planning."
+ },
+ {
+  "k": "ref",
+  "text": "[R05] AO Surgery Reference. Metastatic tumors: Evaluation of stability; SINS stratification."
+ },
+ {
+  "k": "ref",
+  "text": "[R06] Fisher CG, et al. A novel classification system for spinal instability in neoplastic disease. Spine. 2010; abstract verified only."
+ },
+ {
+  "k": "ref",
+  "text": "[R07] Laufer I, et al. The NOMS Framework. The Oncologist. 2013;18:744–751. doi:10.1634/theoncologist.2012-0293."
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Version purpose",
+   "This draft is for review by Dr. Yu-Cheng Yeh; the trainee edition will be released after the lead author confirms content and figure clearance."
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Lead-Author Review Checklist",
+   "□ Confirm institutional MSCC contact, transfer, spinal protection, and medication pathways.",
+   "□ Verify case diagnoses, imaging levels, and timing; do not use unverified image pairs as efficacy comparisons.",
+   "□ Confirm publication rights, patient-image clearance procedures, and permanent de-identification for each figure.",
+   "□ Review pathology, SINS, and NOMS wording and references before sign-off."
+  ]
+ }
+]

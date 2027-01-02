@@ -1,0 +1,507 @@
+[
+ {
+  "k": "chapter",
+  "text": "Chapter 10 | Initial Evaluation of Spinal Trauma and Fractures"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objective | Address life-threatening injuries in order, protect the spine, and document comparable neurological examination findings."
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Priority",
+    "Immediate Action",
+    "What to Document"
+   ],
+   [
+    "Life-saving stabilization",
+    "Assess airway, breathing, and circulation while restricting motion of the injured spine.",
+    "Vital signs, time of injury, and time of arrival."
+   ],
+   [
+    "Identify mechanism of injury",
+    "Ask about fall height, direction of impact, and associated injuries; maintain protection during transfers.",
+    "Pain location, tenderness, pre-existing deformity, or ankylosis."
+   ],
+   [
+    "Establish neurological baseline",
+    "Compare bilateral motor strength and sensation; assess perineal sensation and sacral function as indicated.",
+    "Time of exam and which components were completed reliably.[R02,R09]"
+   ],
+   [
+    "Ongoing reassessment",
+    "Repeat neurological exams after clinical changes, transfers, or interventions; report abnormalities immediately.",
+    "Any new weakness or sensory change compared with the prior exam."
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Notify the spine team immediately",
+   "New or worsening weakness, perineal numbness, urinary retention, or altered bladder control requires urgent evaluation. Complete life-saving resuscitation first if hemodynamically unstable; do not ask the patient to get out of bed to test ambulation.[R09]"
+  ]
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Easily Confused Terms",
+    "Core Problem"
+   ],
+   [
+    "Neurogenic shock",
+    "Hemodynamic dysregulation: commonly seen in spinal cord injury at T6 or above, presenting with hypotension and bradycardia."
+   ],
+   [
+    "Spinal shock",
+    "Temporary suppression of neural reflexes: flaccid tone and diminished reflexes below the level of injury."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "In trauma, rule out hemorrhage and other causes of hypotension first; both forms of shock can coexist.[R09]"
+ },
+ {
+  "k": "refhead",
+  "text": "Fracture Morphology"
+ },
+ {
+  "k": "section",
+  "text": "CT: Check Alignment First, Then the Posterior Wall and Tension Band"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "AO Type",
+    "Basic Concept",
+    "Reading Focus"
+   ],
+   [
+    "A: Compression",
+    "Vertebral body compression; A3 and A4 are burst fractures involving the posterior wall.",
+    "Posterior wall fragments, endplates, and spinal canal."
+   ],
+   [
+    "B: Tension band",
+    "Injury to the anterior or posterior tension band.",
+    "Ligaments, facet joints, and bony continuity."
+   ],
+   [
+    "C: Translation / displacement",
+    "Translation or dislocation between adjacent segments.",
+    "Disrupted alignment and multi-structure injury."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Classification requires integrating complete imaging; type A fractures still require stability assessment—do not assume all compression fractures are stable.[R02]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Imaging selection and bedside judgment",
+   "For high-risk adults or those who cannot be reliably examined after blunt thoracolumbar trauma, non-contrast CT is typically the initial study. Even if fracture morphology appears subtle, neurological deficits or tension-band injury may change management.[R01,R02]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Neurology and Stability"
+ },
+ {
+  "k": "section",
+  "text": "MRI and TLICS: Integrating Morphology, Ligaments, and Neurology"
+ },
+ {
+  "k": "point",
+  "text": "When to add MRI | Evaluate when there is a neurological deficit, suspected ligament/spinal cord/nerve root injury, or symptoms unexplained by CT.[R01]"
+ },
+ {
+  "k": "point",
+  "text": "Imaging cannot replace examination | Re-document bilateral motor strength, sensation, and necessary sacral function; clearly note any component that cannot be tested.[R02]"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Three TLICS Components",
+    "Score Summary"
+   ],
+   [
+    "Morphology",
+    "Compression 1; burst 2; translation/rotation 3; distraction 4."
+   ],
+   [
+    "Neurological status",
+    "Intact 0; nerve root 2; complete cord/conus injury 2; incomplete cord or cauda equina 3."
+   ],
+   [
+    "Posterior ligamentous complex",
+    "Intact 0; indeterminate 2; injured/disrupted 3."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "For the same injury, score only the most severe morphology—do not add multiple morphology scores together. Total ≤3 favors nonoperative care; 4 is individualized; ≥5 favors surgery.[R03]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Remember from this chapter",
+   "Scores assist decision-making but must still account for ankylosed spine, bone quality, associated injuries, and overall condition. For adults with acute spinal cord injury, guidelines recommend decompression within 24 hours of injury when medically feasible; this timeframe does not apply to all fractures.[R03,R04]"
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "Chapter 11 | Osteoporosis and Vertebral Compression Fractures"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objective | Recognize vertebral fractures from history and lateral imaging, and initiate evaluation for osteoporosis and other etiologies."
+ },
+ {
+  "k": "point",
+  "text": "What is a fragility fracture | A fracture resulting from low-energy trauma, such as a fall from standing height or less; always clarify the mechanism."
+ },
+ {
+  "k": "point",
+  "text": "When to raise suspicion | Back pain after a minor fall, height loss, kyphosis, or incidental vertebral deformity seen on chest imaging."
+ },
+ {
+  "k": "point",
+  "text": "Ask three additional questions | Prior fractures and falls, medications such as corticosteroids, and conditions that cause bone loss.[R06,R08]"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Imaging Clue Observed",
+    "How to Evaluate Further"
+   ],
+   [
+    "Vertebral height loss or wedging",
+    "Compare with adjacent vertebrae, prior films, and endplates/cortices; rule out projection artifacts, degeneration, and other causes of deformity first."
+   ],
+   [
+    "Roughly 20–25% height reduction",
+    "Within the mild deformity range; requires corroborating endplate or cortical fracture evidence rather than diagnosing by percentage alone."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "The 2025 Taiwan guideline emphasizes integrating morphology with endplate/cortical fracture findings; more marked deformity also requires excluding infection, tumor, and other causes first.[R06]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "A fracture changes future risk",
+   "A fragility fracture within the past 12 months is one scenario where Taiwan guidelines recommend considering very high fracture risk; multiple fractures, fractures occurring on therapy, and high fall risk should also be factored in.[R06]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Acuity and Differential Diagnosis"
+ },
+ {
+  "k": "section",
+  "text": "MRI: Identifying Marrow Changes and Matching the Painful Level"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Modality",
+    "Questions Answered",
+    "Interpretation Limits"
+   ],
+   [
+    "X-ray",
+    "Vertebral morphology, endplates, and overall alignment.",
+    "Morphology alone usually cannot determine exact fracture age."
+   ],
+   [
+    "CT",
+    "Posterior wall, bony fragments, pedicles, and osseous anatomy.",
+    "Still requires neurological examination and soft-tissue assessment."
+   ],
+   [
+    "MRI",
+    "Bone marrow edema, soft tissues, spinal canal, and other etiologies.",
+    "Low T1 and high STIR support edema, but signal alone cannot establish etiology or exact date."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Bone marrow edema supports a recent or still-active fracture; MRI is not a precise clock.[R07]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Collapse still requires investigating the cause",
+   "Cancer history, fever, atypical bone destruction, or paraspinal/epidural soft-tissue mass should broaden the differential; arrange further imaging, labs, or tissue diagnosis when needed. Imaging findings must match pain location and history.[R06,R07]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Bone Mineral Density"
+ },
+ {
+  "k": "section",
+  "text": "DXA: Distinguishing T-Score, Z-Score, and Clinical Diagnosis"
+ },
+ {
+  "k": "point",
+  "text": "T-score | Preferred for postmenopausal women and men ≥50 years. Diagnostic sites include evaluable lumbar spine, femoral neck, or total hip.[R05]"
+ },
+ {
+  "k": "point",
+  "text": "Z-score | Preferred for premenopausal women and men <50 years; ≤−2.0 indicates below expected range for age and cannot be mapped directly to T-score categories.[R05]"
+ },
+ {
+  "k": "point",
+  "text": "Check scan quality first | Inspect positioning, regions of interest, and artifacts from degeneration, fracture, or hardware. Lumbar spine requires at least 2 evaluable vertebrae; if only 1 remains, use another valid site rather than diagnosing or monitoring with a single vertebra.[R05]"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "T-Score Category",
+    "Value"
+   ],
+   [
+    "Normal bone mass",
+    "≥−1.0"
+   ],
+   [
+    "Low bone mass",
+    "−2.5 < T-score < −1.0"
+   ],
+   [
+    "Osteoporosis range",
+    "≤−2.5"
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Applies to the T-score populations and valid measurement sites described above.[R05,R06]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Remember from this chapter",
+   "Fracture history and etiologic workup are just as important. Once a low-trauma fracture is confirmed and other bone diseases are excluded, a patient may meet clinical criteria for osteoporosis even if the T-score is above −2.5; treatment decisions should not rely on a single number alone.[R06]"
+  ]
+ },
+ {
+  "k": "chapter",
+  "text": "Chapter 12 | Treatment and Follow-Up of Spinal Fractures"
+ },
+ {
+  "k": "goal",
+  "text": "Learning objective | Understand the roles of conservative care, vertebral augmentation, and decompression/fixation, and integrate secondary fracture prevention into care."
+ },
+ {
+  "k": "fig",
+  "fig": "4-flow1-en",
+  "keep": true,
+  "cap": "Management pathway after a confirmed fracture [R03,R07,R08]"
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Stable fracture",
+    "Gradually resume activity after pain control and avoid unnecessary prolonged bed rest; select bracing on an individual basis.[R08]"
+   ],
+   [
+    "Persistent pain",
+    "Verify that pain matches the fractured level and re-exclude tumor, infection, or other pain sources.[R07]"
+   ],
+   [
+    "Instability or neural compression",
+    "Have the spine team evaluate fixation, decompression, and overall health—do not decide based solely on degree of vertebral collapse.[R03,R07]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Vertebral augmentation requires careful patient selection",
+   "NOGG does not support routine use for all painful osteoporotic vertebral fractures; ACR lists it as an option in selected symptomatic cases with MRI edema or an intravertebral cleft. Discuss expected benefits, risks such as cement leakage, and conservative alternatives before the procedure.[R07,R08]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Follow Imaging and Clinical Status Together"
+ },
+ {
+  "k": "section",
+  "text": "Postoperative Imaging: Recognizing Bone Cement, Screws, and Alignment"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Follow-Up Focus",
+    "What to Compare"
+   ],
+   [
+    "Patient function",
+    "Pain trajectory, sitting and walking capacity, bilateral strength/sensation, and necessary sacral function."
+   ],
+   [
+    "Bone cement and vertebral body",
+    "Cement distribution, direction of any suspected leakage, vertebral height, and new adjacent fractures."
+   ],
+   [
+    "Instrumentation and alignment",
+    "Hardware position, clues to migration or loosening, and changes in global or focal alignment."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Prioritize comparing with the same patient's baseline images in similar projections; arrange supplementary CT or MRI through the team when needed.[R01,R07]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Remember from this chapter",
+   "A single postoperative radiograph cannot prove fracture union, solid fusion, or pain relief. New postoperative weakness, sensory changes, or altered bladder control must be reported and reassessed immediately rather than waiting for routine clinic follow-up.[R01,R08]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "Osteoporosis Therapy and Follow-Up"
+ },
+ {
+  "k": "section",
+  "text": "Treat This Fracture—and Prevent the Next One"
+ },
+ {
+  "k": "table",
+  "rows": [
+   [
+    "Treatment Direction",
+    "Introductory Key Points"
+   ],
+   [
+    "Antiresorptive therapy",
+    "Bisphosphonates, denosumab, and related agents reduce bone resorption; selection depends on fracture risk, renal function, contraindications, and route."
+   ],
+   [
+    "Anabolic / dual-action therapy",
+    "For very high-risk patients, specialists may evaluate anabolic agents such as teriparatide or dual-action romosozumab."
+   ],
+   [
+    "Shared foundation",
+    "Supplement calcium and vitamin D when deficient; arrange appropriate strength, balance, and fall-prevention measures."
+   ]
+  ]
+ },
+ {
+  "k": "p",
+  "text": "Drug indications and sequencing must be individualized; this chapter does not provide prescribing dosages.[R08]"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "When starting therapy, plan the transition too",
+   "Denosumab should not be stopped or delayed without a plan, as vertebral fracture risk may rebound; arrange alternative therapy before discontinuation. After anabolic or romosozumab courses, antiresorptive therapy is typically needed to maintain gains.[R08]"
+  ]
+ },
+ {
+  "k": "cols",
+  "cells": [
+   [
+    "Follow the patient",
+    "Pain, ambulation, neurological function, and any new fractures; order imaging and bone density testing according to clinical questions."
+   ],
+   [
+    "Follow the treatment",
+    "On-time oral dosing or injections, side effects, nutrition, and falls; evaluate for secondary osteoporosis and connect with a fracture liaison service when needed.[R05,R08]"
+   ]
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Complete all three together",
+   "Restore safe activity, maintain effective osteoporosis therapy, and reduce fall risk; better-looking images do not mean secondary fracture risk has disappeared.[R08]"
+  ]
+ },
+ {
+  "k": "refhead",
+  "text": "References and Physician Review"
+ },
+ {
+  "k": "p",
+  "text": "Primary sources | Reviewed through 2027-01-02. Full links, verification levels, and supporting statements appear in the evidence table."
+ },
+ {
+  "k": "ref",
+  "text": "[R01] ACR. Acute Spinal Trauma (2024 revision): CT for high-risk adults, MRI for neurological/ligamentous concern."
+ },
+ {
+  "k": "ref",
+  "text": "[R02] AO Surgery Reference: Thoracolumbar fracture classification and neurological examination."
+ },
+ {
+  "k": "ref",
+  "text": "[R03] Lee et al. J Orthop Sci. 2005. Original TLICS scoring and treatment thresholds. doi:10.1007/s00776-005-0956-y."
+ },
+ {
+  "k": "ref",
+  "text": "[R04] Fehlings et al. Global Spine J. 2024. Guideline on timing of decompression in acute spinal cord injury. doi:10.1177/21925682231181883."
+ },
+ {
+  "k": "ref",
+  "text": "[R05] ISCD Official Adult Positions (2023): DXA sites, T-score, and Z-score."
+ },
+ {
+  "k": "ref",
+  "text": "[R06] Taiwanese Osteoporosis Association. 2025 Consensus and Guidelines for Prevention and Treatment of Adult Osteoporosis in Taiwan. Verified against PDF excerpts on pages 8, 9, and 16."
+ },
+ {
+  "k": "ref",
+  "text": "[R07] ACR. Management of Vertebral Compression Fractures (2022 revision): MRI and clinical management scenarios."
+ },
+ {
+  "k": "ref",
+  "text": "[R08] NOGG 2024, Sections 6, 7, and 8: drug transitions, vertebral fracture management, and secondary fracture prevention."
+ },
+ {
+  "k": "ref",
+  "text": "[R09] NICE NG41: Initial assessment of spinal injury; Queensland SCIS: Neurogenic shock vs. spinal shock."
+ },
+ {
+  "k": "p",
+  "text": "Queensland SCIS: Spinal and neurogenic shock (comparison)"
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Draft status",
+   "Introductory text, visual inspection of existing figures, and source verification are complete; pending review by Dr. Tsung-Ting Tsai. All chapter images come from existing material without generating or reconstructing clinical images."
+  ]
+ },
+ {
+  "k": "box",
+  "paras": [
+   "Lead-Author Review Checklist",
+   "□ Confirm alignment of TLICS summary, 24-hour acute SCI recommendation, and institutional trauma workflows.",
+   "□ Confirm 2025 Taiwan osteoporosis diagnostic and risk wording; only indexed excerpts of that PDF were checked in this cycle and full text remains to be verified.",
+   "□ Confirm patient selection and explanation for vertebral augmentation; differing guideline ranges have been preserved.",
+   "□ Confirm exact source page of Figure 4-03, textbook source and publication permission for Figure 4-07; usage rights for all case images remain pending lead-author sign-off."
+  ]
+ }
+]
