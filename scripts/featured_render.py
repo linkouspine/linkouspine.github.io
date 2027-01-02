@@ -811,6 +811,8 @@ def render_legacy_detail(index: int, lang: str) -> str:
     # The page heading carries the original section title.
     only_images = "<img " in content and "<li>" not in content and "<p>" not in content
     cls = "section featured-legacy featured-legacy-single" if only_images else "section featured-legacy"
+    if slug == "thoracic-interbody-debridement":
+        return render_thoracic(lang)
     merged_html = ""
     if slug in MERGED_PROCEDURES:
         merged_html = render_merged_sections(MERGED_PROCEDURES[slug], lang, _prefix(lang, f"featured/{slug}/"))
@@ -864,3 +866,217 @@ def write_redirects() -> None:
 </body>
 </html>
 """, encoding="utf-8")
+
+
+# Thoracic interbody debridement page, written from two division papers (Tim, 2027-01-02):
+#   Kao FC, Thapa SB, Lu ML, Tsai TT, et al. Formosan J Musculoskelet Disord. 2014;5(2):59-67.
+#   Kao FC, Tsai TT, et al. Medicine. 2017;96(42):e8352. (CC BY 4.0; figures 1 and 2 reused with credit)
+THORACIC = {
+    "lead_zh": "以單一次的後方手術，清除胸椎感染病灶、重建椎體間並以骨釘固定。",
+    "lead_en": "A single posterior operation to clear the infected thoracic disc, rebuild the interbody space and stabilize the spine with screws.",
+    "overview_zh": [
+        "胸椎感染性脊椎椎間盤炎若需要手術，傳統方式多經前側開胸清創並重建，常需再加後方骨釘固定。開胸手術時間較長，術後需放置胸管，也較容易發生肺部併發症。",
+        "本科發表的兩篇論文評估單階段後方手術：肋橫突切除術（costotransversectomy）與經椎間孔胸椎椎體間清創融合術（TTIDF）。兩種方式都從背部一個切口，一次完成清創、椎體間植骨與骨釘固定，不需開胸。",
+    ],
+    "overview_en": [
+        "When thoracic infective spondylodiscitis needs surgery, the traditional approach is anterior debridement and reconstruction through the chest, often combined with posterior screw fixation. Thoracotomy takes longer, requires a chest tube afterwards, and carries a higher risk of lung complications.",
+        "Two papers from our division evaluated single-stage posterior surgery: costotransversectomy and transforaminal thoracic interbody debridement and fusion (TTIDF). Both complete debridement, interbody bone grafting and screw fixation through one incision in the back, in a single operation, without opening the chest.",
+    ],
+    "indications_zh": [
+        "胸椎感染性脊椎椎間盤炎，合併椎間周圍膿瘍。",
+        "椎體持續破壞造成脊椎不穩定。",
+        "背痛難以忍受，或抗生素等藥物治療效果不佳。",
+        "致病菌不明，需要手術取得組織培養。",
+    ],
+    "indications_en": [
+        "Thoracic infective spondylodiscitis with an abscess around the disc.",
+        "Spinal instability caused by progressive destruction of the vertebral bodies.",
+        "Intractable back pain, or poor response to antibiotics and other medical treatment.",
+        "An unknown pathogen, when surgery is needed to obtain tissue for culture.",
+    ],
+    "common_zh": "病人俯臥，從背部正中一個切口進入。先在病灶上下一至兩個節段置入椎弓根骨釘；再依骨破壞程度、硬膜外膿瘍與神經根症狀選擇進入的一側，徹底清除感染的椎間盤與壞死組織，並以大量生理食鹽水沖洗。清創後的椎間空隙植入骨材，完成椎體間融合。",
+    "common_en": "The patient lies face down, and the surgeon works through one midline incision in the back. Pedicle screws are first placed one or two levels above and below the lesion. The side of approach is chosen according to the extent of bone destruction, epidural abscess and nerve root symptoms. The infected disc and dead tissue are thoroughly removed and the area is irrigated with a large amount of saline. Bone graft is then packed into the space left by debridement to achieve interbody fusion.",
+    "costo_title_zh": "肋橫突切除術（costotransversectomy）",
+    "costo_title_en": "Costotransversectomy",
+    "costo_zh": [
+        "切除病灶處的橫突與部分肋骨（肋骨頭），經胸膜外的後外側路徑到達感染的椎間盤，器械操作位置離硬膜囊較遠。",
+        "可利用切除的橫突與肋骨頭做成自體骨粒，植入清創後的椎間空隙。",
+        "保留椎板、棘突與小面關節。",
+    ],
+    "costo_en": [
+        "The transverse process and part of the rib (the rib head) at the affected level are removed, and the infected disc is reached posterolaterally through the space outside the pleura, so the instruments work farther from the dural sac.",
+        "The removed transverse process and rib head can be made into autologous bone chips and packed into the debrided disc space.",
+        "The laminae, spinous processes and facet joints are preserved.",
+    ],
+    "ttidf_title_zh": "經椎間孔胸椎椎體間清創融合術（TTIDF）",
+    "ttidf_title_en": "Transforaminal thoracic interbody debridement and fusion (TTIDF)",
+    "ttidf_zh": [
+        "經椎間孔到達感染的椎間盤，做法與腰椎經椎間孔手術相似，學習曲線較短。",
+        "不切除病灶處的肋骨與橫突，不進入胸膜外空間，因此醫源性氣胸與胸膜損傷的風險較低，軟組織與骨質破壞也較少。",
+        "徹底清創後，自體骨粒可能不足以完成椎體間融合，需另取異體骨或髂骨自體骨。",
+    ],
+    "ttidf_en": [
+        "The infected disc is reached through the neural foramen, similar to the transforaminal approach in the lumbar spine, and the learning curve is shorter.",
+        "The rib and transverse process at the affected level are not removed and the space outside the pleura is not entered, so the risk of pneumothorax and pleural injury is lower, with less soft-tissue and bone damage.",
+        "After radical debridement, autologous bone chips may not be enough for interbody fusion, so allograft or autologous iliac bone graft is needed.",
+    ],
+    "results_intro_zh": "以下數字均出自本科發表的兩篇論文。",
+    "results_intro_en": "All figures below are taken from the two papers published by our division.",
+    "stats_zh": [
+        ("205.9 分鐘", "單階段後方手術平均手術時間（前側清創加後方固定為 374 分鐘）"),
+        ("40.3 天", "單階段後方手術平均住院天數（前側清創加後方固定為 49.1 天）"),
+        ("17／18", "單階段後方手術病人術後 6 個月達到穩定融合（完全融合 11 人、部分融合 6 人）"),
+        ("8.0 → 3.4", "單階段後方手術病人平均背痛分數（VAS）"),
+    ],
+    "stats_en": [
+        ("205.9 min", "Mean operating time, single-stage posterior surgery (374 min for anterior debridement with posterior fixation)"),
+        ("40.3 days", "Mean hospital stay, single-stage posterior surgery (49.1 days for anterior debridement with posterior fixation)"),
+        ("17/18", "Patients with single-stage posterior surgery who had stable fusion at 6 months (solid fusion 11, partial union 6)"),
+        ("8.0 → 3.4", "Mean back pain score (VAS), single-stage posterior surgery"),
+    ],
+    "results_zh": [
+        "2014 年研究：11 位胸椎感染性脊椎椎間盤炎病人接受單階段肋橫突切除術。術後第 7 天，平均 CRP 由 166.2 降至 77.5，白血球由 13.7 降至 10.7。平均駝背角度由術前 23.1° 改善為術後 3 個月 14.7°；功能障礙指數（ODI）由術前 68.5% 改善為出院時 53.3%。術後 6 個月電腦斷層顯示 7 人完全融合、4 人部分融合，追蹤期間沒有感染復發。",
+        "2017 年研究：25 位化膿性胸椎脊椎椎間盤炎病人，其中 18 人接受單階段後方手術（肋橫突切除術 10 人、TTIDF 8 人），7 人接受前側清創重建加後方固定。後方手術組平均手術時間 205.9 分鐘、住院 40.3 天，均明顯短於前側加後方組的 374 分鐘與 49.1 天；兩組出血量相近。",
+        "後方手術組術後 2 週平均 CRP 由 147.9 mg/L 降至 66.3 mg/L，術中培養陽性率 83.3%，出院時 18 人感染都已控制。1 位 TTIDF 病人追蹤時感染復發，追加 4 週抗生素後改善。術前 8 人為 ASIA D、10 人為 ASIA E，術後 3 個月內全部恢復為 ASIA E，沒有術中神經損傷。",
+        "後方手術組術後 6 個月電腦斷層：完全融合 11 人、部分融合 6 人、未融合 1 人。平均駝背角度由 23.1° 改善為 15.9°。平均背痛分數（VAS）由 8.0 降至 3.4，ODI 由 68.9 降至術後 3 個月 47.7。後方手術組術後當天即可嘗試坐起與下床；前側加後方組需等術後第 3 至 4 天移除胸管後才能嘗試下床。後方手術組沒有重大併發症或呼吸問題；前側加後方組有 2 人術後肺塌陷併發燒。",
+    ],
+    "results_en": [
+        "2014 study: 11 patients with thoracic infective spondylodiscitis underwent single-stage costotransversectomy. On postoperative day 7, mean CRP fell from 166.2 to 77.5, and the white blood cell count fell from 13.7 to 10.7. The mean kyphosis angle improved from 23.1° before surgery to 14.7° at 3 months, and the Oswestry Disability Index (ODI) improved from 68.5% before surgery to 53.3% at discharge. CT at 6 months showed solid fusion in 7 patients and partial union in 4, with no recurrence of infection during follow-up.",
+        "2017 study: of 25 patients with pyogenic thoracic spondylodiscitis, 18 had single-stage posterior surgery (costotransversectomy 10, TTIDF 8) and 7 had anterior debridement and reconstruction with posterior fixation. The posterior group had a mean operating time of 205.9 minutes and a mean hospital stay of 40.3 days, both significantly shorter than 374 minutes and 49.1 days in the anterior-plus-posterior group; blood loss was similar.",
+        "In the posterior group, mean CRP fell from 147.9 mg/L to 66.3 mg/L at 2 weeks, the intraoperative culture rate was 83.3%, and infection had subsided in all 18 patients by discharge. One TTIDF patient had recurrent infection during follow-up, which resolved after an additional 4 weeks of antibiotics. Before surgery, 8 patients were ASIA D and 10 were ASIA E; all were ASIA E within 3 months, and there were no intraoperative nerve injuries.",
+        "CT at 6 months in the posterior group showed solid fusion in 11 patients, partial union in 6 and nonunion in 1. The mean kyphosis angle improved from 23.1° to 15.9°. The mean back pain score (VAS) fell from 8.0 to 3.4, and the ODI fell from 68.9 to 47.7 at 3 months. Patients in the posterior group could try sitting up and getting out of bed on the day of surgery, whereas patients in the anterior-plus-posterior group could not try until the chest tube was removed on day 3 or 4. The posterior group had no major complications or respiratory problems; 2 patients in the anterior-plus-posterior group developed lung atelectasis with fever.",
+    ],
+    "recovery_zh": [
+        "術後依培養結果與感染科建議使用抗生素。2017 年研究中，化膿性感染先以靜脈抗生素治療約 4 週，再改口服抗生素，總療程至少 3 個月。",
+        "下床活動時配戴背架至少 3 個月，術後 1、3、6 個月回診，之後每年追蹤。",
+        "術後 6 個月以電腦斷層檢查融合情形。",
+    ],
+    "recovery_en": [
+        "Antibiotics are given after surgery according to culture results and the advice of infectious disease specialists. In the 2017 study, pyogenic infection was first treated with about 4 weeks of intravenous antibiotics, followed by oral antibiotics, for at least 3 months in total.",
+        "Patients wear a brace when walking for at least 3 months, and are followed up at 1, 3 and 6 months and then yearly.",
+        "Fusion is checked with CT 6 months after surgery.",
+    ],
+    "risks_zh": [
+        "後方路徑的操作空間較小，前方脊椎的視野不如前側手術清楚，操作時較需注意脊髓與胸膜。",
+        "後方手術無法放入前側支撐性大塊骨移植，嚴重骨質疏鬆者需由醫師評估固定範圍。",
+        "感染可能持續或復發，需要調整抗生素或再次手術。",
+    ],
+    "risks_en": [
+        "The working space of the posterior approaches is small, and the front of the spine is seen less clearly than with anterior surgery, so care is needed around the spinal cord and pleura.",
+        "A large anterior strut bone graft cannot be placed through the posterior approaches. In patients with severe osteoporosis, the surgeon assesses the extent of fixation.",
+        "Infection may persist or recur and may require a change of antibiotics or further surgery.",
+    ],
+    "warning_zh": "術後或追蹤期間若出現持續發燒、背痛明顯加劇、傷口紅腫滲液，或下肢無力加重等情形，必要的時候可以先到門診或急診。",
+    "warning_en": "If persistent fever, markedly worsening back pain, wound redness, swelling or discharge, or increasing leg weakness occurs after surgery or during follow-up, visit the outpatient clinic or emergency department if needed.",
+    "images": [
+        {
+            "src": "images/featured/thoracic-approach-diagram.jpg",
+            "caption_zh": "兩種後方手術路徑示意。（A、B）TTIDF：經椎間孔到達感染的椎間盤。（C、D）肋橫突切除術：切除肋骨頭與橫突後到達病灶，器械操作位置離硬膜囊較遠。圖片來源：Kao et al., Medicine, 2017（CC BY 4.0）。",
+            "caption_en": "The two posterior approaches. (A, B) TTIDF: the infected disc is reached through the neural foramen. (C, D) Costotransversectomy: the rib head and transverse process are removed to reach the lesion, so the instruments work farther from the dural sac. Image source: Kao et al., Medicine, 2017 (CC BY 4.0).",
+        },
+        {
+            "src": "images/featured/thoracic-costotransversectomy-case.jpg",
+            "caption_zh": "肋橫突切除術病例：胸椎第 6–7 節化膿性脊椎椎間盤炎。（A）術前 X 光顯示終板破壞與局部駝背；（B、C）磁振造影顯示椎旁膿瘍與椎體訊號變化；（D）肋橫突切除術併胸椎第 4–9 節後方固定；（E、F）術後 6 個月電腦斷層顯示骨皮質連續、骨小樑跨越病灶，已完全融合。圖片來源：Kao et al., Medicine, 2017（CC BY 4.0）。",
+            "caption_en": "Costotransversectomy case: pyogenic spondylodiscitis at T6–7. (A) Preoperative X-ray shows endplate destruction and local kyphosis. (B, C) MRI shows a paraspinal abscess and vertebral signal change. (D) Costotransversectomy with posterior fixation from T4 to T9. (E, F) CT at 6 months shows solid fusion with continuous cortex and trabeculae across the affected segments. Image source: Kao et al., Medicine, 2017 (CC BY 4.0).",
+        },
+        {
+            "src": "images/featured/thoracic-ttidf-case.jpg",
+            "caption_zh": "TTIDF 病例：胸椎第 9–10 節化膿性脊椎椎間盤炎。（G）術前 X 光顯示嚴重終板破壞與不穩定；（H、I）顯影磁振造影顯示椎間盤破壞，以及椎體與椎旁組織顯影增強；（J）TTIDF 併胸椎第 7–12 節後方固定；（K、L）術後 6 個月電腦斷層顯示明顯骨橋與完全融合。圖片來源：Kao et al., Medicine, 2017（CC BY 4.0）。",
+            "caption_en": "TTIDF case: pyogenic spondylodiscitis at T9–10. (G) Preoperative X-ray shows severe endplate destruction and instability. (H, I) Contrast MRI shows disc destruction and enhancement of the vertebral bodies and paravertebral tissue. (J) TTIDF with posterior fixation from T7 to T12. (K, L) CT at 6 months shows an obvious bony bridge and solid fusion. Image source: Kao et al., Medicine, 2017 (CC BY 4.0).",
+        },
+    ],
+    "refs_note_zh": "以下為本科發表的論文。",
+    "refs_note_en": "Papers published by our division.",
+    "refs_zh": [
+        "Kao FC, Thapa SB, Lu ML, 蔡宗廷（通訊作者）, Lai PL, Niu CC, Chen LH, Chen WJ. Costotransversectomy approach for treatment of thoracic spine infection. Formosan Journal of Musculoskeletal Disorders. 2014;5(2):59-67.",
+        "高福成（共同第一作者）、蔡宗廷（共同第一作者、通訊作者）, Niu CC, Lai PL, Chen LH, Chen WJ. One-stage posterior approaches for treatment of thoracic spinal infection: Transforaminal and costotransversectomy, compared with anterior approach with posterior instrumentation. Medicine. 2017;96(42):e8352.",
+    ],
+    "refs_en": [
+        "Kao FC, Thapa SB, Lu ML, Tsai TT (corresponding author), Lai PL, Niu CC, Chen LH, Chen WJ. Costotransversectomy approach for treatment of thoracic spine infection. Formosan Journal of Musculoskeletal Disorders. 2014;5(2):59-67.",
+        "Kao FC (co-first author), Tsai TT (co-first author, corresponding author), Niu CC, Lai PL, Chen LH, Chen WJ. One-stage posterior approaches for treatment of thoracic spinal infection: Transforaminal and costotransversectomy, compared with anterior approach with posterior instrumentation. Medicine. 2017;96(42):e8352.",
+    ],
+}
+
+
+def _thoracic_figure(img: dict, lang: str, p: str) -> str:
+    cap = img["caption_zh"] if lang == "zh" else img["caption_en"]
+    src = p + img["src"]
+    return f"""      <figure class="featured-figure">
+        <img src="{e(src)}" alt="{e(cap)}" loading="lazy">
+        <figcaption>{e(cap)}</figcaption>
+      </figure>"""
+
+
+def render_thoracic(lang: str) -> str:
+    zh = lang == "zh"
+    L = "zh" if zh else "en"
+    t = THORACIC
+    p = _prefix(lang, "featured/thoracic-interbody-debridement/")
+    h = lambda a, b: a if zh else b
+    lis = lambda key: "".join(f"<li>{e(x)}</li>" for x in t[key + "_" + L])
+    paras = "".join(f"<p>{e(x)}</p>" for x in t["overview_" + L])
+    stats = "".join(f'<div class="featured-stat"><strong>{e(v)}</strong><span>{e(l)}</span></div>' for v, l in t["stats_" + L])
+    figs = t["images"]
+    refs = "".join(f'        <li class="featured-pub"><div class="featured-pub-title">{e(r)}</div></li>\n' for r in t["refs_" + L])
+    return f"""
+  <section class="page-hero"><div class="wrap">
+    <p class="eyebrow">{h("特色手術", "Featured Procedures")}</p>
+    <h1>{h("胸椎椎體間清創減壓手術", "Thoracic Interbody Debridement and Decompression")}</h1>
+    <p>{e(t["lead_" + L])}</p>
+  </div></section>
+  <main id="content"><div class="wrap">
+    <section class="section">
+      <h2>{h("手術簡介", "Overview")}</h2>
+      <div class="featured-prose">{paras}</div>
+    </section>
+
+    <section class="section">
+      <div class="featured-gallery">
+{_thoracic_figure(figs[0], lang, p)}
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>{h("適用情況", "When Surgery May Be Needed")}</h2>
+      <ul class="feature-points">{lis("indications")}</ul>
+    </section>
+
+    <section class="section">
+      <h2>{h("手術方式", "How the Surgery Is Performed")}</h2>
+      <div class="featured-prose"><p>{e(t["common_" + L])}</p></div>
+      <h3>{e(t["costo_title_" + L])}</h3>
+      <ul class="feature-points">{lis("costo")}</ul>
+      <h3>{e(t["ttidf_title_" + L])}</h3>
+      <ul class="feature-points">{lis("ttidf")}</ul>
+    </section>
+
+    <section class="section">
+      <h2>{h("研究結果", "Study Results")}</h2>
+      <div class="featured-prose"><p>{e(t["results_intro_" + L])}</p></div>
+      <div class="featured-stats">{stats}</div>
+      <ul class="feature-points">{lis("results")}</ul>
+      <div class="featured-gallery">
+{_thoracic_figure(figs[1], lang, p)}
+{_thoracic_figure(figs[2], lang, p)}
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>{h("術後照護", "After Surgery")}</h2>
+      <ul class="feature-points">{lis("recovery")}</ul>
+    </section>
+
+    <section class="section">
+      <h2>{h("限制與風險", "Limitations and Risks")}</h2>
+      <ul class="feature-points">{lis("risks")}</ul>
+      <div class="featured-warning"><p>{e(t["warning_" + L])}</p></div>
+    </section>
+
+    <section class="section">
+      <h2>{h("參考文獻", "References")}</h2>
+      <div class="featured-prose"><p>{e(t["refs_note_" + L])}</p></div>
+      <ol class="featured-pubs">
+{refs}      </ol>
+    </section>
+  </div></main>
+"""
