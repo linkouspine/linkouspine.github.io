@@ -568,6 +568,13 @@ def overview_items(lang: str) -> list:
         if merged:
             image = merged["card_image"]
             alt_zh, alt_en = merged["card_alt_zh"], merged["card_alt_en"]
+        if slug == "minimally-invasive-fusion":
+            # Tim 2027-01-02: card shows the tubular retractor and MIS-TLIF postoperative X-rays.
+            image = "images/featured/mis-lumbar-card.jpg"
+            alt_zh = "微創腰椎脊椎融合手術：管狀撐開器與 MIS-TLIF 術後正面、側面 X 光"
+            alt_en = "Minimally invasive lumbar spinal fusion: tubular retractor and postoperative anteroposterior and lateral X-rays after MIS-TLIF"
+            sum_zh = "經小切口以管狀撐開器進行腰椎減壓與融合，並以經皮骨釘固定。"
+            sum_en = "Lumbar decompression and fusion through small incisions with a tubular retractor, fixed with percutaneous pedicle screws."
         items.append({
             "slug": slug,
             "title": unescape(title),
@@ -818,6 +825,8 @@ def render_legacy_detail(index: int, lang: str) -> str:
     cls = "section featured-legacy featured-legacy-single" if only_images else "section featured-legacy"
     if slug == "thoracic-interbody-debridement":
         return render_thoracic(lang)
+    if slug == "minimally-invasive-fusion":
+        return render_mis_lumbar(lang)
     merged_html = ""
     if slug in MERGED_PROCEDURES:
         merged_html = render_merged_sections(MERGED_PROCEDURES[slug], lang, _prefix(lang, f"featured/{slug}/"))
@@ -1069,6 +1078,264 @@ def render_thoracic(lang: str) -> str:
     <section class="section">
       <h2>{h("術後照護", "After Surgery")}</h2>
       <ul class="feature-points">{lis("recovery")}</ul>
+    </section>
+
+    <section class="section">
+      <h2>{h("限制與風險", "Limitations and Risks")}</h2>
+      <ul class="feature-points">{lis("risks")}</ul>
+      <div class="featured-warning"><p>{e(t["warning_" + L])}</p></div>
+    </section>
+
+    <section class="section">
+      <h2>{h("參考文獻", "References")}</h2>
+      <div class="featured-prose"><p>{e(t["refs_note_" + L])}</p></div>
+      <ol class="featured-pubs">
+{refs}      </ol>
+    </section>
+  </div></main>
+"""
+
+
+# Minimally invasive lumbar spinal fusion page, rewritten from division papers (Tim, 2027-01-02),
+# keeping the content 邱炳燁 contributed (MERGED_PROCEDURES["minimally-invasive-fusion"]).
+#   Hung SF, ..., Tsai TT, ..., Kao FC. Sci Rep. 2021;11:12783. (CC BY 4.0; figures 1 and 2 reused with credit)
+#   Lu ML, ..., Niu CC. Global Spine J. 2022;12(6):1192-1198. (CC BY-NC-ND 4.0; text only)
+# Operative photos and X-rays: division lecture 陳文鈐, 骨科北區月會, 2016-07-30, MIS TLIF.
+MIS_LUMBAR = {
+    "lead_zh": "經由小切口與管狀撐開器進行腰椎減壓與椎體間融合，並以經皮骨釘固定，減少背部肌肉的剝離。",
+    "lead_en": "Lumbar decompression and interbody fusion through small incisions with a tubular retractor, fixed with percutaneous pedicle screws, with less stripping of the back muscles.",
+    "overview_zh": [
+        "腰椎椎間盤突出、椎管狹窄或脊椎滑脫，若經保守治療後症狀仍明顯，可能需要手術。本科會先評估單純減壓是否足夠；需要增加脊椎穩定度時，會一併進行融合手術。",
+        "微創腰椎脊椎融合手術以較小的傷口處理退化性腰椎疾病，重點是最小化肌肉與韌帶組織的破壞。術式包括微創經椎間孔腰椎椎體間融合術（MIS-TLIF）與後外側融合術（PLF）；斜外側腰椎椎體間融合術（OLIF）則從腹部側邊進入，保留背部肌肉。",
+        "對於椎間盤突出、椎管狹窄或脊椎滑脫，適合者也可考慮人工椎間盤置換。",
+    ],
+    "overview_en": [
+        "If lumbar disc herniation, spinal stenosis or spondylolisthesis remains clearly symptomatic after conservative treatment, surgery may be needed. We first assess whether decompression alone is sufficient. Fusion is added when the spine needs additional stability.",
+        "Minimally invasive lumbar spinal fusion treats degenerative lumbar disease through smaller incisions, with the focus on minimizing damage to muscles and ligaments. Techniques include minimally invasive transforaminal lumbar interbody fusion (MIS-TLIF) and posterolateral fusion (PLF). Oblique lumbar interbody fusion (OLIF) approaches the disc from the side of the abdomen and leaves the back muscles intact.",
+        "For disc herniation, spinal stenosis or spondylolisthesis, artificial disc replacement is also an option for suitable patients.",
+    ],
+    "indications_zh": [
+        "退化性腰椎疾病，例如腰椎椎間盤突出、腰椎管狹窄或腰椎滑脫，經藥物、復健等保守治療一段時間後症狀仍明顯者。",
+        "出現下肢放射痛、麻木、無力，或因神經壓迫而行走距離受限者。",
+        "部分脊椎感染，經評估適合以微創方式處理者。",
+    ],
+    "indications_en": [
+        "Degenerative lumbar conditions, such as lumbar disc herniation, lumbar spinal stenosis or lumbar spondylolisthesis, with symptoms that remain significant after a period of conservative treatment such as medication and rehabilitation.",
+        "Radiating leg pain, numbness or weakness, or walking distance limited by nerve compression.",
+        "Selected spinal infections assessed as suitable for minimally invasive treatment.",
+    ],
+    "common_zh": "微創脊椎手術以較小的傷口處理退化性腰椎疾病，重點是最小化肌肉與韌帶組織的破壞。手術時經由小切口置入管狀撐開器，在顯微鏡或放大設備輔助下，清除壓迫神經的椎間盤或骨刺；若需要融合，可經由相同路徑植入椎體間支架並以骨釘固定。傷口大小：每個小切口約 2.5–4 公分；手術時間約 1.5–2 小時，實際情況依手術節段數與術式而定。可依病情選擇單純減壓或融合固定。",
+    "common_en": "Minimally invasive spine surgery treats degenerative lumbar disease through smaller incisions, with the focus on minimizing damage to muscles and ligaments. A tubular retractor is placed through a small incision, and the disc or bone spurs compressing the nerves are removed with the help of a microscope or magnification. If fusion is needed, an interbody cage can be inserted through the same route and secured with pedicle screws. Incision size: about 2.5–4 cm for each small incision. The operation takes about 1.5–2 hours, depending on the number of levels and the technique. Decompression alone or fusion with fixation can be chosen according to the condition.",
+    "mistlif_title_zh": "微創經椎間孔腰椎椎體間融合術（MIS-TLIF）",
+    "mistlif_title_en": "Minimally invasive transforaminal lumbar interbody fusion (MIS-TLIF)",
+    "mistlif_zh": [
+        "病人俯臥，以 X 光定位手術節段後，從症狀側以單側旁正中（Wiltse）路徑進入。",
+        "以可擴張的管狀撐開器撐開皮膚、軟組織與背部肌肉，露出小面關節。",
+        "切除部分椎板與小面關節，直接減壓神經根；取下的骨頭保留作為自體骨移植。",
+        "處理終板後，植入填有自體骨與去礦化骨基質的椎體間融合器。整個過程在手術顯微鏡下進行。",
+        "完成後，兩側以經皮骨釘固定。",
+    ],
+    "mistlif_en": [
+        "The patient lies face down. After the level is located with X-ray, a unilateral paramedian (Wiltse) approach is made on the symptomatic side.",
+        "Expandable tubular retractors hold back the skin, soft tissue and back muscles to expose the facet joint.",
+        "Part of the lamina and the facet joint are removed to decompress the nerve roots directly. The removed bone is kept as autograft.",
+        "After the endplates are prepared, an interbody cage filled with autograft and demineralized bone matrix is inserted. The whole procedure is done under a surgical microscope.",
+        "Bilateral percutaneous pedicle screws are then placed for fixation.",
+    ],
+    "olif_title_zh": "斜外側腰椎椎體間融合術（OLIF）",
+    "olif_title_en": "Oblique lumbar interbody fusion (OLIF)",
+    "olif_zh": [
+        "病人側躺，左側朝上，在腹部側邊做一個約 4–6 公分的切口。",
+        "經腹膜後腔，從大血管與腰大肌之間的斜向通道到達椎間盤，不需剝離背部肌肉。",
+        "切除椎間盤並處理終板後，植入填有異體骨的椎體間融合器。椎間高度恢復、神經孔擴大，達到間接減壓。",
+        "再以側方皮質骨釘固定。",
+    ],
+    "olif_en": [
+        "The patient lies on the side with the left side up, and an incision of about 4–6 cm is made on the side of the abdomen.",
+        "Through the retroperitoneal space, the disc is reached by the oblique corridor between the major blood vessels and the psoas muscle, without stripping the back muscles.",
+        "After discectomy and endplate preparation, an interbody cage filled with allograft bone is inserted. Restoring disc height and enlarging the neural foramen achieves indirect decompression.",
+        "Lateral cortical screw fixation is then applied.",
+    ],
+    "results_intro_zh": "本科 2021 年的研究比較單節退化性腰椎病變接受 MIS-TLIF（41 人）與 OLIF（21 人）的結果，追蹤至少 2 年。",
+    "results_intro_en": "A 2021 study from our division compared single-level degenerative lumbar disease treated with MIS-TLIF (41 patients) and OLIF (21 patients), with at least 2 years of follow-up.",
+    "stats_zh": [
+        ("167.32 ml", "MIS-TLIF 平均出血量"),
+        ("90.48 ml", "OLIF 平均出血量"),
+        ("36／41", "MIS-TLIF 術後 24 個月完全融合"),
+        ("19／21", "OLIF 術後 24 個月完全融合"),
+    ],
+    "stats_en": [
+        ("167.32 ml", "Mean blood loss, MIS-TLIF"),
+        ("90.48 ml", "Mean blood loss, OLIF"),
+        ("36/41", "MIS-TLIF solid fusion at 24 months"),
+        ("19/21", "OLIF solid fusion at 24 months"),
+    ],
+    "results_zh": [
+        "MIS-TLIF 平均手術時間 136.38 分鐘、出血量 167.32 ml、住院 6.39 天；OLIF 分別為 93.95 分鐘、90.48 ml、4.05 天，OLIF 的手術時間、出血量與住院天數都較少。",
+        "兩組術後腿痛都明顯改善：術後腿痛 VAS 由術前 6.32 降至 0.85（MIS-TLIF），由 6.00 降至 0.75（OLIF）。術後 6 個月，MIS-TLIF 的 ODI 由 69.71 降至 48.2，OLIF 由 66.35 降至 33.05；OLIF 的背痛與 ODI 改善較多。",
+        "術後 24 個月，MIS-TLIF 有 36／41 人、OLIF 有 19／21 人完全融合。MIS-TLIF 有 11／41 人、OLIF 有 5／21 人出現融合器下沉或骨釘周圍透亮。",
+        "MIS-TLIF 術後節段前凸角由 17.12° 降至 12.71°；OLIF 由 14.75° 增至 18.40°，OLIF 恢復腰椎前凸較好。",
+        "併發症：3 位 MIS-TLIF 病人術後及術後 6 個月有下肢疼痛；8 位 OLIF 病人術後第一個月出現同側大腿無力或麻木，其中 2 位在術後 6 個月仍有麻木。兩組都沒有動脈損傷或硬膜撕裂。",
+        "本科 2022 年的研究比較微創與傳統開放腰椎融合手術，術後 1 年微創組 25 人、開放組 21 人完成追蹤。兩組功能分數都明顯改善，但兩組之間的臨床結果與背部肌肉表現沒有顯著差異；術後 12 個月，兩組背部肌肉表現都比術前差。",
+    ],
+    "results_en": [
+        "MIS-TLIF had a mean operating time of 136.38 minutes, blood loss of 167.32 ml and hospital stay of 6.39 days; for OLIF the figures were 93.95 minutes, 90.48 ml and 4.05 days. Operating time, blood loss and hospital stay were all lower with OLIF.",
+        "Leg pain improved markedly in both groups: postoperative leg pain VAS fell from 6.32 to 0.85 (MIS-TLIF) and from 6.00 to 0.75 (OLIF). At 6 months, ODI fell from 69.71 to 48.2 after MIS-TLIF and from 66.35 to 33.05 after OLIF; back pain and ODI improved more after OLIF.",
+        "At 24 months, 36 of 41 MIS-TLIF patients and 19 of 21 OLIF patients had solid fusion. Cage subsidence or a screw halo sign was seen in 11 of 41 MIS-TLIF patients and 5 of 21 OLIF patients.",
+        "Segmental lordosis after MIS-TLIF decreased from 17.12° to 12.71°, while after OLIF it increased from 14.75° to 18.40°; OLIF restored lumbar lordosis better.",
+        "Complications: 3 MIS-TLIF patients had lower limb pain after surgery and at 6 months. 8 OLIF patients had weakness or numbness of the thigh on the operated side in the first month, and 2 of them still had numbness at 6 months. Neither group had arterial injury or dural tear.",
+        "A 2022 study from our division compared minimally invasive and conventional open lumbar fusion. At 1 year, 25 patients in the minimally invasive group and 21 in the open group completed follow-up. Functional scores improved significantly in both groups, but clinical outcomes and back muscle performance did not differ significantly between the groups. At 12 months, back muscle performance was poorer than before surgery in both groups.",
+    ],
+    "recovery_zh": [
+        "傷口較小，對背部肌肉的剝離較少，有助於術後恢復。",
+        "術後 24 小時內即可移除所有管路、下床活動並進行肌力訓練；術後 1–2 天即可出院。",
+        "本科研究中，病人術後穿著背架 3 個月，並定期回診追蹤融合情形。",
+    ],
+    "recovery_en": [
+        "Smaller incisions and less stripping of the back muscles help recovery after surgery.",
+        "Within 24 hours after surgery, all tubes and drains can be removed and patients can get out of bed and begin strength training. Patients can go home 1–2 days after surgery.",
+        "In our division's studies, patients wore a brace for 3 months after surgery and returned regularly for follow-up of fusion.",
+    ],
+    "risks_zh": [
+        "一般脊椎手術相關風險，包括傷口癒合不良、出血、感染、神經刺激或損傷。",
+        "若有進行融合，可能發生骨融合不完全或內固定鬆動；症狀也可能因鄰近節段退化而再次出現。軟組織破壞小，可減少未來鄰近節病變（adjacent segment disease）之機會。",
+        "MIS-TLIF 術後節段前凸可能減少；OLIF 可能出現同側大腿暫時性無力或麻木。",
+    ],
+    "risks_en": [
+        "General risks of spine surgery, including poor wound healing, bleeding, infection, and nerve irritation or injury.",
+        "If fusion is performed, incomplete bone fusion or loosening of the implants may occur. Symptoms may also return because of degeneration at adjacent levels. Less soft-tissue damage can reduce the chance of future adjacent segment disease.",
+        "Segmental lordosis may decrease after MIS-TLIF. OLIF may cause temporary weakness or numbness of the thigh on the operated side.",
+    ],
+    "warning_zh": "若術後出現發燒、傷口紅腫滲液、下肢無力或麻木加重、大小便功能異常，必要的時候可以先到門診或急診。",
+    "warning_en": "If fever, wound redness, swelling or discharge, increasing leg weakness or numbness, or bladder or bowel problems occur after surgery, visit the outpatient clinic or emergency department if needed.",
+    "images_top": [
+        {
+            "src": "images/featured/mis-lumbar-incisions.jpg",
+            "caption_zh": "微創腰椎融合手術的兩個小切口，每個約 3–4 公分。",
+            "caption_en": "The two small incisions of minimally invasive lumbar fusion, each about 3–4 cm.",
+        },
+        {
+            "src": "images/featured/mis-lumbar-tubular-retractor.jpg",
+            "caption_zh": "經小切口置入管狀撐開器，撐開肌肉後進行減壓與融合。",
+            "caption_en": "A tubular retractor placed through a small incision holds the muscles apart for decompression and fusion.",
+        },
+    ],
+    "images_case": [
+        {
+            "src": "images/featured/mis-lumbar-mistlif-xray-case.jpg",
+            "caption_zh": "MIS-TLIF 病例：左為術前正面 X 光；中、右為術後正面與側面 X 光，可見椎體間融合器與經皮骨釘固定。",
+            "caption_en": "MIS-TLIF case: preoperative anteroposterior X-ray (left) and postoperative anteroposterior and lateral X-rays (middle and right), showing the interbody cage and percutaneous pedicle screw fixation.",
+        },
+        {
+            "src": "images/featured/mis-lumbar-closed-incisions.jpg",
+            "caption_zh": "MIS-TLIF 縫合後的小切口。",
+            "caption_en": "The small incisions of MIS-TLIF after closure.",
+        },
+        {
+            "src": "images/featured/mis-lumbar-sr2021-mistlif-case.jpg",
+            "caption_zh": "MIS-TLIF 病例：L4–5 退化性滑脫併椎管狹窄。（A、B）術前 X 光；（C）術前磁振造影；（D、E）術後側面與正面 X 光；（F、G）最後追蹤時的融合器下沉（黑箭頭）與骨釘周圍透亮（白箭頭）。圖片來源：Hung et al., Scientific Reports, 2021（CC BY 4.0）。",
+            "caption_en": "MIS-TLIF case: degenerative spondylolisthesis with spinal stenosis at L4–5. (A, B) Preoperative X-rays. (C) Preoperative MRI. (D, E) Postoperative lateral and anteroposterior X-rays. (F, G) Cage subsidence (black arrows) and screw halo sign (white arrows) at the last follow-up. Image source: Hung et al., Scientific Reports, 2021 (CC BY 4.0).",
+        },
+        {
+            "src": "images/featured/mis-lumbar-sr2021-olif-case.jpg",
+            "caption_zh": "OLIF 病例：L4–5 退化性滑脫併椎管狹窄。（A、B）術前 X 光；（C）術前磁振造影；（D、E）術後 X 光，可見側方骨釘固定；（F、G）最後追蹤 X 光。圖片來源：Hung et al., Scientific Reports, 2021（CC BY 4.0）。",
+            "caption_en": "OLIF case: degenerative spondylolisthesis with spinal stenosis at L4–5. (A, B) Preoperative X-rays. (C) Preoperative MRI. (D, E) Postoperative X-rays showing lateral screw fixation. (F, G) X-rays at the last follow-up. Image source: Hung et al., Scientific Reports, 2021 (CC BY 4.0).",
+        },
+    ],
+    "images_chiu": [
+        {
+            "src": "images/featured/mis-tlif-preop.jpg",
+            "caption_zh": "L4–5 退化性腰椎滑脫接受微創經椎間孔腰椎融合術（MIS-TLIF），術前腰椎正面及側面 X 光。",
+            "caption_en": "L4–5 degenerative spondylolisthesis treated with minimally invasive transforaminal lumbar interbody fusion (MIS-TLIF): preoperative anteroposterior and lateral lumbar X-rays.",
+        },
+        {
+            "src": "images/featured/mis-tlif-postop.jpg",
+            "caption_zh": "L4–5 退化性腰椎滑脫接受微創經椎間孔腰椎融合術（MIS-TLIF），術後腰椎正面及側面 X 光對照，展示滑脫復位、椎間高度重建與微創骨釘及融合器穩定固定。",
+            "caption_en": "L4–5 degenerative spondylolisthesis treated with MIS-TLIF: postoperative anteroposterior and lateral lumbar X-rays showing reduction of the slip, restored disc height, and stable fixation with minimally invasive screws and an interbody cage.",
+        },
+    ],
+    "images_scar": [
+        {
+            "src": "images/featured/mis-lumbar-scars.jpg",
+            "caption_zh": "MIS-TLIF 術後傷口癒合後，背部兩側各留下小疤痕。",
+            "caption_en": "After MIS-TLIF, a small scar remains on each side of the back once the wounds have healed.",
+        },
+    ],
+    "refs_note_zh": "以下為本科發表的論文。",
+    "refs_note_en": "Papers published by our division.",
+    "refs_zh": [
+        "Hung SF（第一作者）、廖仁宗、蔡宗廷、李昀達、邱炳燁、謝明凱、高福成（通訊作者）. Comparison of outcomes between indirect decompression of oblique lumbar interbody fusion and MIS-TLIF in one single-level lumbar spondylosis. Scientific Reports. 2021;11:12783.",
+        "Lu ML（第一作者）、鄭智修、陳文鈐、傅千育、牛自健（通訊作者）. Comparisons of Lumbar Muscle Performance Between Minimally-Invasive and Open Lumbar Fusion Surgery at 1-Year Follow-Up. Global Spine Journal. 2022;12(6):1192-1198.",
+    ],
+    "refs_en": [
+        "Hung SF (first author), Liao JC, Tsai TT, Li YD, Chiu PY, Hsieh MK, Kao FC (corresponding author). Comparison of outcomes between indirect decompression of oblique lumbar interbody fusion and MIS-TLIF in one single-level lumbar spondylosis. Scientific Reports. 2021;11:12783.",
+        "Lu ML (first author), Cheng CH, Chen WC, Fu CJ, Niu CC (corresponding author). Comparisons of Lumbar Muscle Performance Between Minimally-Invasive and Open Lumbar Fusion Surgery at 1-Year Follow-Up. Global Spine Journal. 2022;12(6):1192-1198.",
+    ],
+}
+
+
+def render_mis_lumbar(lang: str) -> str:
+    zh = lang == "zh"
+    L = "zh" if zh else "en"
+    t = MIS_LUMBAR
+    p = _prefix(lang, "featured/minimally-invasive-fusion/")
+    h = lambda a, b: a if zh else b
+    lis = lambda key: "".join(f"<li>{e(x)}</li>" for x in t[key + "_" + L])
+    paras = "".join(f"<p>{e(x)}</p>" for x in t["overview_" + L])
+    stats = "".join(f'<div class="featured-stat"><strong>{e(v)}</strong><span>{e(l)}</span></div>' for v, l in t["stats_" + L])
+    gal = lambda key: "\n".join(_thoracic_figure(img, lang, p) for img in t[key])
+    refs = "".join(f'        <li class="featured-pub"><div class="featured-pub-title">{e(r)}</div></li>\n' for r in t["refs_" + L])
+    return f"""
+  <section class="page-hero"><div class="wrap">
+    <p class="eyebrow">{h("特色手術", "Featured Procedures")}</p>
+    <h1>{h("微創腰椎脊椎融合手術", "Minimally Invasive Lumbar Spinal Fusion")}</h1>
+    <p>{e(t["lead_" + L])}</p>
+  </div></section>
+  <main id="content"><div class="wrap">
+    <section class="section">
+      <h2>{h("手術簡介", "Overview")}</h2>
+      <div class="featured-prose">{paras}</div>
+    </section>
+
+    <section class="section">
+      <div class="featured-gallery">
+{gal("images_top")}
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>{h("適用情況", "When Surgery May Be Needed")}</h2>
+      <ul class="feature-points">{lis("indications")}</ul>
+    </section>
+
+    <section class="section">
+      <h2>{h("手術方式", "How the Surgery Is Performed")}</h2>
+      <div class="featured-prose"><p>{e(t["common_" + L])}</p></div>
+      <h3>{e(t["mistlif_title_" + L])}</h3>
+      <ul class="feature-points">{lis("mistlif")}</ul>
+      <h3>{e(t["olif_title_" + L])}</h3>
+      <ul class="feature-points">{lis("olif")}</ul>
+      <div class="featured-gallery">
+{gal("images_case")}
+      </div>
+      <div class="featured-gallery">
+{gal("images_chiu")}
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>{h("研究結果", "Study Results")}</h2>
+      <div class="featured-prose"><p>{e(t["results_intro_" + L])}</p></div>
+      <div class="featured-stats">{stats}</div>
+      <ul class="feature-points">{lis("results")}</ul>
+    </section>
+
+    <section class="section">
+      <h2>{h("術後照護", "After Surgery")}</h2>
+      <ul class="feature-points">{lis("recovery")}</ul>
+      <div class="featured-gallery">
+{gal("images_scar")}
+      </div>
     </section>
 
     <section class="section">

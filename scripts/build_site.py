@@ -890,7 +890,7 @@ def procedures(lang: str) -> str:
         return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">特色手術</p><h1>依病情選擇治療方式</h1><p>本科會向病人及家人說明治療目的、風險與其他選擇，並共同決定治療方式。</p></div></section>
   <main id="content"><div class="wrap">
-    <section class="section"><h2>脊椎微創融合手術</h2>
+    <section class="section"><h2>微創腰椎脊椎融合手術</h2>
       {feature_grid("zh", MIS_FEATURES, p)}
       <ul class="feature-points">
         <li>對於椎間盤突出、椎管狹窄或脊椎滑脫，本科會先評估單純減壓是否足夠。</li>
@@ -939,7 +939,7 @@ def procedures(lang: str) -> str:
     return f"""
   <section class="page-hero"><div class="wrap"><p class="eyebrow">Signature surgeries</p><h1>Treatment chosen for the condition</h1><p>We explain the purpose and risks of treatment, as well as the alternatives, and decide on a course of treatment with patients and their families.</p></div></section>
   <main id="content"><div class="wrap">
-    <section class="section"><h2>Minimally invasive spinal fusion</h2>
+    <section class="section"><h2>Minimally Invasive Lumbar Spinal Fusion</h2>
       {feature_grid("en", MIS_FEATURES, p)}
       <ul class="feature-points">
         <li>For disc herniation, spinal stenosis or spondylolisthesis, the division first assesses whether decompression alone is sufficient.</li>
