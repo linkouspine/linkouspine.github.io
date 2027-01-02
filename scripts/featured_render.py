@@ -200,6 +200,344 @@ LEGACY_PROCEDURES = [
 ]
 
 
+# Physician-confirmed submissions merged into existing legacy pages
+# (same procedure -> one page). Text is verbatim from the confirmed Word files;
+# English is a faithful translation. No performing physician is named.
+MERGED_PROCEDURES = {
+    "cervical-surgery": {
+        "source": "邱炳燁_特色手術1_醫師已確認.docx (2027-01-02)",
+        "title_zh": "頸椎減壓椎板開窗成形術",
+        "title_en": "Cervical Decompressive Laminoplasty",
+        "summary_zh": "用於多節段頸椎脊髓病變，以保留頸椎活動度的後路減壓方式處理。",
+        "summary_en": "For multilevel cervical myelopathy, treated with posterior decompression that preserves neck motion.",
+        "card_image": "images/featured/cervical-laminoplasty-case.jpg",
+        "card_alt_zh": "椎板成形術病例：術前矢狀 T2 磁振造影、術後側位 X 光與術後軸位電腦斷層",
+        "card_alt_en": "Laminoplasty case: preoperative sagittal T2 MRI, postoperative lateral X-ray and postoperative axial CT",
+        "indications_zh": [
+            "多節段頸椎脊髓病變，出現手部動作變笨拙、走路不穩、手腳麻木等症狀，經醫師評估需要後路減壓者。",
+            "頸椎仍維持前凸排列，適合從後方擴大椎管者。",
+            "沒有明顯的節段不穩定或嚴重頸部疼痛者。",
+            "頸椎後縱韌帶鈣化與脊髓病變（OPLL with myelopathy）。",
+        ],
+        "indications_en": [
+            "Multilevel cervical myelopathy with symptoms such as clumsy hand movements, unsteady walking, or numbness in the hands and feet, when posterior decompression is recommended after evaluation.",
+            "The cervical spine still maintains its lordosis, so the spinal canal can be enlarged from the back.",
+            "No obvious segmental instability or severe neck pain.",
+            "Ossification of the posterior longitudinal ligament with myelopathy (OPLL with myelopathy).",
+        ],
+        "procedure_intro_zh": "",
+        "procedure_intro_en": "",
+        "procedure_zh": [
+            "頸椎減壓椎板開窗成形術是從頸部後方進行的減壓手術，主要用於多節段頸椎脊髓病變。",
+            "手術時將椎板一側切開作為「開門側」，另一側保留作為「鉸鏈側」，再把椎板像開門一樣撐開，擴大椎管空間，讓受到壓迫的脊髓獲得減壓。",
+            "開門側會以迷你骨板固定，維持撐開後的椎管空間。",
+            "這項手術不需要融合，目標是解除脊髓壓迫。",
+            "後方傷口長度約 10 公分；手術時間平均約 70 分鐘，實際情況依減壓節段數與個人病情而定。",
+        ],
+        "procedure_en": [
+            "Cervical decompressive laminoplasty is a decompression operation performed from the back of the neck, mainly for multilevel cervical myelopathy.",
+            "One side of the lamina is cut to form the \u201copen side,\u201d while the other side is kept as the \u201chinge side.\u201d The lamina is then opened like a door to enlarge the spinal canal and relieve pressure on the compressed spinal cord.",
+            "The open side is fixed with miniplates to keep the enlarged spinal canal open.",
+            "No fusion is needed; the goal is to relieve compression of the spinal cord.",
+            "The incision at the back of the neck is about 10 cm long. The operation takes about 70 minutes on average, depending on the number of levels decompressed and each patient's condition.",
+        ],
+        "advantages_zh": [
+            "從後方擴大椎管，可同時處理多節段的脊髓壓迫。",
+            "不需融合，可保留頸椎活動度。",
+            "不需處理椎體前方的構造，避免前路手術相關的吞嚥不適等問題。",
+        ],
+        "advantages_en": [
+            "Enlarging the spinal canal from the back treats spinal cord compression at several levels at the same time.",
+            "No fusion is needed, so neck motion is preserved.",
+            "The structures in front of the vertebral bodies are not approached, avoiding problems of anterior surgery such as swallowing discomfort.",
+        ],
+        "recovery_zh": [
+            "住院天數：約 4–7 天。",
+            "下床時間：術後 24 小時內即可下床，並可同步進行肌力訓練。",
+            "頸圈：使用軟式頸圈約 2 週。",
+            "回到工作：約 4–6 週後可逐步回到工作，實際時間依工作性質與恢復狀況而定。",
+            "術後會安排門診追蹤，並依恢復情況進行頸部活動與復健指導。",
+        ],
+        "recovery_en": [
+            "Hospital stay: about 4–7 days.",
+            "Getting out of bed: within 24 hours after surgery, together with strength training.",
+            "Collar: a soft cervical collar for about 2 weeks.",
+            "Return to work: gradually after about 4–6 weeks, depending on the type of work and recovery.",
+            "Clinic follow-up is arranged after surgery, with guidance on neck movement and rehabilitation according to recovery.",
+        ],
+        "risks_zh": [
+            "一般脊椎手術相關風險，包括傷口癒合不良、出血、感染、神經刺激或損傷。",
+            "術後可能出現頸部後方痠痛或頸部活動度減少；少數病人可能出現肩膀抬舉無力（C5 神經麻痺），多數會隨時間逐漸改善。",
+        ],
+        "risks_en": [
+            "General risks of spine surgery, including poor wound healing, bleeding, infection, and nerve irritation or injury.",
+            "Aching at the back of the neck or reduced neck motion may occur after surgery. A few patients may have weakness lifting the shoulder (C5 nerve palsy), which usually improves over time.",
+        ],
+        "warning_zh": "若術後出現發燒、傷口紅腫滲液、手腳無力或麻木加重，請儘早回門診或至急診評估。",
+        "warning_en": "If fever, wound redness, swelling or discharge, or increasing weakness or numbness in the arms or legs occurs after surgery, please return to the clinic or go to the emergency department as soon as possible.",
+        "images": [
+            {
+                "src": "images/featured/cervical-laminoplasty-case.jpg",
+                "caption_zh": "椎板成形術病例：術前矢狀 T2 磁振造影、術後側位 X 光與術後軸位電腦斷層。",
+                "caption_en": "Laminoplasty case: preoperative sagittal T2 MRI, postoperative lateral X-ray and postoperative axial CT.",
+            },
+        ],
+        "pmids": ["39894267"],
+    },
+    "minimally-invasive-fusion": {
+        "source": "邱炳燁_特色手術2_醫師已確認.docx (2027-01-02)",
+        "title_zh": "微創脊椎手術",
+        "title_en": "Minimally Invasive Spine Surgery",
+        "summary_zh": "以較小傷口處理退化性腰椎疾病，並應用於部分脊椎感染的治療。",
+        "summary_en": "Smaller incisions for degenerative lumbar disease, also used to treat selected spinal infections.",
+        "card_image": "images/featured/mis-tlif-postop.jpg",
+        "card_alt_zh": "L4–5 微創經椎間孔腰椎融合術（MIS-TLIF）術後腰椎正面及側面 X 光",
+        "card_alt_en": "Postoperative anteroposterior and lateral lumbar X-rays after L4–5 MIS-TLIF",
+        "indications_zh": [
+            "退化性腰椎疾病，例如腰椎椎間盤突出、腰椎管狹窄或腰椎滑脫，經藥物、復健等保守治療一段時間後症狀仍明顯者。",
+            "出現下肢放射痛、麻木、無力，或因神經壓迫而行走距離受限者。",
+            "部分脊椎感染，經評估適合以微創方式處理者。",
+        ],
+        "indications_en": [
+            "Degenerative lumbar conditions, such as lumbar disc herniation, lumbar spinal stenosis or lumbar spondylolisthesis, with symptoms that remain significant after a period of conservative treatment such as medication and rehabilitation.",
+            "Radiating leg pain, numbness or weakness, or walking distance limited by nerve compression.",
+            "Selected spinal infections assessed as suitable for minimally invasive treatment.",
+        ],
+        "procedure_intro_zh": "",
+        "procedure_intro_en": "",
+        "procedure_zh": [
+            "微創脊椎手術以較小的傷口處理退化性腰椎疾病，重點是最小化肌肉與韌帶組織的破壞。",
+            "手術時經由小切口置入管狀撐開器，在顯微鏡或放大設備輔助下，清除壓迫神經的椎間盤或骨刺；若需要融合，可經由相同路徑植入椎體間支架並以骨釘固定。",
+            "傷口大小：每個小切口約 2.5–4 公分；手術時間約 1.5–2 小時，實際情況依手術節段數與術式而定。",
+        ],
+        "procedure_en": [
+            "Minimally invasive spine surgery treats degenerative lumbar disease through smaller incisions, with the focus on minimizing damage to muscles and ligaments.",
+            "A tubular retractor is placed through a small incision, and the disc or bone spurs compressing the nerves are removed with the help of a microscope or magnification. If fusion is needed, an interbody cage can be inserted through the same route and secured with pedicle screws.",
+            "Incision size: about 2.5–4 cm for each small incision. The operation takes about 1.5–2 hours, depending on the number of levels and the technique.",
+        ],
+        "advantages_zh": [
+            "傷口較小。",
+            "對背部肌肉的剝離較少，有助於術後恢復。",
+            "可依病情選擇單純減壓或融合固定。",
+            "軟組織破壞小，可減少未來鄰近節病變（adjacent segment disease）之機會。",
+        ],
+        "advantages_en": [
+            "Smaller incisions.",
+            "Less stripping of the back muscles, which helps recovery after surgery.",
+            "Decompression alone or fusion with fixation can be chosen according to the condition.",
+            "Less soft-tissue damage can reduce the chance of future adjacent segment disease.",
+        ],
+        "recovery_zh": [
+            "術後 24 小時內即可移除所有管路、下床活動並進行肌力訓練；術後 1–2 天即可出院。",
+        ],
+        "recovery_en": [
+            "Within 24 hours after surgery, all tubes and drains can be removed and patients can get out of bed and begin strength training. Patients can go home 1–2 days after surgery.",
+        ],
+        "risks_zh": [
+            "一般脊椎手術相關風險，包括傷口癒合不良、出血、感染、神經刺激或損傷。",
+            "若有進行融合，可能發生骨融合不完全或內固定鬆動；症狀也可能因鄰近節段退化而再次出現。",
+        ],
+        "risks_en": [
+            "General risks of spine surgery, including poor wound healing, bleeding, infection, and nerve irritation or injury.",
+            "If fusion is performed, incomplete bone fusion or loosening of the implants may occur. Symptoms may also return because of degeneration at adjacent levels.",
+        ],
+        "warning_zh": "若術後出現發燒、傷口紅腫滲液、下肢無力或麻木加重、大小便功能異常，請儘早回門診或至急診評估。",
+        "warning_en": "If fever, wound redness, swelling or discharge, increasing leg weakness or numbness, or bladder or bowel problems occur after surgery, please return to the clinic or go to the emergency department as soon as possible.",
+        "images": [
+            {
+                "src": "images/featured/mis-tlif-preop.jpg",
+                "caption_zh": "L4–5 退化性腰椎滑脫接受微創經椎間孔腰椎融合術（MIS-TLIF），術前腰椎正面及側面 X 光。",
+                "caption_en": "L4–5 degenerative spondylolisthesis treated with minimally invasive transforaminal lumbar interbody fusion (MIS-TLIF): preoperative anteroposterior and lateral lumbar X-rays.",
+            },
+            {
+                "src": "images/featured/mis-tlif-postop.jpg",
+                "caption_zh": "L4–5 退化性腰椎滑脫接受微創經椎間孔腰椎融合術（MIS-TLIF），術後腰椎正面及側面 X 光對照，展示滑脫復位、椎間高度重建與微創骨釘及融合器穩定固定。",
+                "caption_en": "L4–5 degenerative spondylolisthesis treated with MIS-TLIF: postoperative anteroposterior and lateral lumbar X-rays showing reduction of the slip, restored disc height, and stable fixation with minimally invasive screws and an interbody cage.",
+            },
+        ],
+        "pmids": ["40730877"],
+    },
+    "scoliosis-kyphosis-correction": {
+        "source": "邱炳燁_特色手術3_醫師已確認.docx (2027-01-02)",
+        "title_zh": "成人脊椎畸形矯正",
+        "title_en": "Adult Spinal Deformity Correction",
+        "summary_zh": "針對退化性側彎、駝背與矢狀面失衡，進行矯正手術。",
+        "summary_en": "Corrective surgery for degenerative scoliosis, kyphosis and sagittal imbalance.",
+        "card_image": "images/featured/asd-stage2-postop.jpg",
+        "card_alt_zh": "成人脊椎畸形第二階段後位矯正術後全脊椎前後位與側位 X 光",
+        "card_alt_en": "Anteroposterior and lateral whole-spine X-rays after second-stage posterior correction for adult spinal deformity",
+        "indications_zh": [
+            "成人退化性脊椎側彎，伴隨明顯下背痛或下肢神經壓迫症狀，經保守治療效果不佳者。",
+            "駝背變形，導致站立或行走時身體前傾、容易疲勞者。",
+            "矢狀面失衡，需要長時間出力才能維持直立姿勢，影響日常生活者。",
+            "是否手術會依畸形程度、症狀、神經壓迫情形、骨質與全身健康狀況，由醫師與病人共同討論決定。",
+        ],
+        "indications_en": [
+            "Adult degenerative scoliosis with significant low back pain or leg nerve-compression symptoms that respond poorly to conservative treatment.",
+            "Kyphotic deformity that makes the body lean forward when standing or walking and causes easy fatigue.",
+            "Sagittal imbalance that requires constant effort to stay upright and affects daily life.",
+            "Whether to operate is decided together by the physician and the patient, based on the severity of the deformity, symptoms, nerve compression, bone quality and general health.",
+        ],
+        "procedure_intro_zh": "依畸形嚴重程度與脊椎柔軟度，手術主要分為以下兩種方式：",
+        "procedure_intro_en": "Depending on the severity of the deformity and the flexibility of the spine, surgery mainly takes one of two forms:",
+        "procedure_zh": [
+            "階段性前位加後位手術：第一階段採側位斜前腰椎融合手術（OLIF），前側傷口約 4 公分，手術時間約 1 小時，術後當日即可下床活動；第二階段進行後位矯正與固定（視情況搭配截骨矯正），後方正中傷口依矯正範圍約 20–40 公分，手術時間約 2.5 小時，術後 24 小時內即可下床活動。",
+            "單一階段後位手術：全程由後方進行減壓、固定與矯正（視情況搭配截骨矯正），後方正中傷口依矯正範圍約 20–40 公分，手術時間約 3 小時，術後約 24–36 小時可下床活動。",
+        ],
+        "procedure_en": [
+            "Staged anterior and posterior surgery: the first stage is oblique lateral lumbar interbody fusion (OLIF) through an incision of about 4 cm on the front side, taking about 1 hour, and patients can get out of bed on the day of surgery. The second stage is posterior correction and fixation (with corrective osteotomy when needed) through a midline incision on the back of about 20–40 cm, depending on the extent of correction, taking about 2.5 hours; patients can get out of bed within 24 hours after surgery.",
+            "Single-stage posterior surgery: decompression, fixation and correction are all performed from the back (with corrective osteotomy when needed) through a midline incision on the back of about 20–40 cm, depending on the extent of correction, taking about 3 hours; patients can get out of bed about 24–36 hours after surgery.",
+        ],
+        "advantages_zh": [
+            "改善脊椎側彎與駝背排列，讓身體重心回到較平衡的位置。",
+            "可同時處理合併的神經壓迫，改善下肢疼痛或無力。",
+            "改善站立與行走姿勢，減輕因長期出力維持姿勢造成的疲勞與疼痛。",
+        ],
+        "advantages_en": [
+            "Improves the alignment of scoliosis and kyphosis, bringing the body's center of gravity back to a more balanced position.",
+            "Associated nerve compression can be treated at the same time, improving leg pain or weakness.",
+            "Improves standing and walking posture, reducing the fatigue and pain caused by constant effort to hold the posture.",
+        ],
+        "recovery_zh": [
+            "住院天數：約 7–10 天（視手術種類而定）。",
+            "下床時間：階段性手術的第一階段前位 OLIF 術後當日即可下床活動；第二階段後位手術術後 24 小時內即可下床活動；單一階段後位手術術後 24–36 小時可下床活動。",
+            "背架：術後可依醫師評估配戴背架約 3 個月。",
+            "回到工作：約 3–6 個月後依恢復狀況逐步回到工作。",
+            "術後需定期回診拍攝 X 光，追蹤矯正維持情形與骨融合狀況。",
+        ],
+        "recovery_en": [
+            "Hospital stay: about 7–10 days, depending on the type of surgery.",
+            "Getting out of bed: on the day of the first-stage anterior OLIF in staged surgery; within 24 hours after the second-stage posterior surgery; and 24–36 hours after single-stage posterior surgery.",
+            "Brace: a brace may be worn for about 3 months after surgery, as assessed by the physician.",
+            "Return to work: gradually after about 3–6 months, depending on recovery.",
+            "Regular follow-up visits with X-rays are needed to check that the correction is maintained and the bone is fusing.",
+        ],
+        "risks_zh": [
+            "一般脊椎手術相關風險，包括傷口癒合不良、出血、感染、神經刺激或損傷、骨融合不完全或內固定鬆動。",
+            "矯正手術範圍較大，可能發生內固定相關問題、鄰近節段退化或矯正效果隨時間改變，必要時需再次手術。",
+        ],
+        "risks_en": [
+            "General risks of spine surgery, including poor wound healing, bleeding, infection, nerve irritation or injury, incomplete bone fusion, or loosening of the implants.",
+            "Because corrective surgery covers a larger area, implant-related problems, degeneration at adjacent levels, or changes in the correction over time may occur, and further surgery may be needed.",
+        ],
+        "warning_zh": "若術後出現發燒、傷口紅腫滲液、下肢無力或麻木加重、大小便功能異常，請儘早回門診或至急診評估。",
+        "warning_en": "If fever, wound redness, swelling or discharge, increasing leg weakness or numbness, or bladder or bowel problems occur after surgery, please return to the clinic or go to the emergency department as soon as possible.",
+        "images": [
+            {
+                "src": "images/featured/asd-preop.jpg",
+                "caption_zh": "術前全脊椎前後位與側位 X 光。",
+                "caption_en": "Preoperative anteroposterior and lateral whole-spine X-rays.",
+            },
+            {
+                "src": "images/featured/asd-stage1-olif.jpg",
+                "caption_zh": "第一階段側位前融合（OLIF）術後全脊椎前後位與側位 X 光。",
+                "caption_en": "Anteroposterior and lateral whole-spine X-rays after the first-stage oblique lateral interbody fusion (OLIF).",
+            },
+            {
+                "src": "images/featured/asd-stage2-postop.jpg",
+                "caption_zh": "第二階段後位矯正術後全脊椎前後位與側位 X 光。",
+                "caption_en": "Anteroposterior and lateral whole-spine X-rays after the second-stage posterior correction.",
+            },
+        ],
+        "pmids": ["39241261"],
+    },
+}
+
+
+def render_merged_sections(proc: dict, lang: str, p: str) -> str:
+    zh = lang == "zh"
+    L = "zh" if zh else "en"
+    pubs_by_pmid = _load_publications_by_pmid()
+    lis = lambda key: "".join(f"<li>{e(t)}</li>" for t in proc[f"{key}_{L}"])
+    intro = proc.get(f"procedure_intro_{L}") or ""
+    intro_html = f"<p>{e(intro)}</p>" if intro else ""
+    figs = []
+    for img in proc["images"]:
+        cap = img["caption_" + L]
+        src = f'{p}{img["src"]}'
+        figs.append(f"""        <figure class="featured-figure">
+          <a href="{e(src)}" target="_blank" rel="noopener">
+            <img src="{e(src)}" alt="{e(cap)}">
+          </a>
+          <figcaption>{e(cap)}</figcaption>
+        </figure>""")
+    pub_items = []
+    for pmid in proc["pmids"]:
+        paper = pubs_by_pmid.get(str(pmid))
+        if not paper:
+            continue
+        links = _pub_link_html(paper)
+        meta = " · ".join(x for x in [str(paper.get("year") or ""), paper.get("journal", "")] if x)
+        pub_items.append(f"""        <li class="featured-pub">
+          <div class="featured-pub-title">{e(paper.get("title", ""))}</div>
+          <div class="featured-pub-authors">{e(paper.get("authors", ""))}</div>
+          <div class="featured-pub-meta">{e(meta)}{(" · " + links) if links else ""}</div>
+        </li>""")
+    h = (lambda a, b: a if zh else b)
+    pubs_html = ""
+    if pub_items:
+        pubs_html = f"""
+    <section class="section">
+      <h2>{e(h("相關論文", "Related Publications"))}</h2>
+      <ol class="featured-pubs">
+{chr(10).join(pub_items)}
+      </ol>
+    </section>"""
+    return f"""
+    <section class="section">
+      <h2>{e(proc["title_" + L])}</h2>
+      <div class="featured-prose"><p>{e(proc["summary_" + L])}</p></div>
+    </section>
+
+    <section class="section">
+      <h2>{e(h("適合哪些病人", "Who May Benefit (Indications)"))}</h2>
+      <ul class="feature-points">
+        {lis("indications")}
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>{e(h("手術怎麼做", "How the Surgery Is Performed"))}</h2>
+      <div class="featured-prose">{intro_html}</div>
+      <ul class="feature-points">
+        {lis("procedure")}
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>{e(h("優點", "Advantages"))}</h2>
+      <ul class="feature-points">
+        {lis("advantages")}
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>{e(h("術後恢復與住院", "Recovery and Hospital Stay"))}</h2>
+      <ul class="feature-points">
+        {lis("recovery")}
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>{e(h("可能的風險", "Potential Risks and Limitations"))}</h2>
+      <ul class="feature-points">
+        {lis("risks")}
+      </ul>
+      <div class="featured-warning">
+        <p>{e(proc["warning_" + L])}</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>{e(h("圖片", "Clinical Images and Diagrams"))}</h2>
+      <p class="featured-img-hint">{e(h("點選圖片可另開視窗檢視完整解析度。", "Select any image to open it at full resolution."))}</p>
+      <div class="featured-gallery">
+{chr(10).join(figs)}
+      </div>
+    </section>{pubs_html}
+"""
+
+
 def configure_legacy(source) -> None:
     global LEGACY_SOURCE
     LEGACY_SOURCE = source
@@ -226,6 +564,10 @@ def overview_items(lang: str) -> list:
     details = {}
     for meta, (title, content) in zip(LEGACY_PROCEDURES, legacy_sections(lang)):
         slug, image, alt_zh, alt_en, sum_zh, sum_en = meta
+        merged = MERGED_PROCEDURES.get(slug)
+        if merged:
+            image = merged["card_image"]
+            alt_zh, alt_en = merged["card_alt_zh"], merged["card_alt_en"]
         items.append({
             "slug": slug,
             "title": unescape(title),
@@ -469,13 +811,16 @@ def render_legacy_detail(index: int, lang: str) -> str:
     # The page heading carries the original section title.
     only_images = "<img " in content and "<li>" not in content and "<p>" not in content
     cls = "section featured-legacy featured-legacy-single" if only_images else "section featured-legacy"
+    merged_html = ""
+    if slug in MERGED_PROCEDURES:
+        merged_html = render_merged_sections(MERGED_PROCEDURES[slug], lang, _prefix(lang, f"featured/{slug}/"))
     return f"""
   <section class="page-hero"><div class="wrap">
     <p class="eyebrow">{e(eyebrow)}</p>
     <h1>{title}</h1>
   </div></section>
   <main id="content"><div class="wrap">
-    <section class="{cls}">{content}</section>
+    <section class="{cls}">{content}</section>{merged_html}
   </div></main>
 """
 

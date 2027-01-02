@@ -144,7 +144,7 @@
     "fig": "2-05",
     "src": "media/image_5.png",
     "keep": false,
-    "cap": "圖 2-05｜Suzuki 頸椎椎間盤退化 T2 MRI 分級：第 0 級髓核（nucleus pulposus）均勻高訊號（hyperintensity）、高度正常無膨出；第 1 級訊號不均或減低、高度正常無膨出；第 2 級訊號下降且分界不清併膨出／突出、高度正常或略減；第 3 級兼有上述退化表現及明顯高度減少。[R11]"
+    "cap": "圖 2-05｜Suzuki 頸椎椎間盤退化 T2 MRI 分級：第 0 級髓核（nucleus pulposus）均勻高訊號（hyperintensity）、高度正常無膨出；第 1 級訊號不均或減低、高度正常無膨出；第 2 級訊號下降且分界不清併膨出／突出、高度正常或略減；第 3 級兼有上述退化表現及明顯高度減少。[R11] 資料來源／參考文獻：Suzuki A, Daubs MD, Hayashi T, Ruangchainikom M, Xiong C, Phan K, Scott TP, Wang JC. Magnetic resonance classification system of cervical intervertebral disk degeneration: its validity and meaning. Clin Spine Surg. 2017;30(5):E547-E553. doi:10.1097/BSD.0000000000000172. PMID: 28525476."
   },
   {
     "k": "table",
@@ -469,14 +469,14 @@
     "fig": "2-15",
     "src": "media/image_15.png",
     "keep": false,
-    "cap": "圖 2-15｜後縱韌帶骨化（OPLL）四型分類：(A) 局限型、(B) 節段型、(C) 連續型、(D) 混合型。台灣與東亞族群盛行率高，CT 最易確診。"
+    "cap": "圖 2-15｜後縱韌帶骨化（OPLL）四型分類：(A) 局限型、(B) 節段型、(C) 連續型、(D) 混合型。台灣與東亞族群盛行率高，CT 最易確診。 資料來源／參考文獻：An HS, Al-Shihabi L, Kurd M. Surgical treatment for ossification of the posterior longitudinal ligament in the cervical spine. J Am Acad Orthop Surg. 2014;22(7):420-429. doi:10.5435/JAAOS-22-07-420. PMID: 24966248.（Figure 1）"
   },
   {
     "k": "fig",
     "fig": "2-16",
     "src": "media/image_16.png",
     "keep": false,
-    "cap": "圖 2-16｜K-line 定義（中立側位（lateral）片連接 C2 與 C7 椎管（spinal canal）中點）：OPLL 骨化塊未越線為 K-line（＋），向後越線為 K-line（−）（後者單純後路減壓（decompression）後脊髓向後移動可能不足）。[R07]"
+    "cap": "圖 2-16｜K-line 定義（中立側位（lateral）片連接 C2 與 C7 椎管（spinal canal）中點）：OPLL 骨化塊未越線為 K-line（＋），向後越線為 K-line（−）（後者單純後路減壓（decompression）後脊髓向後移動可能不足）。[R07] 資料來源／參考文獻：An HS, Al-Shihabi L, Kurd M. Surgical treatment for ossification of the posterior longitudinal ligament in the cervical spine. J Am Acad Orthop Surg. 2014;22(7):420-429. doi:10.5435/JAAOS-22-07-420. PMID: 24966248.（Figure 2）。K-line 原始定義：Fujiyoshi T, Yamazaki M, Kawabe J, Endo T, Furuya T, Koda M, Okawa A, Takahashi K, Konishi H. A new concept for making decisions regarding the surgical approach for cervical ossification of the posterior longitudinal ligament: the K-line. Spine (Phila Pa 1976). 2008;33(26):E990-E993. doi:10.1097/BRS.0b013e318188b300. PMID: 19092610."
   },
   {
     "k": "table",
@@ -539,7 +539,7 @@
     "fig": "2-18",
     "src": "media/image_18.png",
     "keep": false,
-    "cap": "圖 2-18｜後路單開門椎板成形術（Laminoplasty）軸向概念：一側切開為開門側（迷你骨板撐開固定）、對側保留為鉸鏈側，擴大椎管供脊髓間接減壓（indirect decompression）。"
+    "cap": "圖 2-18｜後路單開門椎板成形術（Laminoplasty）軸向概念：一側切開為開門側（迷你骨板撐開固定）、對側保留為鉸鏈側，擴大椎管供脊髓間接減壓（indirect decompression）。 資料來源／參考文獻：Hale JJ, Gruson KI, Spivak JM. Laminoplasty: a review of its role in compressive cervical myelopathy. Spine J. 2006;6(6 Suppl):289S-298S. doi:10.1016/j.spinee.2005.12.032. PMID: 17097549.（Fig. 2）。原圖出處：Shaffrey CI, Wiggins GC, Piccirilli CB, Young JN, Lovell LR. Modified open-door laminoplasty for treatment of neurological deficits in younger patients with congenital spinal stenosis: analysis of clinical and radiographic data. J Neurosurg. 1999;90(2 Suppl):170-177. doi:10.3171/spi.1999.90.2.0170. PMID: 10199245."
   },
   {
     "k": "table",
