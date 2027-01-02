@@ -902,13 +902,6 @@ def procedures(lang: str) -> str:
     <section class="section"><h2>胸椎椎體間清創減壓手術</h2>
       {feature_grid("zh", THORACIC_FEATURES, p)}
     </section>
-    <section class="section"><h2>脊椎內視鏡手術</h2>
-      {feature_grid("zh", ENDO_FEATURES, p)}
-      <ul class="feature-points">
-        <li>手術經由小切口，以內視鏡進行神經減壓。</li>
-        <li>適用於經評估適合此術式的椎間盤突出或椎管狹窄病人。</li>
-      </ul>
-    </section>
     <section class="section"><h2>頸椎手術與椎板成形術</h2>
       <ul class="feature-points">
         <li>頸椎脊髓病變可採前路或後路減壓手術。</li>
@@ -950,13 +943,6 @@ def procedures(lang: str) -> str:
     </section>
     <section class="section"><h2>Thoracic interbody debridement and decompression</h2>
       {feature_grid("en", THORACIC_FEATURES, p)}
-    </section>
-    <section class="section"><h2>Endoscopic spine surgery</h2>
-      {feature_grid("en", ENDO_FEATURES, p)}
-      <ul class="feature-points">
-        <li>The procedure uses an endoscope to decompress nerves through a small incision.</li>
-        <li>It is used for suitable patients with disc herniation or spinal stenosis.</li>
-      </ul>
     </section>
     <section class="section"><h2>Cervical surgery and laminoplasty</h2>
       <ul class="feature-points">

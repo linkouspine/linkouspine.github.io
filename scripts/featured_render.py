@@ -179,10 +179,6 @@ LEGACY_PROCEDURES = [
      "胸椎椎體間清創減壓路徑示意。", "Approach for thoracic interbody debridement and decompression.",
      "以單一次後方手術清除胸椎感染病灶，並重建與固定脊柱。",
      "A single posterior operation to clear thoracic spinal infection, rebuild and stabilize the spine."),
-    ("endoscopic-spine-surgery", "images/features/endo-view.jpg",
-     "內視鏡手術視野。", "Endoscopic view.",
-     "經由小切口，以內視鏡進行神經減壓。",
-     "Endoscopic nerve decompression through a small incision."),
     ("cervical-surgery", "images/featured/cervical-surgery-illustration.svg",
      "頸椎手術示意圖", "Illustration of cervical spine surgery",
      "以前路或後路減壓，並依病情考慮椎板成形術。",
@@ -590,7 +586,7 @@ def overview_items(lang: str) -> list:
     # Tim 2027-01-02: cervical, thoracic, lumbar first, then the rest.
     items.extend(featured_kao.card(proc, lang) for proc in featured_kao.PAGES)
     order = ["cervical-surgery", "thoracic-interbody-debridement", "minimally-invasive-fusion", "olif",
-             "endoscopic-spine-surgery", "endoscopic-decompression", "spinal-infection", "scoliosis-kyphosis-correction",
+             "endoscopic-decompression", "spinal-infection", "scoliosis-kyphosis-correction",
              "reconstruction", "revision-surgery"]
     items.sort(key=lambda it: order.index(it["slug"]) if it["slug"] in order else len(order))
     return items, details
@@ -883,6 +879,7 @@ def legacy_pages() -> list:
 
 
 def write_redirects() -> None:
+    _write_endo_redirects()
     for lang in ("zh", "en"):
         folder = "procedures/" if lang == "zh" else "en/procedures/"
         target = "/featured/" if lang == "zh" else "/en/featured/"
@@ -896,6 +893,28 @@ def write_redirects() -> None:
   <meta charset="utf-8">
   <meta name="robots" content="noindex">
   <title>{label}</title>
+  <link rel="canonical" href="https://linkouspine.com{target}">
+  <meta http-equiv="refresh" content="0; url={target}">
+  <script>location.replace("{target}");</script>
+</head>
+<body>
+</body>
+</html>
+""", encoding="utf-8")
+
+
+def _write_endo_redirects() -> None:
+    # Tim 2027-01-02 17:23: old endoscopic page removed; keep the URL pointing to 高福成's page.
+    for lang in ("zh", "en"):
+        base = "" if lang == "zh" else "en/"
+        target = f"/{base}featured/endoscopic-decompression/"
+        dest = ROOT / f"{base}featured/endoscopic-spine-surgery/index.html"
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(f"""<!DOCTYPE html>
+<html lang="{'zh-Hant' if lang == 'zh' else 'en'}">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
   <link rel="canonical" href="https://linkouspine.com{target}">
   <meta http-equiv="refresh" content="0; url={target}">
   <script>location.replace("{target}");</script>
