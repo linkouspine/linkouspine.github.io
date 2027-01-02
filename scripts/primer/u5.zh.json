@@ -13,12 +13,12 @@
       {
         "src": "media/image1.png",
         "fig": "5-01",
-        "keep": false
+        "keep": true
       },
       {
         "src": "media/image2.png",
-        "fig": "5-01",
-        "keep": false
+        "fig": "5-01-2",
+        "keep": true
       }
     ],
     "caps": [
@@ -55,12 +55,12 @@
       {
         "src": "media/image3.png",
         "fig": "5-02",
-        "keep": false
+        "keep": true
       },
       {
         "src": "media/image4.png",
         "fig": "5-03",
-        "keep": false
+        "keep": true
       }
     ],
     "caps": [
@@ -102,12 +102,12 @@
       {
         "src": "media/image5.png",
         "fig": "5-04",
-        "keep": false
+        "keep": true
       },
       {
         "src": "media/image6.png",
-        "fig": "5-04",
-        "keep": false
+        "fig": "5-04-2",
+        "keep": true
       }
     ],
     "caps": [
@@ -149,12 +149,12 @@
       {
         "src": "media/image7.png",
         "fig": "5-05",
-        "keep": false
+        "keep": true
       },
       {
         "src": "media/image8.png",
         "fig": "5-06",
-        "keep": false
+        "keep": true
       }
     ],
     "caps": [
@@ -196,12 +196,12 @@
       {
         "src": "media/image9.png",
         "fig": "5-07",
-        "keep": false
+        "keep": true
       },
       {
         "src": "media/image10.png",
         "fig": "5-08",
-        "keep": false
+        "keep": true
       }
     ],
     "caps": [
@@ -239,7 +239,7 @@
       {
         "src": "media/image11.png",
         "fig": "5-09",
-        "keep": false
+        "keep": true
       }
     ],
     "caps": [
@@ -286,7 +286,7 @@
       {
         "src": "media/image12.png",
         "fig": "5-10",
-        "keep": false
+        "keep": true
       }
     ],
     "caps": [
@@ -348,7 +348,7 @@
       {
         "src": "media/image13.png",
         "fig": "5-11",
-        "keep": false
+        "keep": true
       },
       {
         "src": "media/image14.png",
@@ -358,7 +358,7 @@
     ],
     "caps": [
       "圖 5-11  腰椎（lumbar spine）前路異體骨重建併後路固定術（anterior allograft reconstruction with posterior instrumentation）之側位（lateral） X 光。徹底清創後，必要時可搭配內固定（internal fixation）以恢復脊椎穩定。",
-      "圖 5-12  脊椎內視鏡清創手術（endoscopic spinal debridement）範例：（A）內視鏡下清創視野、（B）取出之壞死椎間盤組織供培養與病理檢查、（C、D）術中透視（intraoperative fluoroscopy）確認多方向清創位置（詳見第九單元）。"
+      "圖 5-12  脊椎內視鏡清創手術（endoscopic spinal debridement）範例：（A）內視鏡下清創視野、（B）取出之壞死椎間盤組織供培養與病理檢查、（C、D）術中透視（intraoperative fluoroscopy）確認多方向清創位置（詳見第八單元）。"
     ]
   },
   {
@@ -400,12 +400,12 @@
       {
         "src": "media/image15.png",
         "fig": "5-13",
-        "keep": false
+        "keep": true
       },
       {
         "src": "media/image16.png",
-        "fig": "5-13",
-        "keep": false
+        "fig": "5-13-2",
+        "keep": true
       }
     ],
     "caps": [

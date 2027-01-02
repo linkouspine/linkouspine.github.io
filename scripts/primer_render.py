@@ -12,17 +12,69 @@ ROOT = HERE.parent
 DATA = HERE / "primer"
 
 FIG_FILE = {
-"2-01": "u2-01.jpg", "2-06": "u2-06.jpg", "2-08": "u2-08.jpg", "2-13": "u2-13.jpg", "2-14": "u2-14.jpg",     "2-02": "u2-02.jpg", "2-03": "u2-03.jpg", "2-04": "u2-04.jpg", "2-07": "u2-07.jpg",
-    "2-09": "u2-09.jpg", "2-10": "u2-10.jpg", "2-11": "u2-11.jpg", "2-12": "u2-12.jpg",
+    "2-01": "u2-01.jpg",
+    "2-06": "u2-06.jpg",
+    "2-08": "u2-08.jpg",
+    "2-13": "u2-13.jpg",
+    "2-14": "u2-14.jpg",
+    "2-02": "u2-02.jpg",
+    "2-03": "u2-03.jpg",
+    "2-04": "u2-04.jpg",
+    "2-07": "u2-07.jpg",
+    "2-09": "u2-09.jpg",
+    "2-10": "u2-10.jpg",
+    "2-11": "u2-11.jpg",
+    "2-12": "u2-12.jpg",
     "2-17": "u2-17.jpg",
-    "9-01": "u9-01.jpg", "9-04": "u9-04.jpg", "9-06": "u9-06.jpg", "9-08": "u9-08.jpg",
-    "9-09": "u9-09.jpg",
-    "3-flow1": "u3-flow1.png", "3-flow1-en": "u3-flow1-en.svg",
-    "3-flow2": "u3-flow2.png", "3-flow2-en": "u3-flow2-en.svg",
-    "4-01": "u4-01.png", "4-05": "u4-05.png", "4-07": "u4-07.png", "4-09": "u4-09.png", "4-12": "u4-12.png", "4-trauma": "u4-trauma.png", "4-tlics": "u4-tlics.png", "4-dxa": "u4-dxa.png", "4-prevention": "u4-prevention.png",
-    "4-flow1": "u4-flow1.png", "4-flow1-en": "u4-flow1-en.svg",
-    "6-flow1": "u6-flow1.png", "6-flow1-en": "u6-flow1-en.svg",
-    "7-flow1": "u7-flow1.png", "7-flow1-en": "u7-flow1-en.svg",
+    "3-flow1": "u3-flow1.png",
+    "3-flow1-en": "u3-flow1-en.svg",
+    "3-flow2": "u3-flow2.png",
+    "3-flow2-en": "u3-flow2-en.svg",
+    "4-01": "u4-01.png",
+    "4-05": "u4-05.png",
+    "4-07": "u4-07.png",
+    "4-09": "u4-09.png",
+    "4-12": "u4-12.png",
+    "4-trauma": "u4-trauma.png",
+    "4-tlics": "u4-tlics.png",
+    "4-dxa": "u4-dxa.png",
+    "4-prevention": "u4-prevention.png",
+    "4-flow1": "u4-flow1.png",
+    "4-flow1-en": "u4-flow1-en.svg",
+    "6-flow1": "u6-flow1.png",
+    "6-flow1-en": "u6-flow1-en.svg",
+    "7-flow1": "u7-flow1.png",
+    "7-flow1-en": "u7-flow1-en.svg",
+    "5-01": "u5-01.jpg",
+    "5-01-2": "u5-01-2.jpg",
+    "5-02": "u5-02.jpg",
+    "5-03": "u5-03.jpg",
+    "5-04": "u5-04.jpg",
+    "5-04-2": "u5-04-2.jpg",
+    "5-05": "u5-05.jpg",
+    "5-06": "u5-06.jpg",
+    "5-07": "u5-07.jpg",
+    "5-08": "u5-08.jpg",
+    "5-09": "u5-09.jpg",
+    "5-10": "u5-10.jpg",
+    "5-11": "u5-11.jpg",
+    "5-13": "u5-13.jpg",
+    "5-13-2": "u5-13-2.jpg",
+    "8-01": "u9-01.jpg",
+    "8-02A": "u9-02A.jpg",
+    "8-02B": "u9-02B.jpg",
+    "8-03": "u9-03.jpg",
+    "8-04": "u9-04.jpg",
+    "8-05A": "u9-05A.jpg",
+    "8-05B": "u9-05B.jpg",
+    "8-06": "u9-06.jpg",
+    "8-07": "u9-07.jpg",
+    "8-08": "u9-08.jpg",
+    "8-09": "u9-09.jpg",
+    "8-10": "u9-10.jpg",
+    "8-11": "u9-11.jpg",
+    "8-12": "u9-12.jpg",
+    "8-13": "u9-13.jpg",
 }
 
 UNITS = [
@@ -63,7 +115,7 @@ UNITS = [
         "en_desc": "Initial evaluation of spinal trauma and fractures, osteoporosis and vertebral compression fractures, and treatment and follow-up.",
     },
     {
-        "id": "u5", "slug": "primer/spinal-infection/",
+        "id": "u5", "draft": True, "slug": "primer/spinal-infection/",
         "zh_no": "第五單元", "en_no": "Unit 5",
         "zh_title": "脊椎感染", "en_title": "Spinal Infection",
         "zh_ch": "第 13–15 章", "en_ch": "Chapters 13–15",
@@ -90,7 +142,7 @@ UNITS = [
         "en_desc": "Introduction to scoliosis, kyphosis and global spinal balance, and evaluation and treatment principles.",
     },
     {
-        "id": "u9", "slug": "primer/minimally-invasive/",
+        "id": "u9", "draft": True, "slug": "primer/minimally-invasive/",
         "zh_no": "第八單元", "en_no": "Unit 8",
         "zh_title": "脊椎微創手術與內視鏡", "en_title": "Minimally Invasive and Endoscopic Spine Surgery",
         "zh_ch": "第 22–25 章", "en_ch": "Chapters 22–25",
@@ -306,7 +358,13 @@ def render_blocks(blocks, lang, prefix):
             figs = b["figs"]
             caps = b["caps"]
             kept = [f for f in figs if f["keep"]]
-            if kept and len(kept) == len(figs):
+            if 0 < len(kept) < len(figs) and len(caps) == len(figs) and figs[0]["fig"].startswith("5-"):
+                cells = [
+                    fig_html(f["fig"], caps[j], prefix, kept_caption_only=not f["keep"])
+                    for j, f in enumerate(figs)
+                ]
+                out.append(f'<div class="primer-figs two">{"".join(cells)}</div>')
+            elif kept and len(kept) == len(figs):
                 cells = []
                 for j, f in enumerate(figs):
                     cap = caps[j] if len(caps) == len(figs) else (caps[0] if caps else "")

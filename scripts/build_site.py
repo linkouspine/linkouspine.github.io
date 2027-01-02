@@ -206,16 +206,14 @@ DOCTORS = [
         "id": "kao",
         "zh": "高福成",
         "en": "Fu-Cheng Kao, MD, PhD",
-        "title_zh": "骨科部脊椎科副教授級主治醫師；桃園長庚外科病房主任",
-        "title_en": "Associate Professor and Attending Physician, Spine Division, Department of Orthopaedic Surgery; Chief of Surgical Wards, Taoyuan Chang Gung",
+        "title_zh": "副教授級主治醫師",
+        "title_en": "Associate Professor and Attending Physician",
         "spec_zh": [
             "微創與內視鏡脊椎手術、斜側位腰椎融合手術（OLIF）",
             "脊椎感染手術",
             "外傷性與骨質疏鬆性脊椎骨折、骨水泥椎體強化手術",
             "退化性脊椎疾病：骨刺、椎間盤突出、下背痛及坐骨神經痛",
             "頸椎病變及退化",
-            "脊椎側彎、駝背及滑脫之矯正治療",
-            "脊椎腫瘤切除重建手術",
         ],
         "spec_en": [
             "Minimally invasive and endoscopic spine surgery; oblique lateral lumbar interbody fusion (OLIF)",
@@ -223,8 +221,6 @@ DOCTORS = [
             "Traumatic and osteoporotic spinal fractures; vertebral augmentation with bone cement",
             "Degenerative spine disorders: bone spurs, disc herniation, low back pain and sciatica",
             "Cervical spine disorders and degeneration",
-            "Correction of scoliosis, kyphosis and spondylolisthesis",
-            "Resection and reconstruction of spinal tumors",
         ],
         "bio_zh": "現任長庚紀念醫院骨科部脊椎科副教授級主治醫師及桃園長庚紀念醫院外科病房主任，並擔任台灣脊椎外科醫學會幹事及台灣脊椎微創醫學會秘書長。長庚大學醫學系畢業，國立清華大學生醫工程與環境科學系博士。曾於 2017 年赴日本千葉大學醫院見習。研究領域包括自供電生醫感測裝置與智慧醫療感測器，曾多次獲長庚醫院優秀論文獎，2024 年獲選桃園市優良醫師，並為「椎間融合器的移除裝置」新型專利（證書號 M607118）發明人。",
         "bio_en": "Associate Professor and Attending Physician in the Spine Division, Department of Orthopaedic Surgery, Chang Gung Memorial Hospital, and Chief of Surgical Wards at Taoyuan Chang Gung Memorial Hospital. He serves as a secretary of the Taiwan Spine Society and Secretary-General of the Taiwan Society of Minimally Invasive Spine Surgery. He graduated from Chang Gung University School of Medicine and holds a PhD from the Department of Biomedical Engineering and Environmental Sciences, National Tsing Hua University. In 2017 he was an observer at Chiba University Hospital, Japan. His research covers self-powered biomedical sensing devices and smart medical sensors. He has received the Chang Gung Memorial Hospital Outstanding Paper Award several times, was named an Outstanding Physician of Taoyuan City in 2024, and is the inventor of a Taiwan utility model patent for an interbody fusion cage removal device (Certificate No. M607118).",
@@ -358,7 +354,7 @@ REPRESENTATIVE_IDS = {
     "chen-lh": [349, 306, 297, 354, 288],
     "niu": [81, 194, 366, 40, 114],
     "hsieh": [75, 88, 39, 51, 68],
-    "kao": [112, 190, 137, 124, 15],
+    "kao": [384, 385, 44, 137, 15],
     "hu": [40, 12, 36, 169, 106],
     "yeh": [18, 127, 59, 41, 56],
     "luo": [99, 91, 12, 183, 54],
@@ -1096,7 +1092,18 @@ def research(lang: str) -> str:
         before, sep, after = item.rpartition(marker)
         return before + f' <span class="journal-if">IF {e(note["if"])}</span>' + sep + after
 
-    return re.sub(r"<li(?: [^>]*)?>.*?</li>", annotate, body, flags=re.S)
+    body = re.sub(r"<li(?: [^>]*)?>.*?</li>", annotate, body, flags=re.S)
+    # Tim 2027-01-02: publication citations are plain text, without external links.
+    def plain_publication(match):
+        source, identifier, label = match.groups()
+        if label in ("DOI", "PubMed"):
+            label = f"DOI: {identifier}" if source == "doi.org" else f"PMID: {identifier.strip('/')}"
+        return f"<span>{label}</span>"
+
+    return re.sub(
+        r'<a href="https://(doi\.org|pubmed\.ncbi\.nlm\.nih\.gov)/([^"]*)">(.*?)</a>',
+        plain_publication, body, flags=re.S,
+    )
 
 
 def research_base(lang: str) -> str:

@@ -293,6 +293,21 @@
     "first": false,
     "cofirst": false,
     "corresponding": true
+   },
+   "384": {
+    "first": true,
+    "cofirst": true,
+    "corresponding": false
+   },
+   "385": {
+    "first": true,
+    "cofirst": false,
+    "corresponding": false
+   },
+   "44": {
+    "first": false,
+    "cofirst": false,
+    "corresponding": true
    }
   },
   "hu": {

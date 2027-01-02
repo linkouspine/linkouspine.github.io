@@ -12,12 +12,12 @@
     "figs": [
       {
         "src": "media/image1.png",
-        "fig": "9-01",
+        "fig": "8-01",
         "keep": true
       }
     ],
     "caps": [
-      "圖 9-01  同一個椎間盤突出（disc herniation）（紅色），三種進入方式。病人俯臥，背側朝上；示意圖，未依實際比例。"
+      "圖 8-01  同一個椎間盤突出（disc herniation）（紅色），三種進入方式。病人俯臥，背側朝上；示意圖，未依實際比例。"
     ]
   },
   {
@@ -67,18 +67,18 @@
     "figs": [
       {
         "src": "media/image2.png",
-        "fig": "9-02A",
-        "keep": false
+        "fig": "8-02A",
+        "keep": true
       },
       {
         "src": "media/image3.png",
-        "fig": "9-02B",
-        "keep": false
+        "fig": "8-02B",
+        "keep": true
       }
     ],
     "caps": [
-      "圖 9-02A  矢狀（sagittal） T2 MRI：黃線是右圖的切面位置，在 L3–4。",
-      "圖 9-02B  軸位（axial）：右側（畫面左側）椎間盤突出，壓迫右側 L4 神經根（nerve root），與病人的右腿坐骨神經痛（sciatica）相符。"
+      "圖 8-02A  矢狀（sagittal） T2 MRI：黃線是右圖的切面位置，在 L3–4。",
+      "圖 8-02B  軸位（axial）：右側（畫面左側）椎間盤突出，壓迫右側 L4 神經根（nerve root），與病人的右腿坐骨神經痛（sciatica）相符。"
     ]
   },
   {
@@ -141,12 +141,12 @@
     "figs": [
       {
         "src": "media/image4.png",
-        "fig": "9-03",
-        "keep": false
+        "fig": "8-03",
+        "keep": true
       }
     ],
     "caps": [
-      "圖 9-03  脊椎內視鏡手術（UBE）的實際場景：一手持鏡、一手操作器械，醫師看著螢幕手術。後方是影像主機，右側是包覆無菌套的 C 臂 X 光機（C-arm fluoroscopy）。"
+      "圖 8-03  脊椎內視鏡手術（UBE）的實際場景：一手持鏡、一手操作器械，醫師看著螢幕手術。後方是影像主機，右側是包覆無菌套的 C 臂 X 光機（C-arm fluoroscopy）。"
     ]
   },
   {
@@ -200,12 +200,12 @@
     "figs": [
       {
         "src": "media/image5.png",
-        "fig": "9-04",
+        "fig": "8-04",
         "keep": true
       }
     ],
     "caps": [
-      "圖 9-04  兩種常用入路。左：從後外側經椎間孔（transforaminal）進入。右：從後方經椎板（lamina）之間、穿過黃韌帶（ligamentum flavum）進入椎管（spinal canal）。病人俯臥，背側朝上；示意圖，未依實際比例。"
+      "圖 8-04  兩種常用入路。左：從後外側經椎間孔（transforaminal）進入。右：從後方經椎板（lamina）之間、穿過黃韌帶（ligamentum flavum）進入椎管（spinal canal）。病人俯臥，背側朝上；示意圖，未依實際比例。"
     ]
   },
   {
@@ -261,18 +261,18 @@
     "figs": [
       {
         "src": "media/image6.png",
-        "fig": "9-05A",
-        "keep": false
+        "fig": "8-05A",
+        "keep": true
       },
       {
         "src": "media/image7.png",
-        "fig": "9-05B",
-        "keep": false
+        "fig": "8-05B",
+        "keep": true
       }
     ],
     "caps": [
-      "圖 9-05A  ① 硬膜囊（thecal sac），表面有細小血管；② 咬骨鉗（Kerrison rongeur），正在硬膜囊上方操作。",
-      "圖 9-05B  另一病人，L4–5 椎板切開（laminotomy）與椎間盤切除（discectomy）：中央橫向的淡粉色構造為減壓（decompression）後的神經。"
+      "圖 8-05A  ① 硬膜囊（thecal sac），表面有細小血管；② 咬骨鉗（Kerrison rongeur），正在硬膜囊上方操作。",
+      "圖 8-05B  另一病人，L4–5 椎板切開（laminotomy）與椎間盤切除（discectomy）：中央橫向的淡粉色構造為減壓（decompression）後的神經。"
     ]
   },
   {
@@ -311,12 +311,12 @@
     "figs": [
       {
         "src": "media/image8.png",
-        "fig": "9-06",
+        "fig": "8-06",
         "keep": true
       }
     ],
     "caps": [
-      "圖 9-06  左：鏡頭與器械共用一個通道。右：鏡頭與器械從兩個小孔進入，在體內會合。矢狀（sagittal）切面示意圖，未依實際比例。"
+      "圖 8-06  左：鏡頭與器械共用一個通道。右：鏡頭與器械從兩個小孔進入，在體內會合。矢狀（sagittal）切面示意圖，未依實際比例。"
     ]
   },
   {
@@ -324,12 +324,12 @@
     "figs": [
       {
         "src": "media/image9.png",
-        "fig": "9-07",
-        "keep": false
+        "fig": "8-07",
+        "keep": true
       }
     ],
     "caps": [
-      "圖 9-07  雙通道手術的體表：下方為鏡頭，上方為器械，各走一個小切口。"
+      "圖 8-07  雙通道手術的體表：下方為鏡頭，上方為器械，各走一個小切口。"
     ]
   },
   {
@@ -439,12 +439,12 @@
     "figs": [
       {
         "src": "media/image10.png",
-        "fig": "9-08",
+        "fig": "8-08",
         "keep": true
       }
     ],
     "caps": [
-      "圖 9-08  兩種常見路徑。左：經 Kambin 三角進入椎間盤（intervertebral disc）。右：由後方切除部分椎板（lamina）與關節突（articular process）後進入。病人俯臥，背側朝上；示意圖，未依實際比例。"
+      "圖 8-08  兩種常見路徑。左：經 Kambin 三角進入椎間盤（intervertebral disc）。右：由後方切除部分椎板（lamina）與關節突（articular process）後進入。病人俯臥，背側朝上；示意圖，未依實際比例。"
     ]
   },
   {
@@ -504,12 +504,12 @@
     "figs": [
       {
         "src": "media/image11.png",
-        "fig": "9-09",
+        "fig": "8-09",
         "keep": true
       }
     ],
     "caps": [
-      "圖 9-09  常見順序（以雙通道後方路徑為例）。藍綠色為鏡頭，橘色為器械，黃色為出口根，紅色虛線為要處理的範圍。側面示意圖，左為頭側，未依實際比例。"
+      "圖 8-09  常見順序（以雙通道後方路徑為例）。藍綠色為鏡頭，橘色為器械，黃色為出口根，紅色虛線為要處理的範圍。側面示意圖，左為頭側，未依實際比例。"
     ]
   },
   {
@@ -517,12 +517,12 @@
     "figs": [
       {
         "src": "media/image12.png",
-        "fig": "9-10",
-        "keep": false
+        "fig": "8-10",
+        "keep": true
       }
     ],
     "caps": [
-      "圖 9-10  內視鏡下置入 cage：灰黑色為 cage，中央填滿植骨。"
+      "圖 8-10  內視鏡下置入 cage：灰黑色為 cage，中央填滿植骨。"
     ]
   },
   {
@@ -638,12 +638,12 @@
     "figs": [
       {
         "src": "media/image13.png",
-        "fig": "9-11",
-        "keep": false
+        "fig": "8-11",
+        "keep": true
       }
     ],
     "caps": [
-      "圖 9-11  雙通道手術的術中 X 光（前後位（anteroposterior））：鏡頭與器械的尖端在 L4–5 目標處會合。動手前先用影像確認節段。"
+      "圖 8-11  雙通道手術的術中 X 光（前後位（anteroposterior））：鏡頭與器械的尖端在 L4–5 目標處會合。動手前先用影像確認節段。"
     ]
   },
   {
@@ -723,12 +723,12 @@
     "figs": [
       {
         "src": "media/image14.png",
-        "fig": "9-12",
-        "keep": false
+        "fig": "8-12",
+        "keep": true
       }
     ],
     "caps": [
-      "圖 9-12  單通道內視鏡椎間盤切除術（uniportal endoscopic discectomy）後傷口，長度不到 1 公分（尺上每小格 1 mm）。"
+      "圖 8-12  單通道內視鏡椎間盤切除術（uniportal endoscopic discectomy）後傷口，長度不到 1 公分（尺上每小格 1 mm）。"
     ]
   },
   {
@@ -795,12 +795,12 @@
     "figs": [
       {
         "src": "media/image15.png",
-        "fig": "9-13",
-        "keep": false
+        "fig": "8-13",
+        "keep": true
       }
     ],
     "caps": [
-      "圖 9-13  術者看著螢幕操作，雙手與視線方向不同；這種手眼協調需要先在模型上練習。"
+      "圖 8-13  術者看著螢幕操作，雙手與視線方向不同；這種手眼協調需要先在模型上練習。"
     ]
   },
   {
