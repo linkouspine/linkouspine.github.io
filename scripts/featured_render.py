@@ -1271,7 +1271,7 @@ MIS_LUMBAR = {
     ],
     "images_scar": [
         {
-            "src": "images/featured/mis-lumbar-scars.jpg",
+            "src": "images/featured/mis-lumbar-scars-v2.jpg",
             "caption_zh": "MIS-TLIF 術後傷口癒合後，背部兩側各留下小疤痕。",
             "caption_en": "After MIS-TLIF, a small scar remains on each side of the back once the wounds have healed.",
         },
