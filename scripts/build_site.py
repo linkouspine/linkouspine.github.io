@@ -21,7 +21,7 @@ NAV = [
     ("team/", "醫師團隊", "Team"),
     ("featured/", "特色手術", "Featured Procedures"),
     ("research/", "研究與論文", "Research"),
-    ("fellowship/", "研修與訪問", "Fellowship"),
+    ("fellowship/", "研修與訪問（英文）", "Fellowship"),
     ("fellowship/past/", "歷年來訪", "Past Visitors"),
     ("gallery/", "活動剪影", "Gallery"),
     ("patients/", "病人專區", "For Patients"),
@@ -500,6 +500,26 @@ def other_href(prefix: str, lang: str, slug: str) -> str:
     return f"{prefix}{slug}" if slug else prefix or "./"
 
 
+def write_en_redirect(folder: str, target: str, label: str) -> None:
+    dest = ROOT / folder / "index.html"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>{e(label)}</title>
+  <link rel="canonical" href="https://linkouspine.com{target}">
+  <meta http-equiv="refresh" content="0; url={target}">
+  <script>location.replace("{target}");</script>
+</head>
+<body>
+  <p><a href="{target}">{e(label)}</a></p>
+</body>
+</html>
+""", encoding="utf-8")
+
+
 def layout(lang: str, slug: str, title: str, description: str, body: str, current: str, noindex: bool = False) -> str:
     path = ("en/" if lang == "en" else "") + slug
     if slug and not slug.endswith("/"):
@@ -524,10 +544,17 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
     nav_items = []
     for item_slug, zh, en in NAV:
         label = zh if lang == "zh" else en
-        href = page_href(prefix, "zh", item_slug) if (lang == "en" and item_slug == "primer/") else page_href(prefix, lang, item_slug)
+        if lang == "en" and item_slug == "primer/":
+            href = page_href(prefix, "zh", item_slug)
+        elif lang == "zh" and item_slug == "fellowship/":
+            href = page_href(prefix, "en", item_slug)
+        else:
+            href = page_href(prefix, lang, item_slug)
         current_attr = ' aria-current="page"' if item_slug == current else ""
         nav_items.append(f'<a href="{href}"{current_attr}>{e(label)}</a>')
     zh_href = other_href(prefix, "en", slug) if lang == "en" else None
+    if lang == "en" and slug == "fellowship/":
+        zh_href = prefix or "./"  # fellowship is English-only (Tim 2027-01-02)
     en_href = other_href(prefix, "zh", slug) if lang == "zh" else None
     globe = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>'
     if lang == "zh":
@@ -553,7 +580,7 @@ def layout(lang: str, slug: str, title: str, description: str, body: str, curren
     )
     zh_home = prefix or "./"
     en_home = f"{prefix}en/"
-    alt_zh = f"{prefix}{slug}" if slug else zh_home
+    alt_zh = f"{prefix}{slug}" if (slug and slug != "fellowship/") else zh_home
     alt_en = en_home if (not slug or slug.startswith("primer/")) else f"{prefix}en/{slug}"
 
     footer_gallery = "\n"
@@ -1973,6 +2000,11 @@ def build() -> None:
     ]
     featured_render.configure_legacy(procedures)
     for slug, current, builder, zh_title, en_title, zh_desc, en_desc in pages:
+        if slug == "fellowship/":
+            # English-only page (Tim 2027-01-02): the Chinese URL redirects to English.
+            write_en_redirect("fellowship/", "/en/fellowship/", "Fellowship and Visiting Physicians | Linkou Spine Division")
+            write_page("en", slug, en_title, en_desc, builder("en"), current)
+            continue
         write_page("zh", slug, zh_title, zh_desc, builder("zh"), current if slug else "")
         write_page("en", slug, en_title, en_desc, builder("en"), current if slug else "")
 
