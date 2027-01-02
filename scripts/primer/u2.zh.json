@@ -19,8 +19,8 @@
     "k": "fig",
     "fig": "2-01",
     "src": "media/image_1.png",
-    "keep": false,
-    "cap": "圖 2-01｜頸椎（cervical spine）側面解剖與四條平滑排列線：(1) 椎體（vertebral body）前緣、(2) 椎體後緣、(3) 棘椎板線（spinolaminar line）、(4) 棘突（spinous process）後緣，及椎前軟組織（RP／RT）。"
+    "keep": true,
+    "cap": "圖 2-01｜頸椎（cervical spine）側面解剖與五條平滑排列線：(1) 椎體（vertebral body）前緣、(2) 椎體後緣、(3) 棘椎板線（spinolaminar line）、(4) 棘突（spinous process）後緣，及椎前軟組織（RP／RT）。"
   },
   {
     "k": "point",
@@ -220,7 +220,7 @@
     "k": "fig",
     "fig": "2-06",
     "src": "media/image_6.png",
-    "keep": false,
+    "keep": true,
     "cap": "圖 2-06｜脊神經根（spinal nerve root）解剖：背根感覺（DRG）與腹根運動（ventral root）匯合後穿出椎間孔（neural foramen）。"
   },
   {
@@ -234,7 +234,7 @@
     "k": "fig",
     "fig": "2-08",
     "src": "media/image_8.jpg",
-    "keep": false,
+    "keep": true,
     "cap": "圖 2-08｜Spurling 試驗：頭微後仰側彎並輕施軸向壓力，以上肢原有放射症狀再現為陽性。"
   },
   {
@@ -408,14 +408,14 @@
     "k": "fig",
     "fig": "2-13",
     "src": "media/image_13.png",
-    "keep": false,
+    "keep": true,
     "cap": "圖 2-13｜經典頸髓病變手部檢查：(A) 手指逃逸徵（finger escape sign）、(B) 10 秒握放測試（10-second grip-and-release test）（<20 次可提示異常，須考量年齡／性別／手部病變）、(C) 胸大肌反射（pectoralis reflex）亢進、(D) 倒置橈骨反射（inverted radial reflex）、(E) Hoffmann 徵象。"
   },
   {
     "k": "fig",
     "fig": "2-14",
     "src": "media/image_14.png",
-    "keep": false,
+    "keep": true,
     "cap": "圖 2-14｜上運動神經元徵象示意：Babinski 徵象（大腳趾上翹、餘趾扇開）與 Hoffmann 徵象（注意：Hoffmann 陰性無法排除早期病變）。"
   },
   {
